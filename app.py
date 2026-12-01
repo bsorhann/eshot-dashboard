@@ -130,10 +130,17 @@ def tarih(iso):
     return f"{t.day} {AY_ADLARI[t.month - 1]} {t:%H:%M}"
 
 
+# Kaynak veride bazı adlar Türkçe "İ" yerine İngilizce "I" ile yazılmış ("KATIP ÇELEBI").
+# Türkçe kurala göre küçültülünce "Katıp Çelebı" oluyor; bu kelimeler önce düzeltilir.
+KAYNAK_YAZIM = {"ESKI": "ESKİ", "KATIP": "KATİP", "KOZBEYLI": "KOZBEYLİ", "MAHALLESI": "MAHALLESİ",
+                "MERKEZI": "MERKEZİ", "ÇELEBI": "ÇELEBİ", "ÜNIVERSITESI": "ÜNİVERSİTESİ"}
+
+
 def tr_baslik(metin):
     """'BOSTANLI İSKELE' -> 'Bostanlı İskele' (Türkçe I/İ kurallarıyla)."""
     kelimeler = []
     for k in str(metin).strip().split():
+        k = KAYNAK_YAZIM.get(k, k)
         kucuk = k.replace("I", "ı").replace("İ", "i").lower()
         kelimeler.append({"i": "İ", "ı": "I"}.get(kucuk[:1], kucuk[:1].upper()) + kucuk[1:])
     return " ".join(kelimeler)

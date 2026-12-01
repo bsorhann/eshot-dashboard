@@ -211,6 +211,7 @@ def duraklari_hazirla(duraklar, rotalar, hatlar):
             satirlar.append(ek[ek.d_durak < DURAK_MAKS_UZAKLIK_M])
     sonuc = pd.concat(satirlar, ignore_index=True).sort_values(["hat_id", "rota_yon", "s_durak"])
     sonuc["durak_sira"] = sonuc.groupby(["hat_id", "rota_yon"]).cumcount() + 1
+    sonuc["DURAK_ADI"] = sonuc.DURAK_ADI.astype(str).str.replace("Çakırbeylı", "Çakırbeyli", regex=False)
     return sonuc[["hat_id", "rota_yon", "durak_sira", "DURAK_ID", "DURAK_ADI",
                   "ENLEM", "BOYLAM", "s_durak"]].reset_index(drop=True)
 
@@ -379,12 +380,19 @@ def metrikler(a, anahtar):
     return m.drop(columns="std_dk").reset_index()
 
 
+# Kaynak veride bazı adlar Türkçe "İ" yerine İngilizce "I" ile yazılmış ("KATIP ÇELEBI").
+# Türkçe kurala göre küçültülünce "Katıp Çelebı" oluyor; bu kelimeler önce düzeltilir.
+KAYNAK_YAZIM = {"ESKI": "ESKİ", "KATIP": "KATİP", "KOZBEYLI": "KOZBEYLİ", "MAHALLESI": "MAHALLESİ",
+                "MERKEZI": "MERKEZİ", "ÇELEBI": "ÇELEBİ", "ÜNIVERSITESI": "ÜNİVERSİTESİ"}
+
+
 def tr_baslik(metin):
     """'BOSTANLI İSKELE' -> 'Bostanlı İskele' (Türkçe I/İ kurallarıyla)."""
     if not isinstance(metin, str):
         return metin
     kelimeler = []
     for k in metin.strip().split():
+        k = KAYNAK_YAZIM.get(k, k)
         kucuk = k.replace("I", "ı").replace("İ", "i").lower()
         ilk = {"i": "İ", "ı": "I"}.get(kucuk[:1], kucuk[:1].upper())
         kelimeler.append(ilk + kucuk[1:])
