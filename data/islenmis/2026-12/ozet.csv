@@ -1,845 +1,845 @@
 hat_id,hat_adi,rota_yon,olcum,medyan_dk,ort_dk,p90_dk,p99_dk,dagilim_cv,yigilma_orani,uzun_bekleme_orani,yon_adi
-8,Güzelbahçe – Fahrettin Altay Aktarma Merkezi,1,99932,25.659,32.4835,54.9195,102.0056,0.577,0.0252,0.255,Fahrettin Altay Aktarma Merkezi yönü
-8,Güzelbahçe – Fahrettin Altay Aktarma Merkezi,2,86752,26.2748,32.1403,53.1525,94.6917,0.5347,0.0246,0.2497,Güzelbahçe yönü
-16,Vatan Mahallesi – Üçyol,1,15420,54.562,69.2284,101.0558,218.4576,0.5132,0.001,0.1682,Üçyol yönü
-16,Vatan Mahallesi – Üçyol,2,13813,56.3423,67.4254,94.6706,181.2881,0.449,0.0187,0.1402,Vatan Mahallesi yönü
-24,Kavacık – Fahrettin Altay Aktarma Merkezi,1,1308,507.9562,417.4609,578.405,706.0805,0.4154,0.3379,0.0,Fahrettin Altay Aktarma Merkezi yönü
-24,Kavacık – Fahrettin Altay Aktarma Merkezi,2,486,517.2418,487.4143,692.2343,705.9684,0.3719,0.0,0.1996,Kavacık yönü
-32,Çimentepe Sitesi – Konak,1,6421,55.1467,60.7236,120.4763,238.0797,0.775,0.0055,0.332,Konak yönü
-32,Çimentepe Sitesi – Konak,2,4946,58.6818,58.1418,88.8105,187.4092,0.6185,0.017,0.2701,Çimentepe Sitesi yönü
-64,Ayakkabıcılar Sitesi – Kemer Aktarma Merkezi,1,18737,43.0396,53.6914,94.8656,238.2013,0.8587,0.0305,0.2526,Kemer Aktarma Merkezi yönü
-64,Ayakkabıcılar Sitesi – Kemer Aktarma Merkezi,2,19710,40.7011,50.1506,85.2473,199.1236,0.7659,0.0219,0.2465,Ayakkabıcılar Sitesi yönü
-72,İşçievleri – Konak,1,39175,23.5118,28.7726,50.8253,96.0589,0.6738,0.0263,0.2563,Konak yönü
-72,İşçievleri – Konak,2,29019,25.5339,30.9911,55.8674,112.1036,0.7389,0.0857,0.2629,İşçievleri yönü
-104,Buca Toplu Konutları – Konak,1,73390,26.7532,34.8186,63.127,129.417,0.7646,0.039,0.2644,Konak yönü
-104,Buca Toplu Konutları – Konak,2,46198,31.7715,40.9062,79.1047,149.6029,0.7838,0.1275,0.2799,Buca Toplu Konutları yönü
-128,Egekent 2 – Egekent Aktarma,1,35502,26.5297,33.6658,59.0141,104.8385,0.5553,0.0085,0.1921,Egekent Aktarma yönü
-128,Egekent 2 – Egekent Aktarma,2,36823,26.8501,33.1841,57.5731,95.5259,0.5696,0.0117,0.1814,Egekent 2 yönü
-136,Örnekköy – Karşıyaka,1,54129,21.4255,26.2547,46.0223,86.3122,0.649,0.023,0.2065,Karşıyaka yönü
-136,Örnekköy – Karşıyaka,2,43326,22.7823,27.0411,47.5735,85.0439,0.627,0.0397,0.2014,Örnekköy yönü
-152,Gaziemir – Konak,1,39174,29.0014,37.5246,72.5431,129.4197,0.6853,0.0478,0.2744,Konak yönü
-152,Gaziemir – Konak,2,51217,27.3597,34.7776,63.3914,122.1611,0.6729,0.0606,0.255,Gaziemir yönü
-168,Evka 4 – Halkapınar Metro,1,81359,15.8013,19.8171,34.4802,64.1683,0.6507,0.0599,0.1764,Halkapınar Metro yönü
-168,Evka 4 – Halkapınar Metro,2,62683,15.9372,19.4724,33.7299,64.3148,0.6454,0.0756,0.1867,Evka 4 yönü
-176,Demirciköy – Adatepe,1,10306,144.7556,183.1648,431.5357,658.6709,0.7824,0.1026,0.1012,Adatepe yönü
-176,Demirciköy – Adatepe,2,6560,210.3209,209.1909,444.7889,595.1276,0.6573,0.1976,0.0974,Demirciköy yönü
-200,Mavişehir Aktarma Merkezi – Havalimanı,1,2731,121.695,663.511,1206.9915,1322.0066,0.8318,0.1304,0.3416,Havalimanı yönü
-200,Mavişehir Aktarma Merkezi – Havalimanı,2,1973,1196.7992,743.2423,1319.2715,1325.9309,0.744,0.3872,0.0456,Mavişehir Aktarma Merkezi yönü
-224,Cennetçeşme – Konak,1,50969,30.343,38.2665,69.9877,141.8612,0.7616,0.0231,0.2505,Konak yönü
-224,Cennetçeşme – Konak,2,39366,31.3393,40.2263,79.3357,139.6347,0.72,0.0409,0.2822,Cennetçeşme yönü
-240,Zübeyde Hanım Mahallesi – Halkapınar Metro 2,1,39089,24.9394,29.7644,51.1708,82.9268,0.5274,0.0086,0.1981,Halkapınar Metro 2 yönü
-240,Zübeyde Hanım Mahallesi – Halkapınar Metro 2,2,40328,25.2054,29.6515,51.0506,82.9305,0.5268,0.0297,0.1995,Zübeyde Hanım Mahallesi yönü
-304,Tınaztepe – Konak,1,57162,15.4962,19.0076,33.6303,62.9463,0.6628,0.067,0.2233,Konak yönü
-304,Tınaztepe – Konak,2,46132,15.3366,19.4468,34.5159,73.9613,0.6736,0.0421,0.229,Tınaztepe yönü
+8,Güzelbahçe – Fahrettin Altay Aktarma Merkezi,1,103050,25.647,32.3645,54.7568,101.3565,0.5749,0.0259,0.251,Fahrettin Altay Aktarma Merkezi yönü
+8,Güzelbahçe – Fahrettin Altay Aktarma Merkezi,2,89538,26.1843,31.9625,52.6419,94.4351,0.5336,0.0251,0.2466,Güzelbahçe yönü
+16,Vatan Mahallesi – Üçyol,1,15584,54.7216,69.7756,101.9228,218.3161,0.5159,0.001,0.177,Üçyol yönü
+16,Vatan Mahallesi – Üçyol,2,13976,56.5719,67.9636,97.2472,184.5151,0.4555,0.0186,0.1478,Vatan Mahallesi yönü
+24,Kavacık – Fahrettin Altay Aktarma Merkezi,1,1372,507.8248,418.9777,580.6532,705.9787,0.418,0.3382,0.0,Fahrettin Altay Aktarma Merkezi yönü
+24,Kavacık – Fahrettin Altay Aktarma Merkezi,2,498,517.7934,491.5396,691.9664,705.9682,0.3688,0.0,0.2149,Kavacık yönü
+32,Çimentepe Sitesi – Konak,1,6593,55.0631,60.6514,120.4663,238.0153,0.7707,0.0056,0.3291,Konak yönü
+32,Çimentepe Sitesi – Konak,2,5084,58.6388,58.3797,89.3413,228.8233,0.631,0.0153,0.2724,Çimentepe Sitesi yönü
+64,Ayakkabıcılar Sitesi – Kemer Aktarma Merkezi,1,19274,43.0464,53.4346,94.1773,237.1579,0.8527,0.0286,0.2488,Kemer Aktarma Merkezi yönü
+64,Ayakkabıcılar Sitesi – Kemer Aktarma Merkezi,2,20234,41.0447,50.0646,84.8276,198.0312,0.7591,0.0213,0.2447,Ayakkabıcılar Sitesi yönü
+72,İşçievleri – Konak,1,40000,23.5699,28.877,51.2086,95.5512,0.6718,0.0273,0.2592,Konak yönü
+72,İşçievleri – Konak,2,29913,25.5016,30.8937,55.8916,111.2042,0.7363,0.088,0.264,İşçievleri yönü
+104,Buca Toplu Konutları – Konak,1,75499,26.6417,34.6864,62.9326,128.6765,0.7634,0.0403,0.2633,Konak yönü
+104,Buca Toplu Konutları – Konak,2,47591,31.6999,40.7185,78.7883,148.3233,0.7824,0.1284,0.2786,Buca Toplu Konutları yönü
+128,Egekent 2 – Egekent Aktarma,1,37126,26.5424,33.79,59.0501,108.8819,0.5618,0.0083,0.1942,Egekent Aktarma yönü
+128,Egekent 2 – Egekent Aktarma,2,37887,26.887,33.1558,57.4274,95.4103,0.5673,0.0113,0.1801,Egekent 2 yönü
+136,Örnekköy – Karşıyaka,1,55242,21.5236,26.359,46.1728,86.3578,0.6485,0.0236,0.2095,Karşıyaka yönü
+136,Örnekköy – Karşıyaka,2,44435,22.8318,27.05,47.6351,84.3832,0.6254,0.0407,0.2029,Örnekköy yönü
+152,Gaziemir – Konak,1,40451,28.9022,37.349,72.5777,128.6042,0.6843,0.0462,0.2706,Konak yönü
+152,Gaziemir – Konak,2,52965,27.176,34.5037,62.7762,121.0929,0.6729,0.0609,0.2527,Gaziemir yönü
+168,Evka 4 – Halkapınar Metro,1,83211,15.8048,19.8566,34.5225,65.1113,0.6559,0.0594,0.1755,Halkapınar Metro yönü
+168,Evka 4 – Halkapınar Metro,2,64460,15.8879,19.4462,33.725,64.94,0.6533,0.0762,0.187,Evka 4 yönü
+176,Demirciköy – Adatepe,1,10652,146.0124,183.1861,382.8422,658.6471,0.7772,0.1088,0.1037,Adatepe yönü
+176,Demirciköy – Adatepe,2,6912,208.8924,206.0376,444.1834,596.1489,0.6652,0.2038,0.0946,Demirciköy yönü
+200,Mavişehir Aktarma Merkezi – Havalimanı,1,2793,121.695,663.4941,1206.9517,1321.9295,0.8317,0.1267,0.3487,Havalimanı yönü
+200,Mavişehir Aktarma Merkezi – Havalimanı,2,2001,1196.4082,734.5132,1319.2245,1325.9285,0.7542,0.3958,0.045,Mavişehir Aktarma Merkezi yönü
+224,Cennetçeşme – Konak,1,52075,30.4224,38.328,69.9249,141.6926,0.7566,0.0231,0.2507,Konak yönü
+224,Cennetçeşme – Konak,2,40466,31.3253,40.1843,78.8471,138.6247,0.7167,0.0393,0.2843,Cennetçeşme yönü
+240,Zübeyde Hanım Mahallesi – Halkapınar Metro 2,1,40065,24.9511,29.7732,51.2049,82.7311,0.5281,0.0087,0.197,Halkapınar Metro 2 yönü
+240,Zübeyde Hanım Mahallesi – Halkapınar Metro 2,2,41482,25.2061,29.5569,50.978,82.5726,0.5272,0.0303,0.1975,Zübeyde Hanım Mahallesi yönü
+304,Tınaztepe – Konak,1,58715,15.4913,18.9479,33.4736,62.7519,0.6609,0.0674,0.2221,Konak yönü
+304,Tınaztepe – Konak,2,47349,15.3302,19.4425,34.4929,74.657,0.6765,0.0418,0.2282,Tınaztepe yönü
 328,Evka 3 Metro – Salhane Aktarma Merkezi,1,4485,78.6643,116.5776,253.3879,450.8331,0.7961,0.0,0.2473,Salhane Aktarma Merkezi yönü
-328,Evka 3 Metro – Salhane Aktarma Merkezi,2,1099,133.1298,172.5895,363.7586,648.2176,0.77,0.2011,0.2157,Evka 3 Metro yönü
-344,Evka 2 – Çiğli Aktarma Merkezi,1,22427,28.8815,35.7395,65.3695,117.3079,0.5951,0.0236,0.1715,Çiğli Aktarma Merkezi yönü
-344,Evka 2 – Çiğli Aktarma Merkezi,2,20759,29.4124,37.0453,64.8089,116.884,0.5862,0.0309,0.2247,Evka 2 yönü
-368,Ümit Mahallesi – Bornova Metro,1,33192,20.6165,27.3129,43.5844,123.9663,1.1048,0.0202,0.2088,Bornova Metro yönü
-368,Ümit Mahallesi – Bornova Metro,2,33054,20.6068,25.1648,40.8016,75.9049,0.6691,0.0414,0.1748,Ümit Mahallesi yönü
-472,İşçievleri – Tınaztepe,1,4479,120.2085,140.252,234.291,370.508,0.4475,0.0,0.1208,Tınaztepe yönü
-472,İşçievleri – Tınaztepe,2,3860,122.0708,149.2143,243.3693,554.9027,0.5454,0.0,0.1337,İşçievleri yönü
-480,İnciraltı – Üçkuyular İskele,1,26756,26.2766,34.6442,57.4774,122.6303,0.6747,0.0219,0.2659,Üçkuyular İskele yönü
-480,İnciraltı – Üçkuyular İskele,2,21788,27.0202,34.3397,57.9403,101.0637,0.5814,0.0244,0.2289,İnciraltı yönü
-504,Fuat Edip Baksı – Halkapınar Metro,1,1327,80.3613,196.6293,521.4114,593.4609,0.9669,0.0,0.1854,Halkapınar Metro yönü
-504,Fuat Edip Baksı – Halkapınar Metro,2,1044,80.5487,214.008,532.2498,610.6193,0.9933,0.0048,0.3314,Fuat Edip Baksı yönü
-520,Salih Omurtak – Üçyol Metro,1,27721,40.9358,48.8071,78.2587,143.5811,0.5657,0.0015,0.1931,Üçyol Metro yönü
-520,Salih Omurtak – Üçyol Metro,2,28453,40.5612,46.5102,71.6515,129.1112,0.4923,0.0064,0.1531,Salih Omurtak yönü
-536,Bayraklı Şehir Hastanesi – Şirinyer Aktarma Merkezi,1,5435,65.4092,95.7191,171.4538,475.7759,0.8754,0.035,0.2767,Şirinyer Aktarma Merkezi yönü
-536,Bayraklı Şehir Hastanesi – Şirinyer Aktarma Merkezi,2,5592,53.5519,77.6928,152.2372,311.7704,0.7228,0.0104,0.2062,Bayraklı Şehir Hastanesi yönü
-560,Pınarbaşı – Halkapınar Metro,1,85588,18.1226,20.5382,35.284,65.668,0.5804,0.0275,0.1898,Halkapınar Metro yönü
-560,Pınarbaşı – Halkapınar Metro,2,71299,18.0007,20.3834,35.2759,59.6991,0.5458,0.0349,0.1687,Pınarbaşı yönü
-568,Evka 4 – Bornova Metro,1,89440,18.3057,22.1528,36.7532,71.0088,0.6044,0.0624,0.2003,Bornova Metro yönü
-568,Evka 4 – Bornova Metro,2,78890,17.3188,20.7936,35.0219,71.0117,0.6476,0.0822,0.2005,Evka 4 yönü
-584,İnönü Mahallesi – Bornova Metro,1,4832,23.5424,72.9872,425.0396,500.5436,1.778,0.011,0.2804,Bornova Metro yönü
-584,İnönü Mahallesi – Bornova Metro,2,4554,26.086,70.4084,112.6357,474.0515,1.7359,0.0198,0.2734,İnönü Mahallesi yönü
-608,Egekent 2 – İzmir Otogar,1,70885,32.7894,38.2315,62.6458,105.4331,0.4807,0.0433,0.2093,İzmir Otogar yönü
-608,Egekent 2 – İzmir Otogar,2,57815,33.8838,38.4539,64.433,119.3383,0.5259,0.0786,0.1806,Egekent 2 yönü
-616,Kaymakçı – Ödemiş,1,35180,28.7123,34.8097,54.9237,87.3897,0.4677,0.0029,0.185,Ödemiş yönü
-616,Kaymakçı – Ödemiş,2,30283,30.326,35.6586,58.032,106.418,0.5216,0.0062,0.1883,Kaymakçı yönü
-640,Sığacık – Seferihisar,1,22909,46.8607,63.7473,91.2191,180.9851,0.5005,0.0053,0.2833,Seferihisar yönü
-640,Sığacık – Seferihisar,2,23286,46.7128,64.0383,91.9,183.1009,0.5647,0.0127,0.2551,Sığacık yönü
-648,Gazi Mahallesi – Menemen Aktarma Merkezi,1,31268,49.8741,57.383,97.5324,149.5187,0.4006,0.0,0.1581,Menemen Aktarma Merkezi yönü
-648,Gazi Mahallesi – Menemen Aktarma Merkezi,2,27199,50.9644,59.5119,100.2934,155.3233,0.4396,0.0086,0.1759,Gazi Mahallesi yönü
-664,Yeni Foça – Eski Foça,1,18526,46.2346,55.2527,90.9154,142.792,0.3996,0.0,0.1612,Eski Foça yönü
-664,Yeni Foça – Eski Foça,2,21579,46.3599,54.355,90.1257,109.1649,0.3562,0.0,0.1476,Yeni Foça yönü
-680,Bozyaka – Lozan Meydanı,1,54635,13.3814,16.9388,31.8548,64.7476,0.7471,0.0811,0.2489,Lozan Meydanı yönü
-680,Bozyaka – Lozan Meydanı,2,38458,15.0543,20.7822,40.9783,96.116,0.877,0.1047,0.3035,Bozyaka yönü
-712,Pancar Aktarma Merkezi – Torbalı,1,140881,28.4989,33.049,60.2988,131.1095,0.7152,0.1044,0.2459,Torbalı yönü
-712,Pancar Aktarma Merkezi – Torbalı,2,127774,27.0591,30.7848,57.1935,105.253,0.6509,0.1044,0.2164,Pancar Aktarma Merkezi yönü
-728,Kısık Sanayi – Sarnıç Aktarma Merkezi,1,9606,77.0952,81.4839,128.3094,491.9016,0.9092,0.0002,0.2565,Sarnıç Aktarma Merkezi yönü
-728,Kısık Sanayi – Sarnıç Aktarma Merkezi,2,10237,49.0639,73.4826,124.275,473.0327,0.9269,0.0,0.2312,Kısık Sanayi yönü
-744,Foça – Hatundere Aktarma Merkezi,1,97582,24.4808,27.3593,49.547,85.3635,0.5889,0.072,0.1757,Hatundere Aktarma Merkezi yönü
-744,Foça – Hatundere Aktarma Merkezi,2,85704,26.2135,28.7352,51.8166,102.4994,0.6672,0.1424,0.1712,Foça yönü
-752,Buruncuk – Hatundere Aktarma Merkezi,1,18724,32.895,42.9478,65.021,126.0429,0.5392,0.0121,0.2173,Hatundere Aktarma Merkezi yönü
-752,Buruncuk – Hatundere Aktarma Merkezi,2,20253,34.0475,42.2083,67.1745,130.8038,0.5687,0.0251,0.1518,Buruncuk yönü
-760,Çeşme-urla,1,31716,61.908,77.479,123.557,240.7358,0.5475,0.0574,0.2041,Çeşme-urla yönü
-760,Çeşme-urla,2,31490,61.807,79.4215,125.5766,235.8397,0.5794,0.0449,0.263,Çeşme-urla yönü
-768,Vişneli – Kemalpaşa,1,4732,138.8564,200.6334,365.8519,639.4807,0.7203,0.1538,0.0499,Kemalpaşa yönü
-768,Vişneli – Kemalpaşa,2,3705,141.1112,199.7798,364.016,505.2537,0.6847,0.1142,0.0866,Vişneli yönü
-776,Doğanbey – Cumaovası Aktarma Merkezi,1,82403,35.2513,45.0996,78.5538,135.2964,0.5467,0.0101,0.2351,Cumaovası Aktarma Merkezi yönü
-776,Doğanbey – Cumaovası Aktarma Merkezi,2,80729,35.0516,43.8337,71.1938,132.1738,0.5273,0.014,0.2614,Doğanbey yönü
-784,Doğancılar – Torbalı,1,7020,171.8534,251.7085,480.7628,641.3616,0.5638,0.0158,0.0742,Torbalı yönü
-784,Doğancılar – Torbalı,2,6599,168.535,239.2679,481.4059,751.7222,0.5854,0.0485,0.0755,Doğancılar yönü
-792,Gölova – Cumaovası Aktarma Merkezi,1,6113,59.8914,242.764,531.5773,578.3109,0.9656,0.3136,0.0,Cumaovası Aktarma Merkezi yönü
-792,Gölova – Cumaovası Aktarma Merkezi,2,5565,54.3951,246.4,567.7914,587.3569,0.9952,0.3139,0.0,Gölova yönü
-800,Menemen Aktarma – Bornova Metro,1,253364,9.8748,11.9495,23.8612,44.7355,0.7939,0.1983,0.2566,Bornova Metro yönü
-800,Menemen Aktarma – Bornova Metro,2,241141,10.1764,12.1689,24.2755,46.8587,0.8125,0.2074,0.262,Menemen Aktarma yönü
-808,Cumaovası Aktarma Merkezi – Esbaş Aktarma Merkezi,1,59730,27.6301,33.0122,57.1437,113.4905,0.6042,0.0485,0.1782,Esbaş Aktarma Merkezi yönü
-808,Cumaovası Aktarma Merkezi – Esbaş Aktarma Merkezi,2,55177,29.5243,34.9383,58.129,107.6986,0.5749,0.0485,0.1819,Cumaovası Aktarma Merkezi yönü
-816,Çiğli Bölge Eğitim Hastanesi – Egekent Aktarma Merkezi,1,7159,120.1254,125.232,226.1013,610.9965,0.7425,0.0,0.1999,Egekent Aktarma Merkezi yönü
-816,Çiğli Bölge Eğitim Hastanesi – Egekent Aktarma Merkezi,2,6050,125.5189,131.8446,141.6803,269.762,0.2932,0.0,0.0769,Çiğli Bölge Eğitim Hastanesi yönü
-832,Yukarıcuma – Bergama,1,1001,442.1269,338.8388,481.2348,623.7535,0.4747,0.0609,0.0,Bergama yönü
-832,Yukarıcuma – Bergama,2,1098,449.119,360.3856,479.2257,490.3289,0.4585,0.0328,0.0,Yukarıcuma yönü
-848,Koyundere – Ulukent Aktarma Merkezi 1,1,40084,32.7218,38.1058,69.0604,145.4879,0.7011,0.0425,0.2661,Ulukent Aktarma Merkezi 1 yönü
-848,Koyundere – Ulukent Aktarma Merkezi 1,2,23738,32.3889,39.4888,70.0239,144.8371,0.6676,0.0255,0.2577,Koyundere yönü
-912,Egekent Aktarma Merkezi – Alsancak Gar,1,59905,14.2474,17.561,31.855,55.6729,0.6127,0.0342,0.2117,Alsancak Gar yönü
-912,Egekent Aktarma Merkezi – Alsancak Gar,2,49297,14.9354,18.1015,31.9144,56.9739,0.5947,0.0441,0.214,Egekent Aktarma Merkezi yönü
-920,Çiğli – Konak,1,1948,1199.4607,724.7743,1321.2107,1326.1393,0.7677,0.4553,0.0,Konak yönü
-920,Çiğli – Konak,2,2232,1197.4878,669.758,1212.3397,1317.6701,0.8223,0.3754,0.0672,Çiğli yönü
-936,Kınık – Aliağa Aktarma Merkezi,1,1431,315.7031,445.4068,626.0038,628.9227,0.3457,0.1132,0.0,Aliağa Aktarma Merkezi yönü
-936,Kınık – Aliağa Aktarma Merkezi,2,2082,309.8684,318.7954,321.8428,622.7544,0.1713,0.0,0.0307,Kınık yönü
-976,Mordoğan – Yeniliman,1,2535,432.6156,308.2146,444.3134,602.7355,0.4888,0.0,0.2004,Yeniliman yönü
-976,Mordoğan – Yeniliman,2,2435,427.6131,312.4951,441.043,595.4094,0.4933,0.0,0.0702,Mordoğan yönü
-984,Urla – Fahrettin Altay Aktarma Merkezi,1,137843,27.2612,32.3244,54.6228,92.4327,0.5208,0.0382,0.2175,Fahrettin Altay Aktarma Merkezi yönü
-984,Urla – Fahrettin Altay Aktarma Merkezi,2,135027,27.0547,31.6314,53.6516,88.753,0.5146,0.0436,0.1992,Urla yönü
-9,Özzümrüt Evleri – Siteler,1,9539,119.8937,141.7294,238.1018,509.9761,0.4975,0.0,0.1621,Siteler yönü
-9,Özzümrüt Evleri – Siteler,2,10817,118.9915,132.9742,240.6584,389.3807,0.5201,0.0874,0.1466,Özzümrüt Evleri yönü
-17,Uzundere Toplu Konutları – Fahrettin Altay Aktarma Merkezi,1,26561,19.6925,23.2076,39.9445,75.8011,0.5776,0.02,0.2042,Fahrettin Altay Aktarma Merkezi yönü
-17,Uzundere Toplu Konutları – Fahrettin Altay Aktarma Merkezi,2,14048,20.3737,27.7698,51.3139,118.6853,0.8122,0.0219,0.2821,Uzundere Toplu Konutları yönü
-25,Oyunlar Köyü – Üçkuyular İskele,1,10952,35.1412,41.5518,70.0446,139.091,0.5836,0.0055,0.2241,Üçkuyular İskele yönü
-25,Oyunlar Köyü – Üçkuyular İskele,2,8052,34.1964,40.4593,69.7053,141.0625,0.6177,0.0055,0.2084,Oyunlar Köyü yönü
-33,Kadifekale – Konak,1,13486,22.7634,36.9047,72.7779,234.4153,1.1946,0.1297,0.2727,Konak yönü
-33,Kadifekale – Konak,2,25532,17.0329,20.4041,35.8801,59.5525,0.5823,0.0479,0.179,Kadifekale yönü
-41,Levent – Gümrük,1,5287,29.3364,43.7497,69.9795,516.268,1.3383,0.0844,0.2824,Gümrük yönü
-41,Levent – Gümrük,2,5104,27.8583,47.4543,76.5229,511.3093,1.4129,0.0527,0.3254,Levent yönü
-49,Tepecik Eğitim Ve Araştırma Hastanesi – Lozan Meydanı,1,1884,44.9114,51.0007,79.5088,301.1941,0.9061,0.1884,0.1407,Lozan Meydanı yönü
-57,Altındağ – Kemer Aktarma Merkezi,1,10539,42.0364,62.2654,84.3618,399.3614,0.861,0.0,0.262,Kemer Aktarma Merkezi yönü
-57,Altındağ – Kemer Aktarma Merkezi,2,8786,43.0046,57.0553,82.5253,185.9196,0.5551,0.0088,0.2411,Altındağ yönü
-89,Cennetoğlu – Üçyol Metro,1,7207,44.6391,47.5778,75.361,174.6198,0.8335,0.0031,0.2725,Üçyol Metro yönü
-89,Cennetoğlu – Üçyol Metro,2,5904,44.3926,49.4572,89.6874,222.6472,0.886,0.0058,0.2371,Cennetoğlu yönü
-105,Çamlıkule – Konak,1,65242,17.548,23.1466,42.8098,81.3938,0.6627,0.0286,0.2289,Konak yönü
-105,Çamlıkule – Konak,2,50383,19.9634,25.1291,47.1362,92.5303,0.8414,0.1152,0.2467,Çamlıkule yönü
-121,Mavişehir Aktarma Merkezi – Konak,1,47057,31.455,39.3728,62.485,123.1441,0.5398,0.0157,0.1918,Konak yönü
-121,Mavişehir Aktarma Merkezi – Konak,2,37927,33.8686,40.4688,67.0949,126.2989,0.5549,0.0381,0.1952,Mavişehir Aktarma Merkezi yönü
-137,Yamanlar – Karşıyaka,1,25807,31.7138,40.3625,73.6849,149.4985,0.6561,0.0074,0.2704,Karşıyaka yönü
-137,Yamanlar – Karşıyaka,2,24445,30.7628,36.1718,62.7782,99.2842,0.5502,0.0072,0.2006,Yamanlar yönü
-153,Çamkule – Kemer Aktarma Merkezi,1,22644,29.4797,33.0539,50.7056,103.2881,0.5146,0.0035,0.0987,Kemer Aktarma Merkezi yönü
-153,Çamkule – Kemer Aktarma Merkezi,2,18063,29.9438,35.0213,58.5607,99.8602,0.488,0.0162,0.1557,Çamkule yönü
-177,Kaynaklar – Adatepe,1,11966,97.9775,100.2991,126.8852,402.7634,0.6268,0.1492,0.0917,Adatepe yönü
-177,Kaynaklar – Adatepe,2,8787,96.048,112.6392,209.2688,436.2562,0.769,0.0322,0.2684,Kaynaklar yönü
-193,Yurtoğlu – Konak,1,57463,21.8788,28.7175,52.3195,94.5797,0.611,0.02,0.2476,Konak yönü
-193,Yurtoğlu – Konak,2,48670,23.2908,29.1836,51.499,93.8798,0.6079,0.042,0.264,Yurtoğlu yönü
-233,Esbaş Aktarma Merkezi – Konak,1,62733,22.116,26.6198,45.6786,98.2139,0.6352,0.0405,0.1958,Konak yönü
-233,Esbaş Aktarma Merkezi – Konak,2,54292,23.4429,28.6017,50.8626,100.5701,0.6641,0.0565,0.2224,Esbaş Aktarma Merkezi yönü
-249,Evka 4 – Kemer,1,88617,19.8159,25.9384,46.6493,98.4628,0.7136,0.0473,0.2271,Kemer yönü
-249,Evka 4 – Kemer,2,81521,20.9298,26.3041,48.062,91.4326,0.6635,0.0622,0.2277,Evka 4 yönü
-305,2. İnönü Mahallesi – Fahrettin Altay Aktarma Merkezi,1,9482,60.1447,64.464,83.4178,278.6301,0.7161,0.0,0.1848,Fahrettin Altay Aktarma Merkezi yönü
-305,2. İnönü Mahallesi – Fahrettin Altay Aktarma Merkezi,2,8675,60.4591,63.6449,73.7735,209.4725,0.7219,0.0012,0.2161,2. İnönü Mahallesi yönü
+328,Evka 3 Metro – Salhane Aktarma Merkezi,2,1192,140.2381,175.4902,367.9836,646.6147,0.7546,0.1753,0.2374,Evka 3 Metro yönü
+344,Evka 2 – Çiğli Aktarma Merkezi,1,23064,28.8506,35.6804,65.0679,114.6824,0.5918,0.0232,0.1685,Çiğli Aktarma Merkezi yönü
+344,Evka 2 – Çiğli Aktarma Merkezi,2,21401,29.3061,36.9296,64.6562,116.891,0.5895,0.0315,0.2219,Evka 2 yönü
+368,Ümit Mahallesi – Bornova Metro,1,34045,20.6775,27.312,43.638,122.4406,1.0935,0.0197,0.2108,Bornova Metro yönü
+368,Ümit Mahallesi – Bornova Metro,2,33976,20.5974,25.1485,40.8486,75.6374,0.6659,0.041,0.1758,Ümit Mahallesi yönü
+472,İşçievleri – Tınaztepe,1,4585,120.2782,140.1655,234.01,370.327,0.4443,0.0,0.1197,Tınaztepe yönü
+472,İşçievleri – Tınaztepe,2,4006,122.2472,148.9613,243.373,521.9939,0.5392,0.0,0.1331,İşçievleri yönü
+480,İnciraltı – Üçkuyular İskele,1,27609,26.2388,34.485,56.7674,119.6427,0.6709,0.0221,0.2608,Üçkuyular İskele yönü
+480,İnciraltı – Üçkuyular İskele,2,22448,26.9541,34.2184,57.3755,101.2633,0.5801,0.0238,0.2238,İnciraltı yönü
+504,Fuat Edip Baksı – Halkapınar Metro,1,1362,80.7097,202.8058,527.8011,593.6713,0.9557,0.0,0.196,Halkapınar Metro yönü
+504,Fuat Edip Baksı – Halkapınar Metro,2,1063,80.7684,220.2239,534.1427,609.8411,0.9792,0.0047,0.3434,Fuat Edip Baksı yönü
+520,Salih Omurtak – Üçyol Metro,1,28516,40.9349,48.6715,77.9059,142.831,0.5627,0.0014,0.1913,Üçyol Metro yönü
+520,Salih Omurtak – Üçyol Metro,2,28780,40.4935,46.3634,71.5956,127.1269,0.4865,0.0062,0.1531,Salih Omurtak yönü
+536,Bayraklı Şehir Hastanesi – Şirinyer Aktarma Merkezi,1,5617,65.7777,95.4972,170.5094,475.4085,0.8648,0.0372,0.2653,Şirinyer Aktarma Merkezi yönü
+536,Bayraklı Şehir Hastanesi – Şirinyer Aktarma Merkezi,2,5759,53.5567,77.382,151.7068,310.5313,0.7173,0.0101,0.2085,Bayraklı Şehir Hastanesi yönü
+560,Pınarbaşı – Halkapınar Metro,1,87797,18.1411,20.5334,35.2338,65.1911,0.5773,0.0269,0.1878,Halkapınar Metro yönü
+560,Pınarbaşı – Halkapınar Metro,2,73303,18.0071,20.3488,35.1498,59.3618,0.5428,0.0344,0.1669,Pınarbaşı yönü
+568,Evka 4 – Bornova Metro,1,92094,18.1946,22.0717,36.5955,70.5178,0.6048,0.0627,0.1986,Bornova Metro yönü
+568,Evka 4 – Bornova Metro,2,81582,17.2183,20.656,34.8238,69.8803,0.6486,0.0824,0.1974,Evka 4 yönü
+584,İnönü Mahallesi – Bornova Metro,1,4971,23.4933,74.1657,425.6306,500.3613,1.7775,0.0095,0.281,Bornova Metro yönü
+584,İnönü Mahallesi – Bornova Metro,2,4682,26.125,71.6534,129.1474,479.0367,1.7354,0.0192,0.2762,İnönü Mahallesi yönü
+608,Egekent 2 – İzmir Otogar,1,72642,32.7546,38.2746,62.7076,105.8123,0.4809,0.0425,0.2109,İzmir Otogar yönü
+608,Egekent 2 – İzmir Otogar,2,59485,33.8719,38.4658,64.6606,117.9057,0.5264,0.0791,0.1827,Egekent 2 yönü
+616,Kaymakçı – Ödemiş,1,36002,28.6842,34.7689,54.8148,86.4031,0.4655,0.0029,0.1859,Ödemiş yönü
+616,Kaymakçı – Ödemiş,2,31049,30.2412,35.5618,57.9074,106.4094,0.5204,0.006,0.1879,Kaymakçı yönü
+640,Sığacık – Seferihisar,1,23534,46.8393,63.6576,91.239,180.9037,0.4978,0.0065,0.2795,Seferihisar yönü
+640,Sığacık – Seferihisar,2,23998,46.7322,63.8781,91.8813,182.7111,0.561,0.0123,0.2513,Sığacık yönü
+648,Gazi Mahallesi – Menemen Aktarma Merkezi,1,31874,49.9755,57.8206,98.2222,149.2568,0.4034,0.0,0.1652,Menemen Aktarma Merkezi yönü
+648,Gazi Mahallesi – Menemen Aktarma Merkezi,2,27804,50.9858,59.7833,100.6356,154.816,0.4402,0.0084,0.1804,Gazi Mahallesi yönü
+664,Yeni Foça – Eski Foça,1,19024,46.2411,55.2551,90.9404,137.8754,0.3984,0.0,0.1614,Eski Foça yönü
+664,Yeni Foça – Eski Foça,2,22124,46.3739,54.268,90.0671,109.3349,0.3552,0.0,0.1458,Yeni Foça yönü
+680,Bozyaka – Lozan Meydanı,1,55974,13.3924,16.9426,31.8633,64.4234,0.7457,0.0797,0.2499,Lozan Meydanı yönü
+680,Bozyaka – Lozan Meydanı,2,39768,14.9944,20.637,40.8251,95.8088,0.8771,0.1045,0.3027,Bozyaka yönü
+712,Pancar Aktarma Merkezi – Torbalı,1,144321,28.4552,33.0726,60.4164,130.8656,0.715,0.1045,0.2448,Torbalı yönü
+712,Pancar Aktarma Merkezi – Torbalı,2,130262,27.0197,30.7381,57.0655,104.456,0.6475,0.1042,0.2155,Pancar Aktarma Merkezi yönü
+728,Kısık Sanayi – Sarnıç Aktarma Merkezi,1,9951,77.0263,80.8699,126.303,491.8506,0.9035,0.0002,0.2538,Sarnıç Aktarma Merkezi yönü
+728,Kısık Sanayi – Sarnıç Aktarma Merkezi,2,10546,48.7163,73.4394,124.3422,473.0159,0.9192,0.0,0.2314,Kısık Sanayi yönü
+744,Foça – Hatundere Aktarma Merkezi,1,100101,24.4689,27.3081,49.4652,85.1293,0.5883,0.0727,0.175,Hatundere Aktarma Merkezi yönü
+744,Foça – Hatundere Aktarma Merkezi,2,88185,26.1668,28.6443,51.7218,100.7289,0.6649,0.1426,0.1712,Foça yönü
+752,Buruncuk – Hatundere Aktarma Merkezi,1,18743,32.7839,42.5235,64.7103,124.4156,0.5287,0.0128,0.213,Hatundere Aktarma Merkezi yönü
+752,Buruncuk – Hatundere Aktarma Merkezi,2,20781,34.0719,42.2158,67.1703,130.5031,0.5663,0.0274,0.1535,Buruncuk yönü
+760,Çeşme-urla,1,32925,62.0709,77.9673,123.7095,240.7897,0.5488,0.0566,0.2031,Çeşme-urla yönü
+760,Çeşme-urla,2,32184,61.8442,79.3602,125.3753,235.84,0.5772,0.046,0.2626,Çeşme-urla yönü
+768,Vişneli – Kemalpaşa,1,4938,138.8894,200.8403,365.607,639.4787,0.7145,0.1499,0.0478,Kemalpaşa yönü
+768,Vişneli – Kemalpaşa,2,3861,141.3712,202.592,363.868,505.3156,0.6771,0.1096,0.0922,Vişneli yönü
+776,Doğanbey – Cumaovası Aktarma Merkezi,1,84409,35.265,45.2284,78.9528,135.1076,0.5475,0.0103,0.2377,Cumaovası Aktarma Merkezi yönü
+776,Doğanbey – Cumaovası Aktarma Merkezi,2,82566,35.1151,44.0646,71.8234,133.0875,0.5296,0.0141,0.2661,Doğanbey yönü
+784,Doğancılar – Torbalı,1,7403,170.9037,250.7202,453.9491,641.2761,0.56,0.015,0.0704,Torbalı yönü
+784,Doğancılar – Torbalı,2,6920,168.9006,240.5782,481.0278,750.7999,0.5758,0.0464,0.0827,Doğancılar yönü
+792,Gölova – Cumaovası Aktarma Merkezi,1,6321,60.0258,245.2899,531.5763,581.7656,0.9578,0.3181,0.0,Cumaovası Aktarma Merkezi yönü
+792,Gölova – Cumaovası Aktarma Merkezi,2,5774,54.8672,248.6837,567.8596,587.3272,0.9864,0.3197,0.0,Gölova yönü
+800,Menemen Aktarma – Bornova Metro,1,259264,9.8785,11.968,23.9447,44.9343,0.7959,0.1985,0.2567,Bornova Metro yönü
+800,Menemen Aktarma – Bornova Metro,2,247380,10.1448,12.1755,24.399,46.8216,0.8136,0.2065,0.2624,Menemen Aktarma yönü
+808,Cumaovası Aktarma Merkezi – Esbaş Aktarma Merkezi,1,61367,27.4658,32.9624,57.2758,113.2517,0.6048,0.0487,0.1786,Esbaş Aktarma Merkezi yönü
+808,Cumaovası Aktarma Merkezi – Esbaş Aktarma Merkezi,2,56808,29.4334,34.8328,57.9239,107.5173,0.5757,0.0504,0.1827,Cumaovası Aktarma Merkezi yönü
+816,Çiğli Bölge Eğitim Hastanesi – Egekent Aktarma Merkezi,1,7374,120.603,126.0744,227.5705,609.3453,0.7334,0.0,0.1989,Egekent Aktarma Merkezi yönü
+816,Çiğli Bölge Eğitim Hastanesi – Egekent Aktarma Merkezi,2,6295,125.5965,132.6583,142.5258,269.646,0.2975,0.0,0.082,Çiğli Bölge Eğitim Hastanesi yönü
+832,Yukarıcuma – Bergama,1,1051,443.165,343.9414,480.9915,623.7279,0.4612,0.058,0.0,Bergama yönü
+832,Yukarıcuma – Bergama,2,1151,449.7316,364.5312,478.4698,490.3229,0.4458,0.0313,0.0,Yukarıcuma yönü
+848,Koyundere – Ulukent Aktarma Merkezi 1,1,40720,32.8801,38.4995,69.2831,148.9361,0.7032,0.0421,0.2743,Ulukent Aktarma Merkezi 1 yönü
+848,Koyundere – Ulukent Aktarma Merkezi 1,2,24165,32.5363,39.939,70.2044,145.2575,0.6747,0.0251,0.2639,Koyundere yönü
+912,Egekent Aktarma Merkezi – Alsancak Gar,1,61263,14.2728,17.6058,31.8681,55.7355,0.6122,0.0334,0.2126,Alsancak Gar yönü
+912,Egekent Aktarma Merkezi – Alsancak Gar,2,50564,14.9617,18.1102,31.9613,56.9749,0.5931,0.0438,0.214,Egekent Aktarma Merkezi yönü
+920,Çiğli – Konak,1,2083,1199.5115,723.4804,1320.5687,1326.1108,0.7685,0.4561,0.0,Konak yönü
+920,Çiğli – Konak,2,2378,1198.8782,682.7156,1212.5633,1322.8586,0.8074,0.3709,0.0639,Çiğli yönü
+936,Kınık – Aliağa Aktarma Merkezi,1,1512,315.3642,433.993,625.8543,628.9111,0.3501,0.0966,0.0,Aliağa Aktarma Merkezi yönü
+936,Kınık – Aliağa Aktarma Merkezi,2,2254,310.2654,318.2833,321.4287,622.7426,0.165,0.0,0.0284,Kınık yönü
+976,Mordoğan – Yeniliman,1,2731,433.6489,310.7608,445.4284,602.4577,0.4904,0.0,0.2029,Yeniliman yönü
+976,Mordoğan – Yeniliman,2,2629,426.84,311.1175,440.4166,595.3654,0.492,0.0,0.065,Mordoğan yönü
+984,Urla – Fahrettin Altay Aktarma Merkezi,1,140934,27.3603,32.4597,54.9002,93.0594,0.5255,0.039,0.219,Fahrettin Altay Aktarma Merkezi yönü
+984,Urla – Fahrettin Altay Aktarma Merkezi,2,138164,27.1573,31.7388,53.7696,88.6996,0.513,0.0433,0.2004,Urla yönü
+9,Özzümrüt Evleri – Siteler,1,9779,119.9694,142.4415,238.3467,509.7432,0.493,0.0,0.1663,Siteler yönü
+9,Özzümrüt Evleri – Siteler,2,11075,119.1336,133.9086,241.3731,388.7287,0.5161,0.0853,0.151,Özzümrüt Evleri yönü
+17,Uzundere Toplu Konutları – Fahrettin Altay Aktarma Merkezi,1,27295,19.6815,23.169,39.926,75.3779,0.5751,0.0201,0.2039,Fahrettin Altay Aktarma Merkezi yönü
+17,Uzundere Toplu Konutları – Fahrettin Altay Aktarma Merkezi,2,14463,20.3776,27.6795,50.8955,117.609,0.8096,0.0221,0.2832,Uzundere Toplu Konutları yönü
+25,Oyunlar Köyü – Üçkuyular İskele,1,11257,35.1256,41.4494,70.0177,138.5123,0.5799,0.0053,0.2211,Üçkuyular İskele yönü
+25,Oyunlar Köyü – Üçkuyular İskele,2,8292,34.1573,40.3581,69.6279,140.9295,0.6134,0.0052,0.2082,Oyunlar Köyü yönü
+33,Kadifekale – Konak,1,13800,22.9489,37.0392,72.9278,231.6597,1.1848,0.1315,0.2709,Konak yönü
+33,Kadifekale – Konak,2,26122,17.0791,20.4732,36.0621,59.6867,0.5809,0.0482,0.1804,Kadifekale yönü
+41,Levent – Gümrük,1,5349,29.1667,44.5334,70.1195,526.0897,1.4009,0.0841,0.2817,Gümrük yönü
+41,Levent – Gümrük,2,5188,27.6641,48.1701,76.6243,518.4042,1.4577,0.0532,0.3258,Levent yönü
+49,Tepecik Eğitim Ve Araştırma Hastanesi – Lozan Meydanı,1,1976,45.2984,50.913,79.4393,301.1025,0.8893,0.1847,0.1387,Lozan Meydanı yönü
+57,Altındağ – Kemer Aktarma Merkezi,1,10921,41.9835,61.8362,84.3978,399.2381,0.8553,0.0,0.2569,Kemer Aktarma Merkezi yönü
+57,Altındağ – Kemer Aktarma Merkezi,2,9110,43.0868,56.648,82.2511,184.607,0.5517,0.0085,0.2335,Altındağ yönü
+89,Cennetoğlu – Üçyol Metro,1,7405,44.3738,47.3863,76.4085,174.1931,0.834,0.003,0.2705,Üçyol Metro yönü
+89,Cennetoğlu – Üçyol Metro,2,6070,44.3697,49.3823,89.6954,222.5012,0.8837,0.0056,0.2384,Cennetoğlu yönü
+105,Çamlıkule – Konak,1,66929,17.5191,23.0947,42.6995,81.1789,0.6617,0.0282,0.2276,Konak yönü
+105,Çamlıkule – Konak,2,51935,19.9239,25.0296,46.8713,92.1457,0.8381,0.1156,0.247,Çamlıkule yönü
+121,Mavişehir Aktarma Merkezi – Konak,1,48509,31.4328,39.1893,62.1512,122.723,0.5366,0.0152,0.1896,Konak yönü
+121,Mavişehir Aktarma Merkezi – Konak,2,39182,33.6889,40.2262,66.2876,124.6756,0.5533,0.038,0.1922,Mavişehir Aktarma Merkezi yönü
+137,Yamanlar – Karşıyaka,1,26533,31.6889,40.2725,72.2293,149.1148,0.6518,0.0072,0.268,Karşıyaka yönü
+137,Yamanlar – Karşıyaka,2,25153,30.7848,36.1084,62.5387,99.0715,0.5463,0.007,0.1986,Yamanlar yönü
+153,Çamkule – Kemer Aktarma Merkezi,1,22838,29.4998,33.3298,51.2353,103.721,0.521,0.0035,0.105,Kemer Aktarma Merkezi yönü
+153,Çamkule – Kemer Aktarma Merkezi,2,18369,29.9345,35.0225,58.6362,99.8355,0.4872,0.0161,0.1568,Çamkule yönü
+177,Kaynaklar – Adatepe,1,12248,98.6009,100.6073,138.1921,402.7222,0.6203,0.1473,0.0916,Adatepe yönü
+177,Kaynaklar – Adatepe,2,8968,96.4744,113.3236,209.5541,436.0114,0.7633,0.0319,0.2685,Kaynaklar yönü
+193,Yurtoğlu – Konak,1,59025,21.9002,28.6536,52.2312,94.3538,0.6095,0.021,0.2455,Konak yönü
+193,Yurtoğlu – Konak,2,50253,23.2333,29.0162,50.9747,93.5419,0.6071,0.043,0.2612,Yurtoğlu yönü
+233,Esbaş Aktarma Merkezi – Konak,1,64562,22.0611,26.4963,45.5239,97.9269,0.6319,0.0404,0.1934,Konak yönü
+233,Esbaş Aktarma Merkezi – Konak,2,56192,23.3137,28.3575,50.3906,100.2515,0.663,0.0567,0.2188,Esbaş Aktarma Merkezi yönü
+249,Evka 4 – Kemer,1,90552,19.8647,26.009,47.1761,97.281,0.7122,0.047,0.2287,Kemer yönü
+249,Evka 4 – Kemer,2,83712,20.9072,26.3124,48.5346,92.3314,0.6671,0.0634,0.2291,Evka 4 yönü
+305,2. İnönü Mahallesi – Fahrettin Altay Aktarma Merkezi,1,10050,60.1973,64.8724,90.5262,278.6109,0.7136,0.0,0.1894,Fahrettin Altay Aktarma Merkezi yönü
+305,2. İnönü Mahallesi – Fahrettin Altay Aktarma Merkezi,2,8947,60.5055,63.401,73.7371,208.5955,0.7167,0.0018,0.2128,2. İnönü Mahallesi yönü
 313,Yeni Mezarlık – Bornova Metro,1,65,82.0188,89.9112,137.3918,141.4181,0.3004,0.0,0.1692,Bornova Metro yönü
 313,Yeni Mezarlık – Bornova Metro,2,54,60.3144,68.8292,114.4882,136.5441,0.35,0.0,0.1111,Yeni Mezarlık yönü
-321,Çamlı – Fahrettin Altay Aktarma Merkezi,1,58358,46.3171,58.1484,95.1404,188.0096,0.719,0.053,0.1951,Fahrettin Altay Aktarma Merkezi yönü
-321,Çamlı – Fahrettin Altay Aktarma Merkezi,2,58115,46.7815,57.1927,92.6582,185.3521,0.5964,0.0159,0.1846,Çamlı yönü
-329,Güzeltepe – Çiğli Aktarma Merkezi,1,17066,36.1957,44.7075,73.0293,145.1501,0.643,0.0165,0.2581,Çiğli Aktarma Merkezi yönü
-329,Güzeltepe – Çiğli Aktarma Merkezi,2,19453,36.1841,42.3359,71.1111,136.3904,0.5473,0.0054,0.2285,Güzeltepe yönü
-353,Gaziemir – Tınaztepe,1,54000,27.6714,36.6939,71.3167,140.3734,0.769,0.0744,0.2709,Tınaztepe yönü
-353,Gaziemir – Tınaztepe,2,75195,27.5044,35.8434,67.5767,137.0133,0.73,0.0678,0.2445,Gaziemir yönü
-361,Bahriye Üçok – Karşıyaka İskele,1,13459,32.7866,46.1062,62.6783,176.6229,0.6645,0.0087,0.2757,Karşıyaka İskele yönü
-361,Bahriye Üçok – Karşıyaka İskele,2,13256,32.7229,42.5546,61.6992,119.435,0.4602,0.0009,0.2348,Bahriye Üçok yönü
-417,Buca Koop – Konak,1,29117,24.5231,28.9492,51.6741,102.3961,0.7027,0.03,0.2112,Konak yönü
-417,Buca Koop – Konak,2,22381,24.4353,30.2967,52.2461,107.1411,0.6841,0.033,0.2137,Buca Koop yönü
-441,Çınartepe – Şirinyer Aktarma Merkezi,1,17926,40.139,48.4702,80.976,168.0894,0.6769,0.0196,0.2391,Şirinyer Aktarma Merkezi yönü
-441,Çınartepe – Şirinyer Aktarma Merkezi,2,14075,39.7699,47.0967,80.8317,160.5649,0.6425,0.0401,0.2279,Çınartepe yönü
-449,İzyuva – Evka 3 Metro,1,7002,36.5627,44.615,77.6503,231.6188,0.8558,0.0407,0.3086,Evka 3 Metro yönü
-449,İzyuva – Evka 3 Metro,2,12341,21.5935,34.7653,60.9858,158.7105,0.8828,0.0116,0.2206,İzyuva yönü
-465,Tınaztepe – Konak,1,56755,17.0058,22.1774,42.4073,84.2583,0.759,0.0792,0.2584,Konak yönü
-465,Tınaztepe – Konak,2,51822,19.2748,24.0704,49.43,97.7781,0.8529,0.1858,0.2962,Tınaztepe yönü
+321,Çamlı – Fahrettin Altay Aktarma Merkezi,1,60212,46.244,57.8544,94.9239,187.3767,0.7144,0.0526,0.1928,Fahrettin Altay Aktarma Merkezi yönü
+321,Çamlı – Fahrettin Altay Aktarma Merkezi,2,59796,46.7813,57.165,92.6912,185.238,0.5918,0.0154,0.1861,Çamlı yönü
+329,Güzeltepe – Çiğli Aktarma Merkezi,1,17547,36.201,44.6163,73.026,145.0591,0.6401,0.0166,0.2562,Çiğli Aktarma Merkezi yönü
+329,Güzeltepe – Çiğli Aktarma Merkezi,2,18982,35.9596,41.709,70.7089,126.3852,0.5353,0.0068,0.2202,Güzeltepe yönü
+353,Gaziemir – Tınaztepe,1,56300,27.14,36.1351,70.1715,139.7985,0.7717,0.0732,0.2697,Tınaztepe yönü
+353,Gaziemir – Tınaztepe,2,78300,27.2144,35.3305,66.6654,136.2545,0.7327,0.0723,0.2405,Gaziemir yönü
+361,Bahriye Üçok – Karşıyaka İskele,1,13855,32.6738,45.9786,62.6275,176.5102,0.6621,0.0084,0.272,Karşıyaka İskele yönü
+361,Bahriye Üçok – Karşıyaka İskele,2,13642,32.6761,42.4974,61.6833,119.4352,0.4622,0.0009,0.2316,Bahriye Üçok yönü
+417,Buca Koop – Konak,1,29901,24.5288,28.9723,51.7255,102.3263,0.6988,0.03,0.2126,Konak yönü
+417,Buca Koop – Konak,2,23089,24.4234,30.1934,52.1922,106.0912,0.681,0.0318,0.2122,Buca Koop yönü
+441,Çınartepe – Şirinyer Aktarma Merkezi,1,18452,40.1126,48.3173,80.9233,166.4015,0.6759,0.0178,0.245,Şirinyer Aktarma Merkezi yönü
+441,Çınartepe – Şirinyer Aktarma Merkezi,2,14510,39.6336,46.9211,80.764,158.9601,0.6416,0.0407,0.2281,Çınartepe yönü
+449,İzyuva – Evka 3 Metro,1,7177,36.9883,45.3491,79.0329,255.6843,0.888,0.0429,0.3117,Evka 3 Metro yönü
+449,İzyuva – Evka 3 Metro,2,12589,21.6451,35.0326,61.1665,158.9126,0.8849,0.0114,0.2281,İzyuva yönü
+465,Tınaztepe – Konak,1,58353,16.9525,22.084,42.1258,83.176,0.7567,0.0791,0.2573,Konak yönü
+465,Tınaztepe – Konak,2,53486,19.1703,23.9441,49.037,95.8266,0.8508,0.1868,0.2938,Tınaztepe yönü
 481,İnciraltı – Balçova,1,835,85.7489,289.5155,609.0678,686.6347,0.8675,0.3593,0.0024,Balçova yönü
-481,İnciraltı – Balçova,2,968,82.5741,237.0951,600.025,683.0859,0.9532,0.0,0.3688,İnciraltı yönü
-505,Çamkule – Bornova Metro,1,48785,18.0736,21.3807,37.0706,71.6645,0.6478,0.025,0.207,Bornova Metro yönü
-505,Çamkule – Bornova Metro,2,41210,17.7645,20.9369,35.4895,71.9382,0.6174,0.0373,0.1745,Çamkule yönü
-513,Gazi Meydanı – Halkapınar Metro,1,6117,76.9912,72.8064,128.0719,335.5563,0.8364,0.0095,0.2016,Halkapınar Metro yönü
-513,Gazi Meydanı – Halkapınar Metro,2,4037,81.8749,92.3642,163.8358,330.8241,0.6942,0.0166,0.2584,Gazi Meydanı yönü
-529,Yakakent Mahallesi – Çiğli Aktarma Merkezi,1,22840,41.7947,53.0563,84.4592,171.4462,0.6103,0.0274,0.2523,Çiğli Aktarma Merkezi yönü
-529,Yakakent Mahallesi – Çiğli Aktarma Merkezi,2,23684,41.1754,51.1511,84.8389,173.9191,0.5665,0.0123,0.2537,Yakakent Mahallesi yönü
-537,Bayraklı Şehir Hastanesi – Doğançay,1,2246,128.9944,170.2609,280.0317,292.9623,0.4233,0.0,0.3014,Doğançay yönü
-537,Bayraklı Şehir Hastanesi – Doğançay,2,2843,121.2247,146.9953,280.7499,293.0961,0.3947,0.0123,0.121,Bayraklı Şehir Hastanesi yönü
-577,Nafiz Gürman-halkapınar Metro 2,1,1022,581.7638,354.8299,597.9827,676.3875,0.7195,0.0176,0.0,Nafiz Gürman-halkapınar Metro 2 yönü
-577,Nafiz Gürman-halkapınar Metro 2,2,1157,590.7646,395.3468,674.8663,742.5114,0.6665,0.4296,0.0,Nafiz Gürman-halkapınar Metro 2 yönü
-585,Evka 4 – Bornova Metro,1,100952,14.6547,17.9026,30.9475,59.0961,0.6012,0.04,0.1785,Bornova Metro yönü
-585,Evka 4 – Bornova Metro,2,83963,15.4544,17.9138,30.2792,55.935,0.5931,0.0591,0.1774,Evka 4 yönü
-609,Köfündere – Ödemiş,1,1452,384.1609,293.2772,401.2775,544.308,0.4682,0.0,0.0854,Ödemiş yönü
-609,Köfündere – Ödemiş,2,2058,184.4217,276.7064,395.2756,399.9675,0.3872,0.0024,0.0316,Köfündere yönü
-641,Seferihisar Toki – Seferihisar,1,10875,48.4455,68.8075,92.8182,274.2847,0.6551,0.0016,0.236,Seferihisar yönü
-641,Seferihisar Toki – Seferihisar,2,12185,52.1898,68.1906,91.3633,183.7978,0.5461,0.0,0.2503,Seferihisar Toki yönü
-657,Maltepe – Menemen Aktarma Merkezi,1,17445,71.1816,82.5734,139.3598,224.0823,0.4201,0.0079,0.1159,Menemen Aktarma Merkezi yönü
-657,Maltepe – Menemen Aktarma Merkezi,2,16199,70.5457,80.2342,137.1213,210.0889,0.389,0.0022,0.1188,Maltepe yönü
-665,Yeni Foça – Siteler,1,2856,59.618,57.2286,62.1481,121.2696,0.3164,0.0042,0.0588,Siteler yönü
-665,Yeni Foça – Siteler,2,676,67.6237,120.8706,298.7301,445.2127,0.8701,0.1183,0.284,Yeni Foça yönü
-681,Fahrettin Altay – Lozan Meydanı,1,18207,40.1943,49.6981,81.4927,146.8538,0.5367,0.0132,0.2418,Lozan Meydanı yönü
-681,Fahrettin Altay – Lozan Meydanı,2,15816,41.2507,61.2521,112.1863,275.9934,0.8759,0.0149,0.3236,Fahrettin Altay yönü
-705,Ayrancılar – Sarnıç Aktarma Merkezi,1,44628,23.5881,31.3022,64.5891,115.2527,0.7744,0.0493,0.2682,Sarnıç Aktarma Merkezi yönü
-705,Ayrancılar – Sarnıç Aktarma Merkezi,2,63674,24.0264,30.0284,57.9697,105.9969,0.6889,0.0705,0.2472,Ayrancılar yönü
-713,Deü Meslek Yüksek Okulu – Torbalı,1,17420,39.7732,56.0982,100.1887,195.5599,0.6224,0.0116,0.3205,Torbalı yönü
-713,Deü Meslek Yüksek Okulu – Torbalı,2,27412,39.4803,50.6044,90.8914,145.4738,0.5464,0.0179,0.2847,Deü Meslek Yüksek Okulu yönü
-721,Karakuyu – Torbalı,1,18040,60.5885,79.2234,115.7985,259.1982,0.6721,0.0161,0.2531,Torbalı yönü
-721,Karakuyu – Torbalı,2,22808,56.2348,79.6398,119.9073,372.4335,0.7496,0.0073,0.2374,Karakuyu yönü
-729,Ataköy – Cumaovası Aktarma Merkezi,1,35689,74.294,86.0153,151.3026,301.3287,0.658,0.1248,0.1666,Cumaovası Aktarma Merkezi yönü
-729,Ataköy – Cumaovası Aktarma Merkezi,2,33897,76.7957,98.5244,156.6756,319.874,0.6652,0.067,0.194,Ataköy yönü
-737,Kadıovacık – Urla,1,7877,146.4088,156.1463,293.2189,534.7434,0.5952,0.076,0.0984,Urla yönü
-737,Kadıovacık – Urla,2,6992,153.5389,184.6728,307.7345,463.5622,0.4636,0.0,0.1473,Kadıovacık yönü
-745,Yeni Foça – Biçerova Aktarma Merkezi,1,57600,26.3902,29.5548,50.1795,74.8932,0.3521,0.0009,0.1232,Biçerova Aktarma Merkezi yönü
-745,Yeni Foça – Biçerova Aktarma Merkezi,2,48428,26.543,30.4317,51.5088,78.7962,0.4214,0.0176,0.1495,Yeni Foça yönü
-753,Göktepe – Menemen Aktarma Merkezi,1,1858,81.697,238.6319,532.3225,608.1544,0.9123,0.0614,0.267,Menemen Aktarma Merkezi yönü
-753,Göktepe – Menemen Aktarma Merkezi,2,1341,88.5545,235.0555,539.4523,700.9762,0.9379,0.0,0.3572,Göktepe yönü
-761,Karaburun – Urla,1,28527,120.2186,148.1883,251.7111,553.2145,0.7433,0.2397,0.2053,Urla yönü
-761,Karaburun – Urla,2,30803,115.4893,135.4527,244.9317,485.8247,0.7394,0.0284,0.1601,Karaburun yönü
-769,Çambel – Kemalpaşa,1,26189,59.6022,71.0302,120.4259,243.7597,0.6405,0.0457,0.1858,Kemalpaşa yönü
-769,Çambel – Kemalpaşa,2,21913,60.1268,74.849,123.6766,252.2934,0.675,0.0305,0.2481,Çambel yönü
-777,Doğal Yaşam Parkı – Karşıyaka,1,13160,60.0976,71.2943,113.7981,185.0267,0.4329,0.0083,0.1837,Karşıyaka yönü
-777,Doğal Yaşam Parkı – Karşıyaka,2,13519,58.5159,66.5594,111.5318,221.1911,0.4933,0.0033,0.1585,Doğal Yaşam Parkı yönü
-785,Dağtekke – Torbalı,1,8681,148.6354,235.2771,510.1671,655.7323,0.6144,0.0169,0.0782,Torbalı yönü
-785,Dağtekke – Torbalı,2,6030,285.6246,292.5092,660.466,676.8848,0.5984,0.0159,0.171,Dağtekke yönü
+481,İnciraltı – Balçova,2,1036,82.5062,237.8415,595.4802,682.661,0.9474,0.0,0.3697,İnciraltı yönü
+505,Çamkule – Bornova Metro,1,50238,17.9957,21.2679,36.7472,70.5782,0.6469,0.0263,0.204,Bornova Metro yönü
+505,Çamkule – Bornova Metro,2,42484,17.693,20.8411,35.3805,71.4251,0.6179,0.038,0.1729,Çamkule yönü
+513,Gazi Meydanı – Halkapınar Metro,1,6340,77.6854,73.7348,128.9638,335.3312,0.8179,0.0101,0.1986,Halkapınar Metro yönü
+513,Gazi Meydanı – Halkapınar Metro,2,4194,81.9938,92.901,163.7688,328.9369,0.6836,0.0033,0.263,Gazi Meydanı yönü
+529,Yakakent Mahallesi – Çiğli Aktarma Merkezi,1,23534,41.7431,52.8234,84.2875,171.2488,0.6079,0.0241,0.2493,Çiğli Aktarma Merkezi yönü
+529,Yakakent Mahallesi – Çiğli Aktarma Merkezi,2,24494,41.0627,50.875,84.6878,173.7584,0.566,0.0131,0.2516,Yakakent Mahallesi yönü
+537,Bayraklı Şehir Hastanesi – Doğançay,1,2420,129.5682,171.2105,279.7983,292.1211,0.4206,0.0,0.3074,Doğançay yönü
+537,Bayraklı Şehir Hastanesi – Doğançay,2,2989,121.1564,146.2742,280.5909,293.1405,0.3937,0.0117,0.1178,Bayraklı Şehir Hastanesi yönü
+577,Nafiz Gürman-halkapınar Metro 2,1,1102,582.0105,357.9292,597.534,676.3191,0.7122,0.0163,0.0,Nafiz Gürman-halkapınar Metro 2 yönü
+577,Nafiz Gürman-halkapınar Metro 2,2,1171,590.0215,386.2901,673.5707,742.4194,0.6841,0.4466,0.0,Nafiz Gürman-halkapınar Metro 2 yönü
+585,Evka 4 – Bornova Metro,1,103574,14.6656,17.8862,30.9183,58.8226,0.5992,0.0401,0.1785,Bornova Metro yönü
+585,Evka 4 – Bornova Metro,2,86452,15.4209,17.8573,30.1777,56.042,0.5937,0.0599,0.176,Evka 4 yönü
+609,Köfündere – Ödemiş,1,1580,384.0499,294.2946,401.6138,544.2817,0.4686,0.0,0.0899,Ödemiş yönü
+609,Köfündere – Ödemiş,2,2188,184.4217,277.1848,395.2536,400.0368,0.386,0.0023,0.0297,Köfündere yönü
+641,Seferihisar Toki – Seferihisar,1,11208,48.0629,68.3641,92.574,273.8136,0.6521,0.0015,0.2322,Seferihisar yönü
+641,Seferihisar Toki – Seferihisar,2,12595,49.9416,67.9066,91.5608,183.1618,0.5473,0.0,0.2484,Seferihisar Toki yönü
+657,Maltepe – Menemen Aktarma Merkezi,1,17967,71.1343,82.2986,139.0487,223.6411,0.417,0.0077,0.1139,Menemen Aktarma Merkezi yönü
+657,Maltepe – Menemen Aktarma Merkezi,2,16339,70.5217,79.7506,135.0494,209.5077,0.3826,0.0024,0.1149,Maltepe yönü
+665,Yeni Foça – Siteler,1,3006,59.6281,57.1761,62.1803,121.1278,0.3164,0.004,0.0552,Siteler yönü
+665,Yeni Foça – Siteler,2,678,68.6765,124.2733,299.3379,443.4598,0.8598,0.118,0.2906,Yeni Foça yönü
+681,Fahrettin Altay – Lozan Meydanı,1,18754,40.1524,49.5562,81.3989,143.3372,0.5352,0.0129,0.2397,Lozan Meydanı yönü
+681,Fahrettin Altay – Lozan Meydanı,2,16336,41.2402,60.9804,110.549,274.2209,0.8727,0.0146,0.3214,Fahrettin Altay yönü
+705,Ayrancılar – Sarnıç Aktarma Merkezi,1,45622,23.6576,31.368,64.9557,115.3798,0.7757,0.0504,0.2725,Sarnıç Aktarma Merkezi yönü
+705,Ayrancılar – Sarnıç Aktarma Merkezi,2,65418,23.9988,30.01,58.1195,106.0265,0.6904,0.0702,0.249,Ayrancılar yönü
+713,Deü Meslek Yüksek Okulu – Torbalı,1,18011,39.4599,55.8004,100.015,195.0638,0.6204,0.0094,0.3151,Torbalı yönü
+713,Deü Meslek Yüksek Okulu – Torbalı,2,28167,39.2398,50.3828,90.6032,145.124,0.5446,0.0139,0.2948,Deü Meslek Yüksek Okulu yönü
+721,Karakuyu – Torbalı,1,18614,59.8277,78.6515,114.929,252.5763,0.6691,0.0156,0.2498,Torbalı yönü
+721,Karakuyu – Torbalı,2,23928,55.9579,79.3503,118.6049,371.257,0.7456,0.0072,0.2364,Karakuyu yönü
+729,Ataköy – Cumaovası Aktarma Merkezi,1,36511,74.3615,85.9377,151.3436,300.7464,0.6544,0.1239,0.1667,Cumaovası Aktarma Merkezi yönü
+729,Ataköy – Cumaovası Aktarma Merkezi,2,35124,76.5258,97.6743,156.2007,319.4751,0.6641,0.0699,0.1929,Ataköy yönü
+737,Kadıovacık – Urla,1,8096,146.9468,157.0114,294.1598,534.5697,0.5888,0.074,0.1009,Urla yönü
+737,Kadıovacık – Urla,2,7296,153.6061,184.6366,307.5331,462.8321,0.4597,0.0,0.1497,Kadıovacık yönü
+745,Yeni Foça – Biçerova Aktarma Merkezi,1,58977,26.3968,29.5841,50.2434,75.0157,0.3526,0.0009,0.1245,Biçerova Aktarma Merkezi yönü
+745,Yeni Foça – Biçerova Aktarma Merkezi,2,49586,26.5421,30.489,51.5485,79.157,0.4252,0.0181,0.1514,Yeni Foça yönü
+753,Göktepe – Menemen Aktarma Merkezi,1,1934,81.701,241.2031,532.2386,608.0141,0.9053,0.0589,0.2761,Menemen Aktarma Merkezi yönü
+753,Göktepe – Menemen Aktarma Merkezi,2,1403,88.5865,240.1561,610.7204,700.9595,0.9324,0.0,0.3635,Göktepe yönü
+761,Karaburun – Urla,1,29318,120.1509,148.2297,251.8312,552.65,0.7443,0.2672,0.1294,Urla yönü
+761,Karaburun – Urla,2,31779,115.626,135.6564,245.1081,485.6665,0.7367,0.0275,0.1594,Karaburun yönü
+769,Çambel – Kemalpaşa,1,26714,59.6158,71.1021,120.4086,243.629,0.6364,0.0448,0.1881,Kemalpaşa yönü
+769,Çambel – Kemalpaşa,2,22682,60.1412,74.8816,123.8547,252.2853,0.6752,0.0325,0.2498,Çambel yönü
+777,Doğal Yaşam Parkı – Karşıyaka,1,13489,60.0482,71.4966,114.1425,185.0334,0.4353,0.0081,0.1878,Karşıyaka yönü
+777,Doğal Yaşam Parkı – Karşıyaka,2,14113,58.5342,66.7214,111.5041,221.1981,0.492,0.0033,0.1602,Doğal Yaşam Parkı yönü
+785,Dağtekke – Torbalı,1,9200,150.0866,235.1447,508.7704,658.1908,0.6108,0.0163,0.0767,Torbalı yönü
+785,Dağtekke – Torbalı,2,6445,284.326,290.6124,660.292,676.9634,0.5977,0.018,0.173,Dağtekke yönü
 801,Kiraz – Beydağ,1,750,99.594,99.5367,101.8855,105.5498,0.0233,0.0,0.0,Beydağ yönü
 801,Kiraz – Beydağ,2,1228,109.7966,109.7379,112.5417,114.8097,0.0202,0.0,0.0,Kiraz yönü
-817,Egekent Aktarma Merkezi – Çiğli Aktarma Merkezi,1,13875,51.9516,65.2497,100.8106,198.8288,0.4628,0.0001,0.1953,Çiğli Aktarma Merkezi yönü
-817,Egekent Aktarma Merkezi – Çiğli Aktarma Merkezi,2,12060,52.017,67.5131,103.0702,201.4374,0.5139,0.0,0.2313,Egekent Aktarma Merkezi yönü
-833,Güneşli – Bergama,1,634,596.0652,556.3884,603.0462,606.8831,0.1242,0.0,0.0,Bergama yönü
-833,Güneşli – Bergama,2,476,606.4068,570.5542,618.4628,631.0148,0.1241,0.0,0.0,Güneşli yönü
-849,Yeni Şakran Mahallesi – Aliağa Aktarma,1,11971,93.0686,87.4861,133.1433,270.4115,0.5426,0.0086,0.2438,Aliağa Aktarma yönü
-849,Yeni Şakran Mahallesi – Aliağa Aktarma,2,12151,82.3248,91.6177,185.3497,387.9406,0.722,0.0007,0.1959,Yeni Şakran Mahallesi yönü
-873,Yenitepe Evleri – Fahrettin Altay Aktarma Merkezi,1,25019,41.8108,43.945,83.3219,154.9511,0.7328,0.0076,0.2463,Fahrettin Altay Aktarma Merkezi yönü
-873,Yenitepe Evleri – Fahrettin Altay Aktarma Merkezi,2,17131,39.953,44.2619,81.9732,173.5788,0.7554,0.0257,0.2327,Yenitepe Evleri yönü
-889,Sarnıç – Sarnıç Aktarma Merkezi,1,23763,30.4026,40.3652,60.9642,149.2882,0.6685,0.0021,0.2879,Sarnıç Aktarma Merkezi yönü
-889,Sarnıç – Sarnıç Aktarma Merkezi,2,20316,30.5611,40.2348,60.8418,121.627,0.6528,0.0035,0.2762,Sarnıç yönü
-945,Esentepe – Fahrettin Altay Aktarma Merkezi,1,6188,50.1237,61.6628,101.7125,429.0839,1.0474,0.0065,0.2708,Fahrettin Altay Aktarma Merkezi yönü
-945,Esentepe – Fahrettin Altay Aktarma Merkezi,2,4317,50.4134,75.708,148.79,451.6217,1.1114,0.022,0.3109,Esentepe yönü
-961,İçmeler – Urla,1,8315,112.695,125.4686,181.4263,283.1992,0.3826,0.037,0.1079,Urla yönü
-961,İçmeler – Urla,2,7213,121.0802,137.4971,218.2309,367.9725,0.4237,0.0,0.1508,İçmeler yönü
-969,Balçova – Fahrettin Altay Aktarma Merkezi,1,23014,18.6524,24.3971,46.2026,75.2895,0.7314,0.0415,0.2804,Fahrettin Altay Aktarma Merkezi yönü
-969,Balçova – Fahrettin Altay Aktarma Merkezi,2,8385,24.7967,35.8682,69.9749,179.0294,1.0242,0.1321,0.3054,Balçova yönü
-977,İzmir Demokrasi Üniversitesi – Üçkuyular İskele,1,15700,14.2591,18.6117,33.7726,73.6124,0.7291,0.0654,0.2911,Üçkuyular İskele yönü
-977,İzmir Demokrasi Üniversitesi – Üçkuyular İskele,2,13159,14.6081,19.8748,39.4988,84.8816,0.862,0.0961,0.2481,İzmir Demokrasi Üniversitesi yönü
-985,Seferihisar – Fahrettin Altay Aktarma Merkezi,1,61556,65.4845,73.4083,121.8359,197.7577,0.4514,0.0588,0.1229,Fahrettin Altay Aktarma Merkezi yönü
-985,Seferihisar – Fahrettin Altay Aktarma Merkezi,2,58071,65.1079,73.3619,113.4199,195.9834,0.4196,0.0165,0.1314,Seferihisar yönü
-10,Üçkuyular İskele – Konak,1,11940,47.4893,56.7807,91.7544,189.0678,0.5023,0.0154,0.1704,Konak yönü
-10,Üçkuyular İskele – Konak,2,14495,47.8599,58.0989,90.876,147.8549,0.4158,0.0034,0.1969,Üçkuyular İskele yönü
-18,Yeşilyurt – Konak,1,34469,24.8002,29.9653,52.976,101.4653,0.6565,0.0417,0.2326,Konak yönü
-18,Yeşilyurt – Konak,2,26842,27.288,33.4287,62.964,121.8178,0.867,0.1475,0.2338,Yeşilyurt yönü
-34,Esentepe – Gümrük,1,35855,21.7338,27.2294,50.2181,101.2945,0.7329,0.0801,0.2717,Gümrük yönü
-34,Esentepe – Gümrük,2,24738,23.2577,31.7452,61.0992,151.2386,0.868,0.0777,0.3147,Esentepe yönü
-42,Çınartepe – Gümrük,1,52043,14.2586,17.4125,31.1729,60.1352,0.6698,0.0329,0.2204,Gümrük yönü
-42,Çınartepe – Gümrük,2,33863,16.0334,20.4353,37.3232,80.1858,0.8127,0.0762,0.2667,Çınartepe yönü
-58,Kandere – Kemer Aktarma Merkezi,1,3242,69.5836,74.4514,95.7661,212.166,0.4765,0.0,0.1006,Kemer Aktarma Merkezi yönü
-58,Kandere – Kemer Aktarma Merkezi,2,2929,69.1105,77.4793,132.7621,212.2779,0.4549,0.0,0.1359,Kandere yönü
-74,Yenigün Mahallesi – Şirinyer Aktarma Merkezi,1,44130,20.4492,27.5811,51.5793,103.0756,0.7499,0.0456,0.2646,Şirinyer Aktarma Merkezi yönü
-74,Yenigün Mahallesi – Şirinyer Aktarma Merkezi,2,48742,21.9098,28.3155,52.3014,98.6909,0.7193,0.0744,0.2604,Yenigün Mahallesi yönü
-82,Siteler – Fahrettin Altay Aktarma Merkezi,1,68400,41.1889,49.7886,80.7819,126.3877,0.45,0.0019,0.1913,Fahrettin Altay Aktarma Merkezi yönü
-82,Siteler – Fahrettin Altay Aktarma Merkezi,2,60132,41.6257,48.9248,81.2655,129.5601,0.4632,0.0049,0.1741,Siteler yönü
-114,Evka 3 – Evka 3 Metro,1,3277,32.5711,42.3184,90.3044,180.7578,0.9343,0.1666,0.3116,Evka 3 Metro yönü
-114,Evka 3 – Evka 3 Metro,2,10631,17.2873,25.8236,47.3441,124.3916,1.0912,0.0595,0.2213,Evka 3 yönü
-154,Altındağ – Halkapınar Metro,1,3490,39.506,101.6911,501.3054,624.3551,1.6745,0.0599,0.2994,Halkapınar Metro yönü
-154,Altındağ – Halkapınar Metro,2,1488,27.5714,107.8048,530.6221,665.5395,1.7464,0.1257,0.1929,Altındağ yönü
-202,Cumhuriyet Meydanı – Havalimanı,1,890,122.3182,619.0748,1204.0036,1319.143,0.8838,0.009,0.4584,Havalimanı yönü
-202,Cumhuriyet Meydanı – Havalimanı,2,377,121.8604,615.9706,1203.0246,1319.6171,0.8886,0.0981,0.3528,Cumhuriyet Meydanı yönü
-234,Ballıkuyu-gümrük,1,978,104.1007,303.0104,551.3692,669.5527,0.7646,0.3047,0.0102,Ballıkuyu-gümrük yönü
-234,Ballıkuyu-gümrük,2,910,96.0221,265.5179,636.6554,649.3002,0.8834,0.0,0.3582,Ballıkuyu-gümrük yönü
-258,Onur Mahallesi – Karşıyaka,1,38633,23.1233,28.6251,52.4486,98.5347,0.7016,0.0267,0.2372,Karşıyaka yönü
-258,Onur Mahallesi – Karşıyaka,2,35313,22.9649,27.2974,48.0783,80.9115,0.5922,0.0284,0.2259,Onur Mahallesi yönü
-290,Bostanlı İskele – Tınaztepe,1,19766,28.6429,35.7377,59.0423,122.4484,0.6317,0.054,0.2329,Tınaztepe yönü
-290,Bostanlı İskele – Tınaztepe,2,20920,28.4126,37.2424,73.6589,137.2497,0.7854,0.1217,0.2915,Bostanlı İskele yönü
-314,Evka 3 – Bornova Metro,1,17562,46.5823,57.866,89.1887,169.2356,0.4854,0.0067,0.1497,Bornova Metro yönü
-314,Evka 3 – Bornova Metro,2,10793,47.4711,59.503,89.0877,182.3931,0.5298,0.0067,0.1614,Evka 3 yönü
-322,Mustafa Kemal Mahallesi – Bostanlı İskele,1,12252,69.6284,68.6869,92.6409,201.6106,0.5271,0.0038,0.2621,Bostanlı İskele yönü
-322,Mustafa Kemal Mahallesi – Bostanlı İskele,2,10407,57.3184,67.5508,96.6336,201.1639,0.5134,0.0015,0.2442,Mustafa Kemal Mahallesi yönü
-330,Bostanlı İskele – Evka 3 Metro,1,53061,22.3083,26.012,44.3683,72.6861,0.5167,0.0428,0.2076,Evka 3 Metro yönü
-330,Bostanlı İskele – Evka 3 Metro,2,49835,22.9024,26.4482,45.2488,71.8117,0.5059,0.0384,0.1981,Bostanlı İskele yönü
-338,Evka 3 Metro – Salhane Aktarma Merkezi,1,2357,100.78,137.4841,205.5058,499.2947,0.6687,0.0,0.2181,Salhane Aktarma Merkezi yönü
-338,Evka 3 Metro – Salhane Aktarma Merkezi,2,2598,98.7268,146.3922,294.4694,588.3969,0.7058,0.0,0.2821,Evka 3 Metro yönü
-346,Evka 5 – Egekent Aktarma Merkezi,1,19386,25.8558,32.6932,51.9772,140.5739,0.8553,0.0127,0.2718,Egekent Aktarma Merkezi yönü
-346,Evka 5 – Egekent Aktarma Merkezi,2,20250,25.986,31.5754,51.7833,103.0629,0.6873,0.0187,0.2494,Evka 5 yönü
-418,Şirinyer Aktarma Merkezi – Halkapınar Metro,1,17162,34.3645,42.4812,70.3766,165.8493,0.7814,0.0075,0.2143,Halkapınar Metro yönü
-418,Şirinyer Aktarma Merkezi – Halkapınar Metro,2,15609,33.9424,43.5318,72.2833,200.9816,0.8757,0.0176,0.2262,Şirinyer Aktarma Merkezi yönü
-426,Mustafa Kemal Mahalllesi – Halkapınar Metro 2,1,4514,52.7207,137.6204,467.8483,536.5115,1.2121,0.0009,0.2776,Halkapınar Metro 2 yönü
-426,Mustafa Kemal Mahalllesi – Halkapınar Metro 2,2,2929,55.8883,172.55,530.15,641.6266,1.2264,0.0188,0.2936,Mustafa Kemal Mahalllesi yönü
-434,Körfez Mahallesi – Halkapınar Metro 2,1,6033,85.2068,86.5757,137.0004,446.125,0.7239,0.0,0.2156,Halkapınar Metro 2 yönü
-434,Körfez Mahallesi – Halkapınar Metro 2,2,6581,87.6094,84.6468,131.7393,312.2557,0.6004,0.0026,0.2319,Körfez Mahallesi yönü
-442,Atatürk Mahallesi – Bostanlı İskele,1,9137,93.8839,93.6804,125.3902,409.9526,0.6992,0.0,0.1548,Bostanlı İskele yönü
-442,Atatürk Mahallesi – Bostanlı İskele,2,7394,96.2776,100.6387,170.5996,309.8956,0.6489,0.0104,0.2421,Atatürk Mahallesi yönü
-466,Şirinyer Aktarma Merkezi – Konak,1,26605,25.0289,32.7445,50.7788,111.1459,0.6778,0.0124,0.2217,Konak yönü
-466,Şirinyer Aktarma Merkezi – Konak,2,19782,26.2324,34.7728,58.7261,130.7498,0.7383,0.0335,0.2279,Şirinyer Aktarma Merkezi yönü
-490,Tınaztepe – Üçyol,1,47177,20.1286,24.9391,44.9984,82.9133,0.6354,0.0417,0.2289,Üçyol yönü
-490,Tınaztepe – Üçyol,2,44572,19.3479,23.6443,42.4293,82.6571,0.6437,0.0411,0.2149,Tınaztepe yönü
-498,Evka 3 Metro – Halkapınar Metro,1,16948,41.7301,51.4126,89.5292,159.1139,0.5945,0.0374,0.2052,Halkapınar Metro yönü
-498,Evka 3 Metro – Halkapınar Metro,2,15368,41.4622,51.6743,85.4044,165.1112,0.5614,0.0153,0.2356,Evka 3 Metro yönü
-522,Uzundere Toplu Konutları – Üçyol Metro,1,10388,85.8932,93.8945,126.1036,358.5861,0.6297,0.0062,0.2151,Üçyol Metro yönü
-522,Uzundere Toplu Konutları – Üçyol Metro,2,7979,110.5051,107.5529,172.2537,356.2005,0.5717,0.0,0.2657,Uzundere Toplu Konutları yönü
-570,Laka Mahallesi – Bornova Metro,1,3392,96.5339,200.9863,477.0021,570.924,0.9224,0.2494,0.0174,Bornova Metro yönü
-570,Laka Mahallesi – Bornova Metro,2,3118,98.2466,201.2006,482.4393,567.5331,0.9028,0.0,0.2069,Laka Mahallesi yönü
-602,Menemen Aktarma – İzmir Otogar,1,81337,35.5164,38.9468,62.3508,100.8131,0.4336,0.0245,0.1429,İzmir Otogar yönü
-602,Menemen Aktarma – İzmir Otogar,2,70288,35.307,39.7772,64.1989,111.7565,0.4839,0.0503,0.1513,Menemen Aktarma yönü
-610,Fuar İzmir – Gaziemir Semt Garajı,1,6819,38.7427,49.7184,80.7789,211.3042,0.9084,0.0257,0.2273,Gaziemir Semt Garajı yönü
-610,Fuar İzmir – Gaziemir Semt Garajı,2,511,85.9163,134.6681,325.097,565.3339,0.9488,0.1761,0.3268,Fuar İzmir yönü
-618,Ertuğrulköy – Ödemiş,1,6479,80.3227,93.3773,160.0589,236.4351,0.367,0.0,0.1522,Ödemiş yönü
-618,Ertuğrulköy – Ödemiş,2,6843,81.4695,91.8578,156.5218,243.8639,0.3728,0.0,0.1086,Ertuğrulköy yönü
-642,Akarca – Seferihisar,1,8836,99.5961,116.4071,193.8094,450.3794,0.5265,0.0,0.1494,Seferihisar yönü
-642,Akarca – Seferihisar,2,10021,99.3219,110.6329,183.0194,307.856,0.4141,0.0007,0.1317,Akarca yönü
-650,Fuar İzmir – Balçova,1,395,77.9441,112.4864,186.1307,540.1639,1.0622,0.1038,0.1494,Balçova yönü
+817,Egekent Aktarma Merkezi – Çiğli Aktarma Merkezi,1,14185,51.952,65.2052,100.8059,198.5044,0.4609,0.0001,0.1963,Çiğli Aktarma Merkezi yönü
+817,Egekent Aktarma Merkezi – Çiğli Aktarma Merkezi,2,12362,52.0165,67.6671,103.553,201.6836,0.5163,0.0,0.2327,Egekent Aktarma Merkezi yönü
+833,Güneşli – Bergama,1,691,595.8156,560.2696,603.2715,606.9406,0.1194,0.0,0.0,Bergama yönü
+833,Güneşli – Bergama,2,543,607.482,573.8377,618.506,630.7715,0.1203,0.0,0.0,Güneşli yönü
+849,Yeni Şakran Mahallesi – Aliağa Aktarma,1,12297,93.0722,87.4523,144.3087,261.8152,0.5416,0.0084,0.2424,Aliağa Aktarma yönü
+849,Yeni Şakran Mahallesi – Aliağa Aktarma,2,12499,82.4763,91.4574,183.3123,387.472,0.7147,0.0007,0.196,Yeni Şakran Mahallesi yönü
+873,Yenitepe Evleri – Fahrettin Altay Aktarma Merkezi,1,25692,41.9319,43.9209,82.9481,153.2848,0.7277,0.0074,0.2438,Fahrettin Altay Aktarma Merkezi yönü
+873,Yenitepe Evleri – Fahrettin Altay Aktarma Merkezi,2,17718,39.9376,44.0108,80.5538,172.6687,0.7504,0.0262,0.2286,Yenitepe Evleri yönü
+889,Sarnıç – Sarnıç Aktarma Merkezi,1,24380,30.4235,40.3668,60.9761,149.0679,0.6636,0.0021,0.2901,Sarnıç Aktarma Merkezi yönü
+889,Sarnıç – Sarnıç Aktarma Merkezi,2,20889,30.5436,40.1533,60.8176,121.057,0.6485,0.0034,0.2768,Sarnıç yönü
+945,Esentepe – Fahrettin Altay Aktarma Merkezi,1,6439,50.129,61.5477,101.8264,428.4347,1.034,0.0057,0.2752,Fahrettin Altay Aktarma Merkezi yönü
+945,Esentepe – Fahrettin Altay Aktarma Merkezi,2,4640,50.4436,76.5466,149.6092,451.6557,1.1141,0.0211,0.3222,Esentepe yönü
+961,İçmeler – Urla,1,8629,112.3178,125.7695,185.6363,280.9492,0.3806,0.0358,0.1089,Urla yönü
+961,İçmeler – Urla,2,7439,121.4346,139.5303,221.0577,368.6898,0.4391,0.0,0.1598,İçmeler yönü
+969,Balçova – Fahrettin Altay Aktarma Merkezi,1,23676,18.5768,24.3256,46.2216,75.3348,0.7336,0.0426,0.2802,Fahrettin Altay Aktarma Merkezi yönü
+969,Balçova – Fahrettin Altay Aktarma Merkezi,2,8649,24.4669,35.7528,69.9476,180.428,1.0294,0.1319,0.3062,Balçova yönü
+977,İzmir Demokrasi Üniversitesi – Üçkuyular İskele,1,16260,14.2134,18.5102,33.5726,72.5392,0.7278,0.0635,0.2897,Üçkuyular İskele yönü
+977,İzmir Demokrasi Üniversitesi – Üçkuyular İskele,2,13629,14.6316,19.8552,39.4904,84.4088,0.8568,0.0905,0.2614,İzmir Demokrasi Üniversitesi yönü
+985,Seferihisar – Fahrettin Altay Aktarma Merkezi,1,63259,65.485,73.2545,121.5946,197.5095,0.4503,0.0587,0.122,Fahrettin Altay Aktarma Merkezi yönü
+985,Seferihisar – Fahrettin Altay Aktarma Merkezi,2,59748,65.0843,73.2233,113.4268,195.5847,0.4176,0.0161,0.1312,Seferihisar yönü
+10,Üçkuyular İskele – Konak,1,12261,47.4945,56.7525,91.7925,188.2117,0.4998,0.015,0.1687,Konak yönü
+10,Üçkuyular İskele – Konak,2,14914,47.9059,58.0745,90.9008,147.8445,0.4151,0.003,0.1947,Üçkuyular İskele yönü
+18,Yeşilyurt – Konak,1,35481,24.7465,29.8285,52.6474,101.0212,0.6526,0.0403,0.2302,Konak yönü
+18,Yeşilyurt – Konak,2,27823,27.2135,33.1494,62.5178,121.4585,0.864,0.1473,0.2338,Yeşilyurt yönü
+34,Esentepe – Gümrük,1,36794,21.7276,27.1828,50.2187,101.0993,0.7323,0.0803,0.2697,Gümrük yönü
+34,Esentepe – Gümrük,2,25444,23.2553,31.6971,60.9996,151.237,0.8686,0.0766,0.3154,Esentepe yönü
+42,Çınartepe – Gümrük,1,53560,14.2283,17.3252,30.9945,60.1145,0.6701,0.0351,0.2178,Gümrük yönü
+42,Çınartepe – Gümrük,2,35115,15.9001,20.2364,36.9753,79.1229,0.8122,0.0785,0.2644,Çınartepe yönü
+58,Kandere – Kemer Aktarma Merkezi,1,3344,69.5612,74.6896,102.3317,212.1545,0.4722,0.0,0.1032,Kemer Aktarma Merkezi yönü
+58,Kandere – Kemer Aktarma Merkezi,2,3023,69.1006,77.9398,133.8989,215.2208,0.462,0.0,0.1389,Kandere yönü
+74,Yenigün Mahallesi – Şirinyer Aktarma Merkezi,1,45167,20.4046,27.566,51.42,102.8988,0.7483,0.0444,0.2655,Şirinyer Aktarma Merkezi yönü
+74,Yenigün Mahallesi – Şirinyer Aktarma Merkezi,2,50288,21.7771,28.1968,52.0826,97.8398,0.7206,0.0729,0.2614,Yenigün Mahallesi yönü
+82,Siteler – Fahrettin Altay Aktarma Merkezi,1,70009,41.187,49.808,80.7419,126.0011,0.4493,0.0019,0.1928,Fahrettin Altay Aktarma Merkezi yönü
+82,Siteler – Fahrettin Altay Aktarma Merkezi,2,61472,41.6877,49.0095,81.4681,129.5325,0.4624,0.0048,0.1765,Siteler yönü
+114,Evka 3 – Evka 3 Metro,1,3412,32.8264,43.0902,91.7727,201.5428,0.9421,0.1668,0.306,Evka 3 Metro yönü
+114,Evka 3 – Evka 3 Metro,2,10797,17.3378,26.0136,47.6424,136.351,1.0908,0.0595,0.2236,Evka 3 yönü
+154,Altındağ – Halkapınar Metro,1,3580,39.6279,103.255,501.0288,608.1506,1.6587,0.0581,0.2983,Halkapınar Metro yönü
+154,Altındağ – Halkapınar Metro,2,1499,28.4756,110.9001,530.6028,665.5385,1.7223,0.1247,0.1915,Altındağ yönü
+202,Cumhuriyet Meydanı – Havalimanı,1,954,122.3182,621.9432,1205.8911,1319.0477,0.8797,0.0084,0.4612,Havalimanı yönü
+202,Cumhuriyet Meydanı – Havalimanı,2,404,121.852,612.2617,1202.9921,1319.5973,0.8924,0.0916,0.3564,Cumhuriyet Meydanı yönü
+234,Ballıkuyu-gümrük,1,1034,104.1007,303.8554,551.0049,652.0735,0.7607,0.3153,0.0097,Ballıkuyu-gümrük yönü
+234,Ballıkuyu-gümrük,2,969,95.3433,263.471,635.8446,649.2499,0.8859,0.0,0.355,Ballıkuyu-gümrük yönü
+258,Onur Mahallesi – Karşıyaka,1,39666,23.0858,28.569,52.3483,98.0589,0.6991,0.0267,0.235,Karşıyaka yönü
+258,Onur Mahallesi – Karşıyaka,2,36357,22.9237,27.2144,48.0724,80.7953,0.5899,0.0277,0.2255,Onur Mahallesi yönü
+290,Bostanlı İskele – Tınaztepe,1,20502,28.6311,35.6342,58.9651,121.9036,0.6305,0.0542,0.231,Tınaztepe yönü
+290,Bostanlı İskele – Tınaztepe,2,21074,28.4416,37.2439,73.3797,133.6061,0.7736,0.1222,0.2865,Bostanlı İskele yönü
+314,Evka 3 – Bornova Metro,1,18123,46.6086,57.6543,89.0975,169.095,0.4815,0.0065,0.1464,Bornova Metro yönü
+314,Evka 3 – Bornova Metro,2,11129,47.3856,59.3402,89.0838,182.5917,0.5289,0.0065,0.1595,Evka 3 yönü
+322,Mustafa Kemal Mahallesi – Bostanlı İskele,1,12599,69.3031,68.3262,92.3584,200.4987,0.526,0.0037,0.258,Bostanlı İskele yönü
+322,Mustafa Kemal Mahallesi – Bostanlı İskele,2,10729,56.2887,67.252,96.2347,197.8844,0.5129,0.0015,0.2416,Mustafa Kemal Mahallesi yönü
+330,Bostanlı İskele – Evka 3 Metro,1,54559,22.291,25.9575,44.2579,72.5388,0.5159,0.0434,0.2065,Evka 3 Metro yönü
+330,Bostanlı İskele – Evka 3 Metro,2,51283,22.8879,26.3772,45.1124,71.6094,0.505,0.0397,0.1975,Bostanlı İskele yönü
+338,Evka 3 Metro – Salhane Aktarma Merkezi,1,2449,100.7486,136.5864,204.9461,499.0921,0.6629,0.0,0.2148,Salhane Aktarma Merkezi yönü
+338,Evka 3 Metro – Salhane Aktarma Merkezi,2,2651,99.12,148.3926,294.8424,588.36,0.7084,0.0,0.2882,Evka 3 Metro yönü
+346,Evka 5 – Egekent Aktarma Merkezi,1,19658,25.9558,33.0919,52.3319,141.9879,0.869,0.0127,0.2765,Egekent Aktarma Merkezi yönü
+346,Evka 5 – Egekent Aktarma Merkezi,2,20631,26.131,31.8631,52.0717,103.1238,0.6851,0.0183,0.2577,Evka 5 yönü
+418,Şirinyer Aktarma Merkezi – Halkapınar Metro,1,17672,34.3784,42.3384,69.928,140.5587,0.7744,0.0072,0.2116,Halkapınar Metro yönü
+418,Şirinyer Aktarma Merkezi – Halkapınar Metro,2,16494,33.9483,43.3812,72.046,200.7026,0.8717,0.0169,0.2245,Şirinyer Aktarma Merkezi yönü
+426,Mustafa Kemal Mahalllesi – Halkapınar Metro 2,1,4650,52.7772,139.7478,468.518,535.6543,1.2064,0.0009,0.2804,Halkapınar Metro 2 yönü
+426,Mustafa Kemal Mahalllesi – Halkapınar Metro 2,2,3097,55.9381,172.3214,529.9881,641.0032,1.2268,0.0203,0.2912,Mustafa Kemal Mahalllesi yönü
+434,Körfez Mahallesi – Halkapınar Metro 2,1,6243,85.1536,85.9923,136.2203,445.2348,0.7191,0.0,0.2111,Halkapınar Metro 2 yönü
+434,Körfez Mahallesi – Halkapınar Metro 2,2,6971,87.5571,84.6305,133.8185,311.0649,0.6089,0.0026,0.2321,Körfez Mahallesi yönü
+442,Atatürk Mahallesi – Bostanlı İskele,1,9396,94.4086,93.7785,123.9608,401.4158,0.6902,0.0,0.1597,Bostanlı İskele yönü
+442,Atatürk Mahallesi – Bostanlı İskele,2,7680,96.1708,99.7897,162.6428,309.8824,0.6469,0.0099,0.2392,Atatürk Mahallesi yönü
+466,Şirinyer Aktarma Merkezi – Konak,1,27385,25.0388,32.6338,50.1645,110.5829,0.6726,0.012,0.2174,Konak yönü
+466,Şirinyer Aktarma Merkezi – Konak,2,20443,26.1885,34.5742,58.0462,129.7417,0.7333,0.0311,0.223,Şirinyer Aktarma Merkezi yönü
+490,Tınaztepe – Üçyol,1,48503,20.082,24.8366,44.6254,82.4769,0.6346,0.042,0.231,Üçyol yönü
+490,Tınaztepe – Üçyol,2,45667,19.3306,23.6661,42.4764,83.9761,0.6463,0.042,0.2142,Tınaztepe yönü
+498,Evka 3 Metro – Halkapınar Metro,1,17355,41.7548,51.363,89.5684,158.8411,0.5953,0.0406,0.2054,Halkapınar Metro yönü
+498,Evka 3 Metro – Halkapınar Metro,2,15750,41.5215,51.7609,85.5876,163.3822,0.5592,0.0156,0.2385,Evka 3 Metro yönü
+522,Uzundere Toplu Konutları – Üçyol Metro,1,10726,86.385,96.045,128.375,374.1976,0.6523,0.0062,0.2223,Üçyol Metro yönü
+522,Uzundere Toplu Konutları – Üçyol Metro,2,8228,111.6437,108.3397,173.9157,354.1362,0.5653,0.0,0.2679,Uzundere Toplu Konutları yönü
+570,Laka Mahallesi – Bornova Metro,1,3482,96.9723,203.9987,477.0029,573.227,0.9149,0.2545,0.0169,Bornova Metro yönü
+570,Laka Mahallesi – Bornova Metro,2,3236,98.6234,202.3808,481.2768,567.5601,0.8989,0.0,0.2086,Laka Mahallesi yönü
+602,Menemen Aktarma – İzmir Otogar,1,83037,35.5617,39.0449,62.7977,102.6636,0.4367,0.0254,0.1436,İzmir Otogar yönü
+602,Menemen Aktarma – İzmir Otogar,2,71870,35.3601,39.9371,64.794,112.6297,0.4878,0.0508,0.1532,Menemen Aktarma yönü
+610,Fuar İzmir – Gaziemir Semt Garajı,1,6849,38.8994,50.7314,81.459,211.9157,0.9239,0.0244,0.2294,Gaziemir Semt Garajı yönü
+610,Fuar İzmir – Gaziemir Semt Garajı,2,597,81.5997,131.5242,324.8817,540.0111,0.9427,0.1809,0.34,Fuar İzmir yönü
+618,Ertuğrulköy – Ödemiş,1,6405,80.2769,92.6041,159.9055,232.3984,0.3571,0.0,0.1455,Ödemiş yönü
+618,Ertuğrulköy – Ödemiş,2,6753,81.4717,91.9988,157.6981,242.8099,0.3608,0.0,0.1151,Ertuğrulköy yönü
+642,Akarca – Seferihisar,1,9265,99.5974,116.0733,192.9831,450.0981,0.5213,0.0,0.1454,Seferihisar yönü
+642,Akarca – Seferihisar,2,10329,99.3383,110.6164,183.3249,307.6295,0.4107,0.0007,0.1312,Akarca yönü
+650,Fuar İzmir – Balçova,1,404,77.9413,114.8259,186.3478,540.2548,1.0797,0.1064,0.1856,Balçova yönü
 650,Fuar İzmir – Balçova,2,732,176.3423,290.9293,527.0138,529.5574,0.6975,0.1407,0.0669,Fuar İzmir yönü
-658,Toki – Menemen Aktarma Merkezi,1,51471,19.6395,23.1037,37.923,73.9,0.5483,0.019,0.1597,Menemen Aktarma Merkezi yönü
-658,Toki – Menemen Aktarma Merkezi,2,44865,20.4195,22.9445,38.8449,67.6167,0.5385,0.0397,0.1691,Toki yönü
-666,Yeni Foça – Kozbeyli,1,423,530.5634,362.6313,581.2205,583.0533,0.6746,0.2719,0.0,Kozbeyli yönü
-666,Yeni Foça – Kozbeyli,2,653,91.2253,262.2614,571.5828,659.1666,0.874,0.1593,0.0337,Yeni Foça yönü
-690,Tınaztepe – Fahrettin Altay Aktarma Merkezi,1,8291,22.9263,31.8936,60.3828,118.9656,0.7501,0.0487,0.3013,Fahrettin Altay Aktarma Merkezi yönü
-690,Tınaztepe – Fahrettin Altay Aktarma Merkezi,2,5770,24.6996,37.2849,73.6681,149.2061,0.8827,0.0369,0.3435,Tınaztepe yönü
-698,Asarlık Toplu Konutları – Ulukent Aktarma Merkezi 1,1,35003,34.8787,40.7942,73.9277,109.586,0.4767,0.0065,0.1893,Ulukent Aktarma Merkezi 1 yönü
-698,Asarlık Toplu Konutları – Ulukent Aktarma Merkezi 1,2,17307,38.1431,45.5982,79.4854,157.7418,0.5509,0.0103,0.2629,Asarlık Toplu Konutları yönü
-714,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,1,42707,29.7029,38.5011,60.1377,121.6804,0.5601,0.0061,0.2491,Torbalı Aktarma Merkezi yönü
-714,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,2,50938,29.8442,40.0298,63.7957,121.9489,0.5897,0.0133,0.2276,Deü Meslek Yüksek Okulu yönü
-722,Yazıbaşı – Torbalı,1,32410,47.4771,60.2172,106.5913,219.6026,0.6263,0.0105,0.2243,Torbalı yönü
-722,Yazıbaşı – Torbalı,2,37140,48.1436,61.7092,111.5184,228.0196,0.6689,0.0119,0.2413,Yazıbaşı yönü
-738,Çeşmealtı – Urla,1,8670,112.7446,109.6619,135.1678,301.7015,0.5629,0.0006,0.2835,Urla yönü
-738,Çeşmealtı – Urla,2,12254,107.3798,103.3805,131.7893,304.7171,0.5299,0.0002,0.253,Çeşmealtı yönü
-746,Çakmaklı – Biçerova Aktarma Merkezi,1,2346,59.6289,174.6588,511.1454,628.3272,1.1593,0.0,0.2668,Biçerova Aktarma Merkezi yönü
-746,Çakmaklı – Biçerova Aktarma Merkezi,2,1644,62.4773,180.7519,516.7906,636.4287,1.1162,0.0,0.3485,Çakmaklı yönü
-754,Bozalan – Menemen Aktarma Merkezi,1,10929,78.7727,135.5894,452.5469,499.0566,1.1865,0.2596,0.3289,Menemen Aktarma Merkezi yönü
-754,Bozalan – Menemen Aktarma Merkezi,2,7489,49.2694,154.548,458.3082,578.9409,1.1792,0.0605,0.3143,Bozalan yönü
-762,Güzelbahçe – Urla,1,2376,462.539,332.9466,468.8402,598.2603,0.5149,0.0,0.0,Urla yönü
-762,Güzelbahçe – Urla,2,1715,458.9221,359.0469,585.5012,603.5672,0.4789,0.3656,0.0,Güzelbahçe yönü
-770,Selçuk – Torbalı Aktarma Merkezi,1,23187,70.1598,85.8788,143.4259,288.9738,0.5725,0.0268,0.2243,Torbalı Aktarma Merkezi yönü
-770,Selçuk – Torbalı Aktarma Merkezi,2,22264,70.5274,86.3208,143.3273,281.3983,0.5674,0.0158,0.2559,Selçuk yönü
-778,Özdere – Ürkmez,1,19228,71.3983,97.2284,145.4877,388.991,0.6154,0.0177,0.2008,Ürkmez yönü
-778,Özdere – Ürkmez,2,20747,71.8086,92.4349,139.1766,286.0194,0.5299,0.0227,0.1815,Özdere yönü
-786,Karaot – Torbalı,1,6581,137.2579,222.1421,346.7726,546.1917,0.6061,0.0243,0.0659,Torbalı yönü
-786,Karaot – Torbalı,2,3130,208.7383,285.7484,537.4999,669.7373,0.5486,0.0454,0.1396,Karaot yönü
-794,Küner – Cumaovası Aktarma Merkezi,1,3858,61.7895,154.7336,516.202,580.4266,1.1196,0.0,0.2092,Cumaovası Aktarma Merkezi yönü
-794,Küner – Cumaovası Aktarma Merkezi,2,3208,63.3547,169.8984,505.658,700.5482,1.0903,0.0237,0.2986,Küner yönü
-810,Atatürk Mahallesi – Egekent Aktarma Merkezi,1,5377,59.0694,79.1813,119.1671,584.4221,1.0296,0.0169,0.1484,Egekent Aktarma Merkezi yönü
-810,Atatürk Mahallesi – Egekent Aktarma Merkezi,2,4678,58.7276,81.7094,120.2034,533.4039,1.0101,0.0,0.2048,Atatürk Mahallesi yönü
-818,Esbaş Aktarma Merkezi – Şirinyer Aktarma Merkezi,1,36872,30.2047,36.3229,65.2637,128.0832,0.7111,0.0314,0.2523,Şirinyer Aktarma Merkezi yönü
-818,Esbaş Aktarma Merkezi – Şirinyer Aktarma Merkezi,2,33643,29.5153,35.2386,62.5921,115.9707,0.639,0.0318,0.2236,Esbaş Aktarma Merkezi yönü
-826,Gazi Mahallesi – Ulukent Aktarma Merkezi 1,1,33830,30.9437,39.9004,77.8485,119.5563,0.5522,0.0113,0.1785,Ulukent Aktarma Merkezi 1 yönü
-826,Gazi Mahallesi – Ulukent Aktarma Merkezi 1,2,38203,31.3335,39.1496,74.7908,95.3928,0.5187,0.0123,0.1641,Gazi Mahallesi yönü
-834,Yeni Mahalle – Aliağa Aktarma Merkezi,1,8222,56.4669,71.1592,108.922,380.8257,0.8931,0.0979,0.1762,Aliağa Aktarma Merkezi yönü
-834,Yeni Mahalle – Aliağa Aktarma Merkezi,2,9658,47.1658,72.1366,148.8124,337.2176,0.8475,0.0697,0.2034,Yeni Mahalle yönü
-842,Zeytindağ – Bergama,1,7496,56.9634,78.7638,124.0875,308.9706,0.7161,0.1081,0.1441,Bergama yönü
-842,Zeytindağ – Bergama,2,10112,56.5456,82.1418,191.457,256.0928,0.744,0.0777,0.2266,Zeytindağ yönü
-850,Tuzçullu -seyrek – Ulukent Aktarma Merkezi 2,1,2169,95.893,130.4477,265.6212,521.1843,0.717,0.1116,0.1835,Ulukent Aktarma Merkezi 2 yönü
-850,Tuzçullu -seyrek – Ulukent Aktarma Merkezi 2,2,3224,87.5066,139.3894,260.8529,535.0094,0.7861,0.0,0.1821,Tuzçullu -seyrek yönü
-866,Buca Toplu Konutları – Şirinyer Aktarma Merkezi,1,57424,22.7889,29.5602,54.2723,101.8161,0.6729,0.0311,0.2441,Şirinyer Aktarma Merkezi yönü
-866,Buca Toplu Konutları – Şirinyer Aktarma Merkezi,2,42346,22.8089,29.303,54.1569,93.1863,0.6497,0.0813,0.2528,Buca Toplu Konutları yönü
-874,İzkent – Şirinyer Aktarma Merkezi,1,28244,28.772,36.4957,67.3163,123.7038,0.674,0.029,0.2196,Şirinyer Aktarma Merkezi yönü
-874,İzkent – Şirinyer Aktarma Merkezi,2,18031,29.7881,39.4526,76.2843,142.5926,0.7014,0.0402,0.2571,İzkent yönü
-882,İyte – Urla,1,10117,81.0485,107.7122,223.0815,431.5115,0.7995,0.0881,0.2529,Urla yönü
-882,İyte – Urla,2,18109,52.7833,76.9646,127.9431,299.6923,0.6939,0.0184,0.2926,İyte yönü
+658,Toki – Menemen Aktarma Merkezi,1,53509,19.639,23.2611,38.3442,74.6222,0.5606,0.0188,0.1637,Menemen Aktarma Merkezi yönü
+658,Toki – Menemen Aktarma Merkezi,2,45889,20.3985,23.0132,39.0769,70.8507,0.5446,0.0401,0.1707,Toki yönü
+666,Yeni Foça – Kozbeyli,1,435,530.5742,368.567,581.1723,583.0532,0.6615,0.2644,0.0,Kozbeyli yönü
+666,Yeni Foça – Kozbeyli,2,706,91.3084,266.1726,569.662,659.1154,0.861,0.1799,0.0312,Yeni Foça yönü
+690,Tınaztepe – Fahrettin Altay Aktarma Merkezi,1,8572,22.9668,32.0087,60.3827,118.9745,0.7494,0.0483,0.3047,Fahrettin Altay Aktarma Merkezi yönü
+690,Tınaztepe – Fahrettin Altay Aktarma Merkezi,2,5951,25.1301,37.409,73.8199,147.4777,0.8722,0.0351,0.346,Tınaztepe yönü
+698,Asarlık Toplu Konutları – Ulukent Aktarma Merkezi 1,1,35900,34.5735,40.7117,72.4297,109.9576,0.4765,0.0064,0.1869,Ulukent Aktarma Merkezi 1 yönü
+698,Asarlık Toplu Konutları – Ulukent Aktarma Merkezi 1,2,17878,37.9442,45.326,79.4108,155.1308,0.55,0.0098,0.2581,Asarlık Toplu Konutları yönü
+714,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,1,43912,29.6333,38.4207,59.9421,121.6818,0.5581,0.007,0.2405,Torbalı Aktarma Merkezi yönü
+714,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,2,52178,29.9028,40.154,63.635,122.1006,0.59,0.0132,0.2312,Deü Meslek Yüksek Okulu yönü
+722,Yazıbaşı – Torbalı,1,33513,47.5902,60.5539,106.8317,219.3498,0.6215,0.0102,0.2316,Torbalı yönü
+722,Yazıbaşı – Torbalı,2,37957,48.3432,61.8821,111.4312,227.3483,0.6629,0.0116,0.2463,Yazıbaşı yönü
+738,Çeşmealtı – Urla,1,9059,112.047,108.6238,133.1209,301.4625,0.5616,0.0006,0.2794,Urla yönü
+738,Çeşmealtı – Urla,2,12736,106.4454,102.4811,131.4015,304.4387,0.5288,0.0002,0.2489,Çeşmealtı yönü
+746,Çakmaklı – Biçerova Aktarma Merkezi,1,2413,59.6843,176.3882,511.8263,628.3259,1.1533,0.0,0.2714,Biçerova Aktarma Merkezi yönü
+746,Çakmaklı – Biçerova Aktarma Merkezi,2,1770,62.5893,183.4646,516.9694,636.3558,1.1063,0.0079,0.3576,Çakmaklı yönü
+754,Bozalan – Menemen Aktarma Merkezi,1,11091,79.3802,138.0384,453.4001,499.0187,1.1781,0.2566,0.3309,Menemen Aktarma Merkezi yönü
+754,Bozalan – Menemen Aktarma Merkezi,2,7641,67.4112,157.5433,471.711,579.2469,1.1648,0.1676,0.1786,Bozalan yönü
+762,Güzelbahçe – Urla,1,2445,462.5252,336.6129,468.8101,598.242,0.5061,0.0,0.0,Urla yönü
+762,Güzelbahçe – Urla,2,1842,459.1628,358.3835,586.2795,603.2702,0.4824,0.3692,0.0,Güzelbahçe yönü
+770,Selçuk – Torbalı Aktarma Merkezi,1,23831,70.2387,85.7374,143.1837,288.5667,0.5688,0.0261,0.2224,Torbalı Aktarma Merkezi yönü
+770,Selçuk – Torbalı Aktarma Merkezi,2,22958,70.465,85.9166,143.0879,280.4873,0.5657,0.016,0.251,Selçuk yönü
+778,Özdere – Ürkmez,1,19646,71.5605,98.6579,147.9851,395.2163,0.6315,0.0178,0.2067,Ürkmez yönü
+778,Özdere – Ürkmez,2,21149,71.9493,93.3353,140.2533,293.5605,0.5351,0.0224,0.1897,Özdere yönü
+786,Karaot – Torbalı,1,6883,140.1044,222.232,344.7538,545.8493,0.5988,0.0232,0.0631,Torbalı yönü
+786,Karaot – Torbalı,2,3442,208.0992,281.774,536.5916,669.6285,0.548,0.0366,0.1316,Karaot yönü
+794,Küner – Cumaovası Aktarma Merkezi,1,3989,61.7789,156.2255,516.6241,580.3806,1.1145,0.0,0.2141,Cumaovası Aktarma Merkezi yönü
+794,Küner – Cumaovası Aktarma Merkezi,2,3348,63.3409,171.3408,509.5688,700.1067,1.09,0.0227,0.2993,Küner yönü
+810,Atatürk Mahallesi – Egekent Aktarma Merkezi,1,5543,59.1238,78.7702,118.8042,584.4098,1.0204,0.0164,0.1488,Egekent Aktarma Merkezi yönü
+810,Atatürk Mahallesi – Egekent Aktarma Merkezi,2,4865,58.7446,81.1019,120.191,533.3606,1.0028,0.0,0.2006,Atatürk Mahallesi yönü
+818,Esbaş Aktarma Merkezi – Şirinyer Aktarma Merkezi,1,37906,30.1534,36.2544,65.1331,127.6179,0.7078,0.0308,0.2514,Şirinyer Aktarma Merkezi yönü
+818,Esbaş Aktarma Merkezi – Şirinyer Aktarma Merkezi,2,34660,29.449,35.1162,62.3773,115.3921,0.6356,0.031,0.2209,Esbaş Aktarma Merkezi yönü
+826,Gazi Mahallesi – Ulukent Aktarma Merkezi 1,1,34743,31.0074,39.8866,77.8175,119.3812,0.5505,0.0118,0.1802,Ulukent Aktarma Merkezi 1 yönü
+826,Gazi Mahallesi – Ulukent Aktarma Merkezi 1,2,39288,31.3461,39.1246,74.6786,94.4965,0.5167,0.0119,0.164,Gazi Mahallesi yönü
+834,Yeni Mahalle – Aliağa Aktarma Merkezi,1,8434,56.9461,71.0968,108.5541,380.7168,0.8875,0.0958,0.1747,Aliağa Aktarma Merkezi yönü
+834,Yeni Mahalle – Aliağa Aktarma Merkezi,2,9920,47.5922,72.4992,150.1438,336.5459,0.8423,0.0678,0.2058,Yeni Mahalle yönü
+842,Zeytindağ – Bergama,1,7770,57.5669,78.7868,122.1302,308.8547,0.7076,0.1066,0.1434,Bergama yönü
+842,Zeytindağ – Bergama,2,10492,56.4464,82.2198,191.4653,256.066,0.7433,0.079,0.2269,Zeytindağ yönü
+850,Tuzçullu -seyrek – Ulukent Aktarma Merkezi 2,1,2245,96.5537,131.1064,265.4273,521.0789,0.7083,0.1163,0.1889,Ulukent Aktarma Merkezi 2 yönü
+850,Tuzçullu -seyrek – Ulukent Aktarma Merkezi 2,2,3368,87.4598,139.8662,262.0537,534.0957,0.7878,0.0,0.1841,Tuzçullu -seyrek yönü
+866,Buca Toplu Konutları – Şirinyer Aktarma Merkezi,1,58728,22.8418,29.6691,54.5889,101.6035,0.672,0.032,0.2448,Şirinyer Aktarma Merkezi yönü
+866,Buca Toplu Konutları – Şirinyer Aktarma Merkezi,2,43247,22.8997,29.4264,54.3989,93.2565,0.6493,0.0799,0.2539,Buca Toplu Konutları yönü
+874,İzkent – Şirinyer Aktarma Merkezi,1,28954,28.707,36.4122,67.8205,123.3358,0.6744,0.0298,0.2218,Şirinyer Aktarma Merkezi yönü
+874,İzkent – Şirinyer Aktarma Merkezi,2,18639,29.6992,39.1156,75.364,134.8706,0.7028,0.0405,0.2578,İzkent yönü
+882,İyte – Urla,1,10479,82.2329,107.4577,209.3872,431.4797,0.79,0.099,0.244,Urla yönü
+882,İyte – Urla,2,18605,52.7507,76.9842,132.8537,299.6545,0.6896,0.0178,0.293,İyte yönü
 906,Çeşme – Urla,1,2368,552.7692,497.3642,563.714,587.235,0.3352,0.046,0.0051,Urla yönü
-906,Çeşme – Urla,2,2429,557.723,498.5309,565.1845,598.5247,0.3463,0.0626,0.0025,Çeşme yönü
+906,Çeşme – Urla,2,2504,557.8622,500.4722,565.3143,598.5201,0.3405,0.0607,0.0024,Çeşme yönü
 930,Bornova – Konak,1,1226,95.9406,475.3455,1223.4407,1319.2216,1.0908,0.0,0.3515,Konak yönü
 930,Bornova – Konak,2,1067,117.8762,526.0461,1211.1646,1326.0986,1.0277,0.0384,0.3749,Bornova yönü
-946,General Kazım Özalp Mahallesi – Fahrettin Altay Aktarma Merkezi,1,1177,61.2731,175.1089,498.5762,617.0413,1.1294,0.0,0.2846,Fahrettin Altay Aktarma Merkezi yönü
-946,General Kazım Özalp Mahallesi – Fahrettin Altay Aktarma Merkezi,2,702,63.4154,211.7805,560.0974,688.2779,1.075,0.0,0.3547,General Kazım Özalp Mahallesi yönü
-962,Urla – Yelki,1,2358,78.5202,248.1265,541.7221,582.4839,0.8899,0.2947,0.0008,Yelki yönü
-962,Urla – Yelki,2,1510,120.8289,268.8148,532.5009,612.9186,0.8169,0.1384,0.4232,Urla yönü
-978,Parlak-urla,1,3632,596.756,409.8935,636.3715,713.9711,0.6156,0.0006,0.0,Parlak-urla yönü
+946,General Kazım Özalp Mahallesi – Fahrettin Altay Aktarma Merkezi,1,1242,61.2849,177.3578,498.2563,616.9569,1.1191,0.0,0.2915,Fahrettin Altay Aktarma Merkezi yönü
+946,General Kazım Özalp Mahallesi – Fahrettin Altay Aktarma Merkezi,2,732,63.4154,215.6662,559.7899,685.5415,1.0636,0.0,0.3607,General Kazım Özalp Mahallesi yönü
+962,Urla – Yelki,1,2379,79.2546,255.3169,543.2557,582.4832,0.8723,0.2905,0.0008,Yelki yönü
+962,Urla – Yelki,2,1649,119.574,259.6303,531.4168,612.9019,0.8411,0.1401,0.4045,Urla yönü
+978,Parlak-urla,1,3754,597.3558,416.1928,634.8826,713.9532,0.602,0.0005,0.0,Parlak-urla yönü
 978,Parlak-urla,2,2680,606.9029,608.9732,631.6674,650.4661,0.061,0.0034,0.0,Parlak-urla yönü
-986,Ürkmez – Seferihisar,1,48839,29.7763,41.2759,77.6322,127.4517,0.6625,0.0392,0.2482,Seferihisar yönü
-986,Ürkmez – Seferihisar,2,53066,29.8664,41.3528,79.0104,131.3635,0.6932,0.0401,0.2606,Ürkmez yönü
-19,Yeşilyurt – Konak,1,36765,23.2674,30.3805,53.1387,91.6856,0.6473,0.022,0.2258,Konak yönü
-19,Yeşilyurt – Konak,2,28955,26.3634,32.1071,61.4375,96.6925,0.6925,0.1153,0.2375,Yeşilyurt yönü
-27,Çamlık – Konak,1,72842,14.2462,17.7051,33.1413,70.2096,0.9132,0.1644,0.2364,Konak yönü
+986,Ürkmez – Seferihisar,1,50020,29.9805,41.3665,77.2159,127.3887,0.6579,0.0426,0.2466,Seferihisar yönü
+986,Ürkmez – Seferihisar,2,54233,30.0015,41.4224,79.0692,131.2066,0.6902,0.0425,0.2546,Ürkmez yönü
+19,Yeşilyurt – Konak,1,37730,23.2392,30.3228,52.8632,91.6877,0.646,0.022,0.2236,Konak yönü
+19,Yeşilyurt – Konak,2,29906,26.2041,31.9454,61.2163,96.9274,0.6954,0.1156,0.2371,Yeşilyurt yönü
+27,Çamlık – Konak,1,75334,14.1717,17.5932,33.0075,69.7496,0.9132,0.1675,0.2361,Konak yönü
 27,Çamlık – Konak,2,5903,13.6169,17.4797,39.8031,64.7899,0.8474,0.2109,0.2729,Çamlık yönü
-35,Ballıkuyu – Konak,1,40702,14.8953,18.489,32.9926,75.4438,0.8378,0.0551,0.2185,Konak yönü
-35,Ballıkuyu – Konak,2,28669,15.5221,19.4299,35.8282,75.084,0.8929,0.0669,0.2354,Ballıkuyu yönü
-59,Bornova Metro – Kemer Aktarma Merkezi,1,80818,18.6263,21.9817,37.5587,72.0927,0.5798,0.0441,0.18,Kemer Aktarma Merkezi yönü
-59,Bornova Metro – Kemer Aktarma Merkezi,2,83740,17.7091,21.1073,36.5962,67.5681,0.5679,0.0337,0.1766,Bornova Metro yönü
-67,Pınarbaşı – Evka 3 Metro,1,47576,26.9987,30.8608,57.1606,94.0314,0.661,0.0117,0.2051,Evka 3 Metro yönü
-67,Pınarbaşı – Evka 3 Metro,2,42994,25.0484,28.7622,48.3611,88.5874,0.6463,0.0302,0.1788,Pınarbaşı yönü
-123,Şirinevler – Çiğli Aktarma Merkezi,1,8078,60.0619,71.4948,71.1608,365.2984,0.837,0.0,0.0868,Çiğli Aktarma Merkezi yönü
-123,Şirinevler – Çiğli Aktarma Merkezi,2,4640,60.9406,80.6783,122.2043,295.9401,0.6429,0.0,0.2196,Şirinevler yönü
-147,Postacılar – Halkapınar Metro 2,1,37104,24.2382,30.9219,53.5119,102.793,0.6711,0.016,0.2326,Halkapınar Metro 2 yönü
-147,Postacılar – Halkapınar Metro 2,2,31806,24.7029,31.4386,53.783,93.8414,0.6145,0.0366,0.211,Postacılar yönü
-171,Tınaztepe – Konak,1,92151,17.0788,20.9374,38.7211,74.2822,0.7012,0.0981,0.2332,Konak yönü
-171,Tınaztepe – Konak,2,81561,18.8609,22.9558,44.1731,98.752,0.8024,0.1896,0.2764,Tınaztepe yönü
-259,Yeşilova Mahallesi – Bornova Metro,1,25307,15.126,18.5091,36.7115,69.9869,0.9085,0.2177,0.232,Bornova Metro yönü
-267,Pınarbaşı – Bornova Metro,1,56442,23.0076,28.5989,53.0942,109.1408,0.8291,0.0736,0.2071,Bornova Metro yönü
-267,Pınarbaşı – Bornova Metro,2,48353,23.7494,28.9384,53.4374,109.2179,0.734,0.0306,0.2178,Pınarbaşı yönü
-315,Karaçam – Evka 3 Metro,1,2196,58.9364,125.9156,438.3674,564.8873,1.2504,0.2259,0.2332,Evka 3 Metro yönü
-315,Karaçam – Evka 3 Metro,2,1162,62.8721,153.2322,484.3889,653.3097,1.1824,0.0886,0.1738,Karaçam yönü
-435,Körfez Mahallesi – Bostanlı İskele,1,20304,27.1648,34.9438,58.7071,129.826,0.7251,0.0148,0.2321,Bostanlı İskele yönü
-435,Körfez Mahallesi – Bostanlı İskele,2,18546,29.7431,34.3804,58.4967,86.0917,0.6691,0.0414,0.2021,Körfez Mahallesi yönü
-443,Egekent – Bostanlı İskele,1,43797,25.2387,28.373,51.0364,84.337,0.5665,0.0313,0.2244,Bostanlı İskele yönü
-443,Egekent – Bostanlı İskele,2,36680,25.4514,29.6039,52.4917,93.7699,0.5794,0.0431,0.2338,Egekent yönü
-475,Tınaztepe Üniversitesi – Halkapınar Metro,1,29096,23.0696,30.3776,49.3977,98.776,0.6864,0.0123,0.1805,Halkapınar Metro yönü
-475,Tınaztepe Üniversitesi – Halkapınar Metro,2,23658,24.1426,34.2783,64.5761,159.9563,0.7779,0.0199,0.2563,Tınaztepe Üniversitesi yönü
-483,İzmir Ekonomi Üniversitesi – Üçkuyular İskele Ekspres,1,2420,21.5719,30.7933,43.0711,160.789,0.8715,0.012,0.2983,Üçkuyular İskele Ekspres yönü
-491,Evka 7 – Esbaş Aktarma Merkezi,1,6934,117.5698,115.1935,174.1121,470.0786,0.6441,0.1142,0.1097,Esbaş Aktarma Merkezi yönü
-491,Evka 7 – Esbaş Aktarma Merkezi,2,5904,127.0608,136.655,251.1184,402.7914,0.5323,0.0003,0.169,Evka 7 yönü
-515,Tınaztepe – Evka 3 Metro,1,76485,24.0304,30.0315,54.0502,99.8027,0.6508,0.0773,0.24,Evka 3 Metro yönü
-515,Tınaztepe – Evka 3 Metro,2,71287,24.6275,31.3578,55.0918,112.0399,0.6693,0.059,0.25,Tınaztepe yönü
-523,Uzundere – Üçyol Metro,1,36421,26.5966,33.3593,60.787,100.7597,0.6093,0.01,0.2093,Üçyol Metro yönü
-523,Uzundere – Üçyol Metro,2,35399,27.6702,33.9611,58.9737,99.2263,0.5899,0.0153,0.229,Uzundere yönü
+35,Ballıkuyu – Konak,1,41734,14.8928,18.4883,32.9861,75.3795,0.8367,0.0556,0.2179,Konak yönü
+35,Ballıkuyu – Konak,2,29554,15.4809,19.3517,35.7429,74.8952,0.8912,0.0683,0.2352,Ballıkuyu yönü
+59,Bornova Metro – Kemer Aktarma Merkezi,1,83115,18.5782,21.9224,37.4606,71.8648,0.5796,0.0442,0.1809,Kemer Aktarma Merkezi yönü
+59,Bornova Metro – Kemer Aktarma Merkezi,2,85981,17.6868,21.0836,36.4562,67.0861,0.5664,0.0339,0.1782,Bornova Metro yönü
+67,Pınarbaşı – Evka 3 Metro,1,48856,26.9924,30.8392,57.1082,93.787,0.6594,0.0126,0.2044,Evka 3 Metro yönü
+67,Pınarbaşı – Evka 3 Metro,2,44160,25.061,28.7615,48.247,88.8215,0.6445,0.0308,0.1793,Pınarbaşı yönü
+123,Şirinevler – Çiğli Aktarma Merkezi,1,8254,60.0846,73.1178,74.1899,418.8326,0.8721,0.0,0.0917,Çiğli Aktarma Merkezi yönü
+123,Şirinevler – Çiğli Aktarma Merkezi,2,4782,61.0222,81.5402,122.2344,309.6672,0.6721,0.0,0.221,Şirinevler yönü
+147,Postacılar – Halkapınar Metro 2,1,38067,24.2034,30.8749,53.3267,102.0616,0.6685,0.016,0.2301,Halkapınar Metro 2 yönü
+147,Postacılar – Halkapınar Metro 2,2,32846,24.625,31.2933,53.3774,93.5435,0.6138,0.0369,0.2072,Postacılar yönü
+171,Tınaztepe – Konak,1,94380,17.0939,20.9466,38.7275,74.1962,0.7004,0.0984,0.2333,Konak yönü
+171,Tınaztepe – Konak,2,84154,18.7918,22.843,43.9763,98.1785,0.8015,0.1886,0.2746,Tınaztepe yönü
+259,Yeşilova Mahallesi – Bornova Metro,1,25899,15.1069,18.4711,36.6928,70.1026,0.9077,0.2175,0.2309,Bornova Metro yönü
+267,Pınarbaşı – Bornova Metro,1,58832,23.0555,28.586,53.0623,109.1719,0.8287,0.0759,0.2059,Bornova Metro yönü
+267,Pınarbaşı – Bornova Metro,2,49711,23.691,28.8716,53.2846,108.7221,0.7299,0.03,0.2162,Pınarbaşı yönü
+315,Karaçam – Evka 3 Metro,1,2224,59.0606,128.6696,439.6775,564.9675,1.2429,0.2302,0.2383,Evka 3 Metro yönü
+315,Karaçam – Evka 3 Metro,2,1205,62.9521,153.1366,484.1336,627.1706,1.176,0.0855,0.1751,Karaçam yönü
+435,Körfez Mahallesi – Bostanlı İskele,1,20900,27.1443,34.8141,57.3715,128.6547,0.7197,0.0143,0.2282,Bostanlı İskele yönü
+435,Körfez Mahallesi – Bostanlı İskele,2,19153,29.6089,34.1772,57.9427,85.771,0.6661,0.0415,0.1974,Körfez Mahallesi yönü
+443,Egekent – Bostanlı İskele,1,44843,25.2482,28.3809,50.9796,84.1776,0.5647,0.0308,0.2237,Bostanlı İskele yönü
+443,Egekent – Bostanlı İskele,2,37804,25.4073,29.4901,52.2804,93.4092,0.5783,0.044,0.2322,Egekent yönü
+475,Tınaztepe Üniversitesi – Halkapınar Metro,1,30038,23.0875,30.2339,48.4502,97.2477,0.681,0.0119,0.1778,Halkapınar Metro yönü
+475,Tınaztepe Üniversitesi – Halkapınar Metro,2,24524,24.1136,34.011,63.3938,159.8844,0.7731,0.0191,0.2528,Tınaztepe Üniversitesi yönü
+483,İzmir Ekonomi Üniversitesi – Üçkuyular İskele Ekspres,1,2466,21.5786,31.0302,43.1744,183.3778,0.8865,0.0118,0.2993,Üçkuyular İskele Ekspres yönü
+491,Evka 7 – Esbaş Aktarma Merkezi,1,7196,118.3179,115.6704,161.8062,469.783,0.633,0.1115,0.1073,Esbaş Aktarma Merkezi yönü
+491,Evka 7 – Esbaş Aktarma Merkezi,2,6091,127.1267,138.2912,251.4414,407.0712,0.5493,0.0003,0.1711,Evka 7 yönü
+515,Tınaztepe – Evka 3 Metro,1,78773,23.9859,29.9416,53.8668,99.3914,0.6506,0.0785,0.2417,Evka 3 Metro yönü
+515,Tınaztepe – Evka 3 Metro,2,73640,24.5109,31.1594,54.9501,110.7625,0.6706,0.0617,0.2501,Tınaztepe yönü
+523,Uzundere – Üçyol Metro,1,37325,26.5691,33.3069,60.7156,100.7178,0.6088,0.0077,0.2295,Üçyol Metro yönü
+523,Uzundere – Üçyol Metro,2,36481,27.6502,33.8668,58.7917,98.9179,0.5885,0.0148,0.229,Uzundere yönü
 539,Yenitepe Evleri – Salhane Aktarma Merkezi,1,699,529.7328,507.5062,543.6451,598.3466,0.2204,0.0157,0.0129,Salhane Aktarma Merkezi yönü
-539,Yenitepe Evleri – Salhane Aktarma Merkezi,2,268,571.8639,571.5606,582.562,596.5275,0.0435,0.0,0.0,Yenitepe Evleri yönü
-547,Çiğli Aktarma Merkezi – Bostanlı İskele,1,17324,43.7947,51.4295,88.4262,180.2156,0.6732,0.0107,0.2527,Bostanlı İskele yönü
-547,Çiğli Aktarma Merkezi – Bostanlı İskele,2,16023,44.0056,52.4475,87.68,177.9096,0.5593,0.0176,0.2304,Çiğli Aktarma Merkezi yönü
-555,Otogar – Halkapınar Metro,1,32819,16.2518,21.0415,36.0062,69.9061,0.634,0.0317,0.1885,Halkapınar Metro yönü
-555,Otogar – Halkapınar Metro,2,20147,16.4,21.4396,36.4378,70.1178,0.6353,0.0479,0.2035,Otogar yönü
-579,Yeşilyurt – Üçyol Metro,1,19482,30.205,41.2865,78.7033,199.637,0.8629,0.0894,0.2999,Üçyol Metro yönü
-579,Yeşilyurt – Üçyol Metro,2,17458,30.5124,38.6732,74.7974,153.129,0.7652,0.1595,0.2804,Yeşilyurt yönü
-587,Limontepe – Konak,1,45882,20.1841,25.2836,44.6373,99.6461,0.7045,0.0202,0.2233,Konak yönü
-587,Limontepe – Konak,2,35419,20.6915,26.4147,48.2911,98.2452,0.6699,0.0321,0.2356,Limontepe yönü
-595,9 Eylül Mahallesi – Bostanlı İskele,1,17717,52.406,59.9588,100.2076,200.3228,0.5247,0.0123,0.2116,Bostanlı İskele yönü
-595,9 Eylül Mahallesi – Bostanlı İskele,2,19604,50.5233,58.1262,97.7753,180.0328,0.5083,0.0099,0.1784,9 Eylül Mahallesi yönü
-611,Çaylı – Ödemiş,1,52824,36.5718,41.7411,66.5932,101.2939,0.3577,0.003,0.1106,Ödemiş yönü
-611,Çaylı – Ödemiş,2,48412,37.58,42.5437,67.6926,103.1061,0.3858,0.0027,0.1253,Çaylı yönü
-619,Seyrek – Ulukent Aktarma Merkezi 2,1,9721,31.1106,40.1606,79.4682,201.8583,0.8996,0.0698,0.2863,Ulukent Aktarma Merkezi 2 yönü
-619,Seyrek – Ulukent Aktarma Merkezi 2,2,10009,36.9028,39.1757,76.5577,161.0741,0.7639,0.0319,0.2855,Seyrek yönü
-643,Dereköy – Bergama,1,572,655.9121,652.8144,659.9136,662.7365,0.0189,0.0,0.0,Bergama yönü
-643,Dereköy – Bergama,2,181,651.862,651.1291,657.6583,658.8609,0.009,0.0,0.0,Dereköy yönü
-675,Seferihisar – Fahrettin Altay Aktarma Merkezi Ekspres,1,105668,19.5219,21.7049,36.3598,61.0868,0.5102,0.0569,0.1525,Fahrettin Altay Aktarma Merkezi Ekspres yönü
-675,Seferihisar – Fahrettin Altay Aktarma Merkezi Ekspres,2,83898,20.9168,23.5326,38.3013,63.8252,0.5026,0.0599,0.1895,Seferihisar yönü
-691,Gaziemir – Lozan Meydan,1,56316,19.1353,25.7491,48.8441,106.0304,0.7603,0.0671,0.2644,Lozan Meydan yönü
-691,Gaziemir – Lozan Meydan,2,62244,20.0624,25.4564,47.3657,94.507,0.7189,0.1064,0.2603,Gaziemir yönü
-699,Muhittin Erener – Kemer,1,38749,31.6363,39.4136,66.8068,127.0453,0.7172,0.0293,0.225,Kemer yönü
-699,Muhittin Erener – Kemer,2,34505,33.1672,41.6648,68.133,142.5592,0.6482,0.0203,0.2395,Muhittin Erener yönü
-707,Pancar Aktarma Merkezi – Menderes,1,32336,55.9794,68.4105,120.5446,243.5989,0.7111,0.0237,0.2067,Menderes yönü
-707,Pancar Aktarma Merkezi – Menderes,2,28867,56.4375,69.2026,120.1929,242.2205,0.6549,0.0063,0.2001,Pancar Aktarma Merkezi yönü
-715,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,1,11660,105.9929,98.9791,123.8045,457.2502,0.6475,0.0222,0.1552,Torbalı Aktarma Merkezi yönü
-715,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,2,11245,109.1072,105.4805,127.7014,454.799,0.674,0.0087,0.1516,Deü Meslek Yüksek Okulu yönü
-747,Emiralem – Menemen Aktarma Merkezi,1,45344,27.0643,33.1789,52.1328,90.8567,0.5089,0.0089,0.1659,Menemen Aktarma Merkezi yönü
-747,Emiralem – Menemen Aktarma Merkezi,2,36862,27.3661,33.4992,52.9335,92.3474,0.5312,0.021,0.1565,Emiralem yönü
-755,Süleymanlı – Menemen Aktarma Merkezi,1,21505,47.6728,63.1977,93.3257,181.0762,0.602,0.0272,0.2703,Menemen Aktarma Merkezi yönü
-755,Süleymanlı – Menemen Aktarma Merkezi,2,18765,46.384,60.4507,92.8748,268.7032,0.6315,0.003,0.1861,Süleymanlı yönü
-763,Düverlik – Torbalı,1,4875,128.8895,282.0313,545.1293,680.2561,0.7584,0.2043,0.0101,Torbalı yönü
-763,Düverlik – Torbalı,2,2463,537.5201,396.2513,661.6274,766.6231,0.5775,0.4076,0.0,Düverlik yönü
-795,Ödemiş-torbalı,1,81827,58.8881,62.1502,110.3279,215.2907,0.5909,0.1351,0.1231,Ödemiş-torbalı yönü
-795,Ödemiş-torbalı,2,83473,58.726,67.989,122.4157,227.7951,0.6031,0.0503,0.1978,Ödemiş-torbalı yönü
-803,Kiraz – Ödemiş,1,101479,21.2531,26.1799,41.9851,77.4217,0.5146,0.0034,0.1418,Ödemiş yönü
-803,Kiraz – Ödemiş,2,84823,21.7256,27.0231,45.0028,79.6933,0.5133,0.0094,0.1314,Kiraz yönü
+539,Yenitepe Evleri – Salhane Aktarma Merkezi,2,273,571.3016,570.8934,582.3723,596.5049,0.044,0.0,0.0,Yenitepe Evleri yönü
+547,Çiğli Aktarma Merkezi – Bostanlı İskele,1,17864,43.6769,51.12,87.9034,180.0943,0.6692,0.0102,0.2512,Bostanlı İskele yönü
+547,Çiğli Aktarma Merkezi – Bostanlı İskele,2,16564,43.9163,52.1777,87.4692,177.5966,0.5567,0.0172,0.2302,Çiğli Aktarma Merkezi yönü
+555,Otogar – Halkapınar Metro,1,33613,16.2427,21.0802,36.0135,70.3261,0.6422,0.0309,0.188,Halkapınar Metro yönü
+555,Otogar – Halkapınar Metro,2,20645,16.3924,21.4901,36.5292,70.1743,0.6516,0.0494,0.2038,Otogar yönü
+579,Yeşilyurt – Üçyol Metro,1,19809,30.4027,41.6559,78.9325,201.2424,0.8665,0.0898,0.3007,Üçyol Metro yönü
+579,Yeşilyurt – Üçyol Metro,2,17805,30.7869,38.8599,75.1023,155.9183,0.7674,0.161,0.2773,Yeşilyurt yönü
+587,Limontepe – Konak,1,47122,20.2248,25.2348,44.1622,99.5528,0.6994,0.0196,0.2225,Konak yönü
+587,Limontepe – Konak,2,36538,20.6621,26.3088,48.1958,98.0706,0.6666,0.0312,0.2349,Limontepe yönü
+595,9 Eylül Mahallesi – Bostanlı İskele,1,18205,52.4373,59.8221,99.9623,200.2545,0.5214,0.0119,0.2119,Bostanlı İskele yönü
+595,9 Eylül Mahallesi – Bostanlı İskele,2,20179,50.5229,58.0472,97.1746,179.8184,0.5051,0.0097,0.1775,9 Eylül Mahallesi yönü
+611,Çaylı – Ödemiş,1,54252,36.5632,41.6804,66.3472,101.1438,0.3569,0.0037,0.1097,Ödemiş yönü
+611,Çaylı – Ödemiş,2,49889,37.5719,42.4589,67.453,103.0373,0.3838,0.0026,0.1233,Çaylı yönü
+619,Seyrek – Ulukent Aktarma Merkezi 2,1,9943,32.3414,40.4119,79.5029,201.856,0.8974,0.0699,0.2878,Ulukent Aktarma Merkezi 2 yönü
+619,Seyrek – Ulukent Aktarma Merkezi 2,2,10250,36.9491,39.313,77.1424,160.2342,0.7609,0.0551,0.2521,Seyrek yönü
+643,Dereköy – Bergama,1,609,655.787,652.8856,659.9196,662.4221,0.0184,0.0,0.0,Bergama yönü
+643,Dereköy – Bergama,2,204,652.9836,651.6277,658.1297,660.6918,0.0089,0.0,0.0,Dereköy yönü
+675,Seferihisar – Fahrettin Altay Aktarma Merkezi Ekspres,1,108081,19.5321,21.6984,36.3765,60.8073,0.5085,0.0568,0.1527,Fahrettin Altay Aktarma Merkezi Ekspres yönü
+675,Seferihisar – Fahrettin Altay Aktarma Merkezi Ekspres,2,85978,20.8918,23.4807,38.1962,63.8652,0.5037,0.0597,0.1896,Seferihisar yönü
+691,Gaziemir – Lozan Meydan,1,57415,19.1763,25.8521,49.1031,108.0127,0.7633,0.0674,0.2665,Lozan Meydan yönü
+691,Gaziemir – Lozan Meydan,2,63645,20.0422,25.5246,47.6704,95.8799,0.7233,0.1081,0.2632,Gaziemir yönü
+699,Muhittin Erener – Kemer,1,39341,31.7165,39.7449,67.1235,145.4306,0.7251,0.0294,0.2278,Kemer yönü
+699,Muhittin Erener – Kemer,2,35186,33.2458,41.7784,68.3847,141.6266,0.6483,0.0228,0.2387,Muhittin Erener yönü
+707,Pancar Aktarma Merkezi – Menderes,1,33287,55.9896,68.1458,120.2879,242.6475,0.707,0.0226,0.2066,Menderes yönü
+707,Pancar Aktarma Merkezi – Menderes,2,29688,56.5232,69.0344,120.1311,242.2085,0.6529,0.0061,0.2002,Pancar Aktarma Merkezi yönü
+715,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,1,12036,105.3531,98.6247,123.2365,457.1097,0.6438,0.0215,0.1527,Torbalı Aktarma Merkezi yönü
+715,Deü Meslek Yüksek Okulu – Torbalı Aktarma Merkezi,2,11659,109.1097,104.9409,126.1639,454.7423,0.6687,0.0098,0.15,Deü Meslek Yüksek Okulu yönü
+747,Emiralem – Menemen Aktarma Merkezi,1,46575,27.034,33.0471,51.9095,90.7833,0.5067,0.0087,0.1628,Menemen Aktarma Merkezi yönü
+747,Emiralem – Menemen Aktarma Merkezi,2,37946,27.3372,33.3615,52.5583,92.2378,0.5302,0.0208,0.1543,Emiralem yönü
+755,Süleymanlı – Menemen Aktarma Merkezi,1,22179,47.71,62.8749,93.2896,180.9609,0.5996,0.0271,0.2668,Menemen Aktarma Merkezi yönü
+755,Süleymanlı – Menemen Aktarma Merkezi,2,19298,46.4004,60.2401,92.6693,268.2946,0.6276,0.0029,0.1859,Süleymanlı yönü
+763,Düverlik – Torbalı,1,5083,129.0089,284.0283,544.4658,680.1863,0.7523,0.2093,0.0096,Torbalı yönü
+763,Düverlik – Torbalı,2,2576,536.854,393.9179,661.5254,766.5306,0.5794,0.4107,0.0,Düverlik yönü
+795,Ödemiş-torbalı,1,84455,58.8276,62.2394,110.907,215.0467,0.5937,0.135,0.1255,Ödemiş-torbalı yönü
+795,Ödemiş-torbalı,2,85394,58.7404,67.9084,122.5502,227.6812,0.6035,0.0505,0.1971,Ödemiş-torbalı yönü
+803,Kiraz – Ödemiş,1,103593,21.2636,26.2413,42.0455,77.2988,0.5135,0.0034,0.144,Ödemiş yönü
+803,Kiraz – Ödemiş,2,86891,21.7115,27.0717,45.1193,79.7299,0.5172,0.0097,0.1333,Kiraz yönü
 811,Engelliler Merkezi – Konak,1,319,63.0456,88.9523,174.9822,298.9192,0.6088,0.0376,0.3448,Konak yönü
-811,Engelliler Merkezi – Konak,2,4807,66.3964,86.978,127.4063,299.2773,0.6093,0.1069,0.3087,Engelliler Merkezi yönü
-827,Ulukent Aktarma Merkezi – Bostanlı İskele,1,46320,33.9379,41.3246,67.8094,120.7121,0.4992,0.0073,0.2164,Bostanlı İskele yönü
-827,Ulukent Aktarma Merkezi – Bostanlı İskele,2,40242,35.3805,44.4434,72.1762,137.2329,0.5821,0.0073,0.2333,Ulukent Aktarma Merkezi yönü
-835,Bergama – Aliağa Aktarma Merkezi,1,95353,26.1085,30.02,51.4652,83.9613,0.5213,0.0571,0.1781,Aliağa Aktarma Merkezi yönü
-835,Bergama – Aliağa Aktarma Merkezi,2,95352,26.9755,31.0706,51.7175,91.6406,0.5159,0.0544,0.1786,Bergama yönü
-875,Evka 1 – Şirinyer Aktarma Merkezi,1,53148,23.6248,28.0883,52.347,100.1143,0.7104,0.0639,0.2449,Şirinyer Aktarma Merkezi yönü
-875,Evka 1 – Şirinyer Aktarma Merkezi,2,39699,25.7285,30.6223,57.4314,104.0747,0.698,0.0906,0.2594,Evka 1 yönü
-883,İyte – Fahrettin Altay Aktarma Merkezi Ekspres,1,9550,52.0392,65.1788,132.0831,225.2954,0.6641,0.086,0.2557,Fahrettin Altay Aktarma Merkezi Ekspres yönü
-883,İyte – Fahrettin Altay Aktarma Merkezi Ekspres,2,6405,54.848,64.8941,119.9337,222.7268,0.646,0.0251,0.2262,İyte yönü
-891,Evka 7 – Gaziemir Semt Garajı,1,18969,37.0506,46.4658,75.7333,245.6204,0.9891,0.0138,0.2283,Gaziemir Semt Garajı yönü
-891,Evka 7 – Gaziemir Semt Garajı,2,15509,38.0088,48.1094,77.6049,176.2995,0.7405,0.0277,0.2452,Evka 7 yönü
-963,Evka 3 Metro – Alsancak Gar,1,35683,15.3518,18.9811,31.4325,64.9072,0.6514,0.0464,0.2019,Alsancak Gar yönü
-963,Evka 3 Metro – Alsancak Gar,2,36996,15.4203,19.1873,31.4715,65.7776,0.6351,0.0725,0.2126,Evka 3 Metro yönü
-971,Narbel – Fahrettin Altay Aktarma Merkezi,1,56051,19.765,25.8588,49.8371,92.537,0.7312,0.041,0.2595,Fahrettin Altay Aktarma Merkezi yönü
-971,Narbel – Fahrettin Altay Aktarma Merkezi,2,47416,19.5006,24.7342,44.6286,89.4163,0.6592,0.0314,0.2303,Narbel yönü
-987,Ürkmez – Fahrettin Altay Aktarma Merkezi,1,73824,70.1851,80.4252,132.8584,219.1792,0.4682,0.0048,0.1605,Fahrettin Altay Aktarma Merkezi yönü
-987,Ürkmez – Fahrettin Altay Aktarma Merkezi,2,76911,68.1644,80.6206,135.5971,225.3362,0.4688,0.0007,0.1696,Ürkmez yönü
-20,Kooperatif Evleri – Konak,1,45105,18.2118,23.8305,44.0144,88.8411,0.6938,0.0378,0.2306,Konak yönü
-20,Kooperatif Evleri – Konak,2,37695,20.2894,24.7229,49.9964,91.2586,0.793,0.1507,0.2579,Kooperatif Evleri yönü
-28,Kavacık – Güzelbahçe,1,1513,109.7062,296.5262,622.1593,663.0623,0.7919,0.2776,0.0,Güzelbahçe yönü
-28,Kavacık – Güzelbahçe,2,1546,490.1588,329.0575,656.7886,663.9676,0.7431,0.2633,0.0,Kavacık yönü
-36,Şirinyer Aktarma Merkezi – Konak,1,14573,33.1754,41.394,65.8035,124.3502,0.5977,0.0198,0.2052,Konak yönü
-36,Şirinyer Aktarma Merkezi – Konak,2,9063,35.9862,44.9399,78.9205,177.6205,0.7142,0.0426,0.2378,Şirinyer Aktarma Merkezi yönü
-44,Mersinpınar – Gümrük,1,44192,14.5739,18.0564,31.4099,58.1963,0.6049,0.0183,0.1832,Gümrük yönü
-44,Mersinpınar – Gümrük,2,28684,15.1954,19.2176,34.7216,68.0533,0.7206,0.064,0.2261,Mersinpınar yönü
-60,Pınarbaşı – Kemer Aktarma Merkezi,1,45920,27.8869,32.7558,56.6424,106.0869,0.6838,0.0223,0.1896,Kemer Aktarma Merkezi yönü
-60,Pınarbaşı – Kemer Aktarma Merkezi,2,41943,28.7572,32.8046,57.4774,106.439,0.6454,0.0299,0.207,Pınarbaşı yönü
-84,Salih Omurtak – Üçyol Metro,1,18109,39.6373,46.4029,79.9269,156.7401,0.5542,0.0188,0.1603,Üçyol Metro yönü
-84,Salih Omurtak – Üçyol Metro,2,13508,39.3212,46.0876,78.9267,123.1715,0.5061,0.0411,0.1587,Salih Omurtak yönü
-92,Fuar İzmir – Üçyol Metro,1,22154,41.8476,52.4774,81.8989,159.543,0.5448,0.0137,0.2069,Üçyol Metro yönü
-92,Fuar İzmir – Üçyol Metro,2,17175,42.5437,51.936,80.9883,149.9307,0.5006,0.0154,0.1778,Fuar İzmir yönü
-108,Eserkent – Üçyol Metro,1,15195,29.2422,33.8744,60.7836,118.0322,0.6451,0.0062,0.2255,Üçyol Metro yönü
-108,Eserkent – Üçyol Metro,2,11909,28.8126,36.5804,61.0974,177.0568,0.9626,0.028,0.2716,Eserkent yönü
-124,Ali Fuat Erden – Üçyol Metro,1,22169,31.6323,42.4432,73.0486,181.1039,0.8,0.0092,0.1811,Üçyol Metro yönü
-124,Ali Fuat Erden – Üçyol Metro,2,18972,32.9505,42.7069,78.8568,146.0612,0.683,0.0167,0.1819,Ali Fuat Erden yönü
-140,Örnekköy – Halkapınar Metro 2,1,18280,36.283,39.9589,72.2793,133.2645,0.6449,0.009,0.2396,Halkapınar Metro 2 yönü
-140,Örnekköy – Halkapınar Metro 2,2,19392,35.6072,37.6808,69.1779,102.0495,0.5505,0.0162,0.2001,Örnekköy yönü
-148,Onur Mahallesi – Halkapınar Metro 2,1,37027,29.349,33.4567,59.9498,109.1338,0.6105,0.0103,0.2065,Halkapınar Metro 2 yönü
-148,Onur Mahallesi – Halkapınar Metro 2,2,32136,29.4548,34.1345,59.497,92.0698,0.5448,0.0246,0.2015,Onur Mahallesi yönü
-156,Sağlık Ocağı – Üçyol Metro,1,11978,70.7471,71.3408,100.7388,241.8598,0.6968,0.0106,0.2025,Üçyol Metro yönü
-156,Sağlık Ocağı – Üçyol Metro,2,9198,78.0687,76.578,102.1601,315.0337,0.6722,0.0151,0.1793,Sağlık Ocağı yönü
-196,Nafiz Gürman – Karşıyaka İskele,1,16016,37.2984,48.2142,71.597,182.1147,0.7998,0.001,0.1558,Karşıyaka İskele yönü
-196,Nafiz Gürman – Karşıyaka İskele,2,12354,47.8079,52.7476,75.8821,222.4458,0.8422,0.0276,0.2076,Nafiz Gürman yönü
-204,Bornova Metro – Havalimanı,1,752,123.359,634.1585,1202.9594,1321.2141,0.8606,0.008,0.4734,Havalimanı yönü
+811,Engelliler Merkezi – Konak,2,5018,66.3698,87.1263,129.7637,298.5002,0.6115,0.1128,0.3041,Engelliler Merkezi yönü
+827,Ulukent Aktarma Merkezi – Bostanlı İskele,1,47568,33.9449,41.3416,68.2446,120.5662,0.4984,0.0071,0.2152,Bostanlı İskele yönü
+827,Ulukent Aktarma Merkezi – Bostanlı İskele,2,41538,35.3559,44.3339,71.9701,137.1133,0.5788,0.007,0.2322,Ulukent Aktarma Merkezi yönü
+835,Bergama – Aliağa Aktarma Merkezi,1,97615,26.1741,30.0538,51.4435,83.6432,0.5192,0.057,0.178,Aliağa Aktarma Merkezi yönü
+835,Bergama – Aliağa Aktarma Merkezi,2,97879,26.9533,30.9903,51.7169,91.0841,0.517,0.0565,0.1781,Bergama yönü
+875,Evka 1 – Şirinyer Aktarma Merkezi,1,54385,23.6186,28.1096,52.532,99.815,0.7086,0.0645,0.2419,Şirinyer Aktarma Merkezi yönü
+875,Evka 1 – Şirinyer Aktarma Merkezi,2,40884,25.7244,30.5149,57.2393,103.9906,0.6958,0.0916,0.2563,Evka 1 yönü
+883,İyte – Fahrettin Altay Aktarma Merkezi Ekspres,1,9999,51.4408,64.3647,126.5044,223.9053,0.6612,0.081,0.2459,Fahrettin Altay Aktarma Merkezi Ekspres yönü
+883,İyte – Fahrettin Altay Aktarma Merkezi Ekspres,2,6645,54.319,64.4166,118.0612,222.7201,0.6428,0.0247,0.2224,İyte yönü
+891,Evka 7 – Gaziemir Semt Garajı,1,19230,37.0846,46.5641,75.9359,243.8459,0.9844,0.014,0.2292,Gaziemir Semt Garajı yönü
+891,Evka 7 – Gaziemir Semt Garajı,2,15775,38.0113,48.0858,77.5577,172.3226,0.7366,0.0272,0.247,Evka 7 yönü
+963,Evka 3 Metro – Alsancak Gar,1,36391,15.4227,19.0893,31.658,65.1198,0.6527,0.0464,0.2051,Alsancak Gar yönü
+963,Evka 3 Metro – Alsancak Gar,2,37859,15.4583,19.2466,31.6477,66.5858,0.6386,0.0736,0.2124,Evka 3 Metro yönü
+971,Narbel – Fahrettin Altay Aktarma Merkezi,1,57634,19.6846,25.7841,49.5875,92.0504,0.7296,0.0398,0.2584,Fahrettin Altay Aktarma Merkezi yönü
+971,Narbel – Fahrettin Altay Aktarma Merkezi,2,48867,19.4423,24.6472,44.4858,88.599,0.6571,0.0311,0.2298,Narbel yönü
+987,Ürkmez – Fahrettin Altay Aktarma Merkezi,1,75945,70.3118,80.4332,133.0628,218.8853,0.4664,0.0047,0.1616,Fahrettin Altay Aktarma Merkezi yönü
+987,Ürkmez – Fahrettin Altay Aktarma Merkezi,2,78967,68.1536,80.6392,135.9699,224.0601,0.4666,0.0006,0.1715,Ürkmez yönü
+20,Kooperatif Evleri – Konak,1,46245,18.1666,23.8261,44.064,88.8581,0.6935,0.0371,0.2311,Konak yönü
+20,Kooperatif Evleri – Konak,2,38683,20.2433,24.7367,50.0677,92.8297,0.7931,0.1494,0.2573,Kooperatif Evleri yönü
+28,Kavacık – Güzelbahçe,1,1579,110.9918,296.8913,619.2707,663.0371,0.7859,0.2869,0.0,Güzelbahçe yönü
+28,Kavacık – Güzelbahçe,2,1586,490.5218,330.1374,656.6621,663.9675,0.7376,0.2654,0.0,Kavacık yönü
+36,Şirinyer Aktarma Merkezi – Konak,1,15027,33.0564,41.2381,65.1273,124.1984,0.5952,0.0196,0.2027,Konak yönü
+36,Şirinyer Aktarma Merkezi – Konak,2,9389,35.017,44.6352,78.3799,178.7092,0.7156,0.0452,0.2348,Şirinyer Aktarma Merkezi yönü
+44,Mersinpınar – Gümrük,1,45131,14.5789,18.0961,31.4509,57.9759,0.6038,0.0179,0.1854,Gümrük yönü
+44,Mersinpınar – Gümrük,2,29323,15.1993,19.2355,34.7925,67.9026,0.7181,0.0641,0.2269,Mersinpınar yönü
+60,Pınarbaşı – Kemer Aktarma Merkezi,1,47149,27.9028,32.6523,56.3029,105.9461,0.6801,0.0234,0.1894,Kemer Aktarma Merkezi yönü
+60,Pınarbaşı – Kemer Aktarma Merkezi,2,42979,28.7946,32.7688,57.3822,106.3233,0.6432,0.0316,0.2062,Pınarbaşı yönü
+84,Salih Omurtak – Üçyol Metro,1,18582,39.6214,46.49,79.9812,156.7306,0.5599,0.0192,0.1612,Üçyol Metro yönü
+84,Salih Omurtak – Üçyol Metro,2,13931,39.3278,45.893,78.9667,122.9896,0.5062,0.0448,0.1568,Salih Omurtak yönü
+92,Fuar İzmir – Üçyol Metro,1,22671,41.8636,52.4682,81.8485,159.116,0.541,0.0139,0.2053,Üçyol Metro yönü
+92,Fuar İzmir – Üçyol Metro,2,17642,42.5204,51.9193,80.9595,149.8367,0.5001,0.0143,0.1932,Fuar İzmir yönü
+108,Eserkent – Üçyol Metro,1,15591,29.3268,33.9286,60.7992,119.5416,0.6475,0.006,0.2251,Üçyol Metro yönü
+108,Eserkent – Üçyol Metro,2,12270,28.8123,36.3382,60.9652,176.2658,0.9574,0.027,0.2694,Eserkent yönü
+124,Ali Fuat Erden – Üçyol Metro,1,22948,31.3613,42.0653,71.0336,181.0692,0.7966,0.0079,0.1797,Üçyol Metro yönü
+124,Ali Fuat Erden – Üçyol Metro,2,19686,32.6503,42.2364,77.0576,145.6648,0.6818,0.0156,0.1789,Ali Fuat Erden yönü
+140,Örnekköy – Halkapınar Metro 2,1,18733,36.2568,40.0031,72.6183,124.1162,0.6417,0.0088,0.243,Halkapınar Metro 2 yönü
+140,Örnekköy – Halkapınar Metro 2,2,19940,35.5396,37.6242,69.3155,102.3048,0.5524,0.0165,0.2017,Örnekköy yönü
+148,Onur Mahallesi – Halkapınar Metro 2,1,37983,29.3748,33.4135,59.8683,108.4687,0.6059,0.0109,0.2042,Halkapınar Metro 2 yönü
+148,Onur Mahallesi – Halkapınar Metro 2,2,33012,29.4543,34.0815,59.4507,91.988,0.5438,0.0256,0.2004,Onur Mahallesi yönü
+156,Sağlık Ocağı – Üçyol Metro,1,12270,70.8481,71.3574,100.6792,241.6041,0.6907,0.0127,0.2004,Üçyol Metro yönü
+156,Sağlık Ocağı – Üçyol Metro,2,9453,78.0893,76.7169,104.1685,314.9832,0.666,0.0147,0.1788,Sağlık Ocağı yönü
+196,Nafiz Gürman – Karşıyaka İskele,1,16476,37.409,48.2081,71.5821,181.6726,0.7938,0.001,0.1558,Karşıyaka İskele yönü
+196,Nafiz Gürman – Karşıyaka İskele,2,12711,48.0467,52.698,75.9627,222.4114,0.8364,0.0288,0.2083,Nafiz Gürman yönü
+204,Bornova Metro – Havalimanı,1,771,122.903,621.5162,1202.9092,1321.2034,0.8766,0.0078,0.4617,Havalimanı yönü
 204,Bornova Metro – Havalimanı,2,528,1196.0634,678.5434,1317.3297,1320.6217,0.8192,0.3826,0.0795,Bornova Metro yönü
-268,Doğanlar – Bornova Metro,1,68535,9.6918,12.4705,24.8179,50.3507,0.8653,0.1301,0.2615,Bornova Metro yönü
-268,Doğanlar – Bornova Metro,2,75844,9.0514,10.7164,17.9006,36.7406,0.7151,0.0561,0.1742,Doğanlar yönü
-284,Evka 1 – Konak,1,82995,18.2907,23.7935,46.194,99.7145,0.8335,0.0668,0.2278,Konak yönü
-284,Evka 1 – Konak,2,51038,20.1802,28.4099,60.1877,124.6234,0.8814,0.0789,0.2633,Evka 1 yönü
-316,Beşyol – Evka 3 Metro,1,5342,87.4372,121.894,196.9534,572.4518,0.8948,0.0114,0.362,Evka 3 Metro yönü
-316,Beşyol – Evka 3 Metro,2,11143,71.6397,77.6778,149.6879,273.4183,0.6697,0.0276,0.2682,Beşyol yönü
+268,Doğanlar – Bornova Metro,1,70099,9.6864,12.5004,24.8698,50.4685,0.8641,0.1292,0.2625,Bornova Metro yönü
+268,Doğanlar – Bornova Metro,2,77670,9.0535,10.7362,18.0095,36.8715,0.7137,0.056,0.176,Doğanlar yönü
+284,Evka 1 – Konak,1,85293,18.3172,23.7316,45.8615,99.5438,0.8292,0.067,0.2292,Konak yönü
+284,Evka 1 – Konak,2,52638,20.1585,28.2904,59.6778,119.185,0.8778,0.0745,0.2683,Evka 1 yönü
+316,Beşyol – Evka 3 Metro,1,5460,87.7007,124.6477,217.6109,572.339,0.8851,0.0112,0.3758,Evka 3 Metro yönü
+316,Beşyol – Evka 3 Metro,2,11805,72.4335,78.2403,151.562,274.3441,0.6727,0.0266,0.2692,Beşyol yönü
 364,Geri Kazanımcılar Sitesi – Halkapınar Metro,1,956,86.9218,264.3946,612.5126,684.5855,0.9194,0.3086,0.0042,Halkapınar Metro yönü
-364,Geri Kazanımcılar Sitesi – Halkapınar Metro,2,2407,79.5451,205.4586,543.818,621.4847,1.0089,0.2655,0.0042,Geri Kazanımcılar Sitesi yönü
-412,Tınaztepe – Yerleşke,1,2983,40.9309,57.4805,106.9014,304.8342,0.9287,0.1317,0.2554,Yerleşke yönü
+364,Geri Kazanımcılar Sitesi – Halkapınar Metro,2,2461,79.9903,209.2799,548.1575,621.4495,0.9974,0.2666,0.0012,Geri Kazanımcılar Sitesi yönü
+412,Tınaztepe – Yerleşke,1,3107,40.573,57.2835,107.0842,301.5291,0.9272,0.1358,0.2549,Yerleşke yönü
 412,Tınaztepe – Yerleşke,2,893,19.4141,46.4864,139.9819,329.6048,1.4322,0.1254,0.2721,Tınaztepe yönü
-428,Egekent 2 – Bostanlı İskele,1,74838,23.2703,26.7653,47.6397,79.1538,0.5697,0.0397,0.2156,Bostanlı İskele yönü
-428,Egekent 2 – Bostanlı İskele,2,72225,22.8708,26.4259,47.8313,85.9465,0.602,0.075,0.212,Egekent 2 yönü
+428,Egekent 2 – Bostanlı İskele,1,76757,23.2777,26.7261,47.6251,78.9712,0.569,0.0394,0.2144,Bostanlı İskele yönü
+428,Egekent 2 – Bostanlı İskele,2,74529,22.8308,26.3086,47.6964,85.7024,0.6008,0.0749,0.2112,Egekent 2 yönü
 468,Mevlana Mahallesi – Bornova Metro,1,1286,16.8169,21.3402,33.1834,96.4375,0.6383,0.0109,0.2115,Bornova Metro yönü
 468,Mevlana Mahallesi – Bornova Metro,2,356,30.9313,28.4774,47.4123,67.5197,0.4233,0.1629,0.1236,Mevlana Mahallesi yönü
-476,Tınaztepe – Şirinyer Aktarma Merkezi,1,17802,75.5405,108.1059,160.7987,496.2387,0.6794,0.0104,0.326,Şirinyer Aktarma Merkezi yönü
-476,Tınaztepe – Şirinyer Aktarma Merkezi,2,17458,74.4208,101.2405,158.5843,369.6714,0.6528,0.0296,0.3099,Tınaztepe yönü
-484,Yeşilbağlar – Konak,1,36545,23.2502,27.7666,51.9675,95.909,0.6931,0.0263,0.2586,Konak yönü
-484,Yeşilbağlar – Konak,2,41728,24.2147,28.367,51.7539,97.2499,0.6613,0.1105,0.2375,Yeşilbağlar yönü
-508,Menderes – Konak,1,41215,37.9578,46.1845,86.4568,157.4812,0.6878,0.054,0.2325,Konak yönü
-508,Menderes – Konak,2,46978,35.5611,44.7608,82.8385,153.8338,0.7486,0.0779,0.1967,Menderes yönü
-516,Yenitepe Evleri – Gaziemir Semt Garajı,1,8611,59.0532,60.4539,68.2776,238.7972,0.6133,0.0016,0.2241,Gaziemir Semt Garajı yönü
-516,Yenitepe Evleri – Gaziemir Semt Garajı,2,3455,60.326,82.5779,178.8616,356.1366,0.8178,0.0295,0.3997,Yenitepe Evleri yönü
-524,Cennetçeşme – Üçyol Metro,1,43787,30.8132,36.7298,63.5299,107.7808,0.7092,0.0074,0.2247,Üçyol Metro yönü
-524,Cennetçeşme – Üçyol Metro,2,43175,31.3658,38.1869,64.182,117.5446,0.7265,0.0091,0.2256,Cennetçeşme yönü
-532,Bayraklı Şehir Hastanesi – Bostanlı İskele,1,20269,29.7909,39.3232,79.3178,161.3472,0.8448,0.1147,0.2733,Bostanlı İskele yönü
-532,Bayraklı Şehir Hastanesi – Bostanlı İskele,2,26860,25.9387,35.9813,77.1834,140.7009,0.767,0.0736,0.2234,Bayraklı Şehir Hastanesi yönü
-556,Çamlık – Üçyol Metro,1,37258,28.2577,35.2156,58.5322,111.6605,0.5726,0.0081,0.2231,Üçyol Metro yönü
-556,Çamlık – Üçyol Metro,2,29681,29.7475,36.5346,61.2884,107.9916,0.5967,0.0115,0.2277,Çamlık yönü
-564,Ayakkabıcılar Sitesi – Halkapınar Metro,1,56007,14.6525,18.2215,32.0164,65.5374,0.8434,0.0469,0.1929,Halkapınar Metro yönü
-564,Ayakkabıcılar Sitesi – Halkapınar Metro,2,43495,15.402,19.1476,33.03,72.9246,0.7403,0.0536,0.1909,Ayakkabıcılar Sitesi yönü
-588,Yeni Çamlık – Konak,1,48676,23.3057,28.6477,46.5909,88.9146,0.5868,0.0308,0.2052,Konak yönü
-588,Yeni Çamlık – Konak,2,36600,24.2159,29.4961,50.058,99.4086,0.6347,0.0404,0.2167,Yeni Çamlık yönü
+476,Tınaztepe – Şirinyer Aktarma Merkezi,1,18314,75.6762,107.6931,160.0485,450.2575,0.6751,0.0101,0.3237,Şirinyer Aktarma Merkezi yönü
+476,Tınaztepe – Şirinyer Aktarma Merkezi,2,17964,74.5167,100.8721,158.2658,369.4534,0.6507,0.0304,0.3068,Tınaztepe yönü
+484,Yeşilbağlar – Konak,1,37614,23.2584,27.6872,51.9552,95.7079,0.6915,0.0276,0.2572,Konak yönü
+484,Yeşilbağlar – Konak,2,43000,24.1427,28.2868,51.6873,95.4867,0.661,0.1111,0.235,Yeşilbağlar yönü
+508,Menderes – Konak,1,42434,37.8348,45.9789,85.0498,157.023,0.6861,0.0546,0.2302,Konak yönü
+508,Menderes – Konak,2,48503,35.4413,44.5439,82.4086,151.0084,0.7455,0.0735,0.1966,Menderes yönü
+516,Yenitepe Evleri – Gaziemir Semt Garajı,1,8783,59.0613,61.3365,79.0502,240.3591,0.67,0.0023,0.229,Gaziemir Semt Garajı yönü
+516,Yenitepe Evleri – Gaziemir Semt Garajı,2,3534,60.2955,83.4025,179.3411,392.2063,0.8539,0.0331,0.3967,Yenitepe Evleri yönü
+524,Cennetçeşme – Üçyol Metro,1,44316,30.8275,36.6024,63.3489,105.3685,0.7023,0.007,0.2229,Üçyol Metro yönü
+524,Cennetçeşme – Üçyol Metro,2,44483,31.378,38.0932,63.9724,116.5171,0.7198,0.0088,0.2235,Cennetçeşme yönü
+532,Bayraklı Şehir Hastanesi – Bostanlı İskele,1,21141,28.4181,38.7688,78.9392,161.0728,0.8497,0.1111,0.2714,Bostanlı İskele yönü
+532,Bayraklı Şehir Hastanesi – Bostanlı İskele,2,27858,25.7309,35.673,76.9489,139.5188,0.7652,0.0723,0.2193,Bayraklı Şehir Hastanesi yönü
+556,Çamlık – Üçyol Metro,1,38120,28.3064,35.2695,58.465,114.4424,0.5743,0.0086,0.2241,Üçyol Metro yönü
+556,Çamlık – Üçyol Metro,2,30438,29.6983,36.4468,61.0942,107.9086,0.5956,0.0111,0.2324,Çamlık yönü
+564,Ayakkabıcılar Sitesi – Halkapınar Metro,1,57604,14.6627,18.171,31.9062,65.1478,0.8382,0.0468,0.1903,Halkapınar Metro yönü
+564,Ayakkabıcılar Sitesi – Halkapınar Metro,2,44794,15.3845,19.0846,32.8294,69.1021,0.7367,0.0536,0.1873,Ayakkabıcılar Sitesi yönü
+588,Yeni Çamlık – Konak,1,50003,23.2962,28.5833,46.4588,88.7505,0.5844,0.0305,0.203,Konak yönü
+588,Yeni Çamlık – Konak,2,37719,24.1472,29.3853,50.038,99.0085,0.633,0.0389,0.2147,Yeni Çamlık yönü
 596,Katip Çelebi Üniversitesi – Egekent Aktarma Merkezi,1,155,60.616,87.2725,198.0753,311.3873,0.8593,0.2839,0.2839,Egekent Aktarma Merkezi yönü
-596,Katip Çelebi Üniversitesi – Egekent Aktarma Merkezi,2,4446,15.6894,20.972,33.9769,90.7786,0.7279,0.0157,0.2161,Katip Çelebi Üniversitesi yönü
-644,Göçbeyli – Bergama,1,787,651.4128,650.6834,655.7605,662.6593,0.0078,0.0,0.0,Bergama yönü
-644,Göçbeyli – Bergama,2,734,653.1262,652.8521,657.7686,666.4689,0.0076,0.0,0.0,Göçbeyli yönü
-660,Yeni Foça – İzmir Otogar,1,95843,50.1465,56.7709,93.7668,150.5397,0.453,0.0208,0.1596,İzmir Otogar yönü
-660,Yeni Foça – İzmir Otogar,2,79442,50.6432,56.7013,92.3044,166.5645,0.5092,0.06,0.1578,Yeni Foça yönü
-668,Nazarköy – Kemalpaşa,1,2256,70.479,137.5747,344.9077,571.1532,0.9324,0.0,0.3116,Kemalpaşa yönü
-668,Nazarköy – Kemalpaşa,2,2650,69.946,113.9605,239.976,479.6767,0.9024,0.0117,0.1189,Nazarköy yönü
-676,Tınaztepe – Şirinyer Aktarma Merkezi,1,44857,27.7848,34.0564,58.5792,107.3822,0.5705,0.0431,0.2328,Şirinyer Aktarma Merkezi yönü
-676,Tınaztepe – Şirinyer Aktarma Merkezi,2,42950,28.3564,34.3465,57.67,108.6768,0.5633,0.0432,0.2466,Tınaztepe yönü
-684,Urla – Fahrettin Altay Aktarma Merkezi Ekspres,1,20517,30.3166,35.5622,58.5835,104.1427,0.4866,0.0238,0.1595,Fahrettin Altay Aktarma Merkezi Ekspres yönü
-684,Urla – Fahrettin Altay Aktarma Merkezi Ekspres,2,15387,30.0179,34.6978,58.5136,96.3752,0.4991,0.0229,0.1833,Urla yönü
+596,Katip Çelebi Üniversitesi – Egekent Aktarma Merkezi,2,4704,15.6065,20.5024,31.8398,89.7239,0.7106,0.0162,0.2058,Katip Çelebi Üniversitesi yönü
+644,Göçbeyli – Bergama,1,854,651.2224,650.4444,655.3174,662.5819,0.0078,0.0,0.0,Bergama yönü
+644,Göçbeyli – Bergama,2,783,652.9193,652.6598,657.7537,666.466,0.0075,0.0,0.0,Göçbeyli yönü
+660,Yeni Foça – İzmir Otogar,1,98199,50.1329,56.8539,94.5344,150.8039,0.4564,0.0214,0.1609,İzmir Otogar yönü
+660,Yeni Foça – İzmir Otogar,2,81413,50.7635,56.8702,93.0359,164.3265,0.5083,0.0622,0.1608,Yeni Foça yönü
+668,Nazarköy – Kemalpaşa,1,2405,70.4522,136.8808,296.4412,523.5241,0.9218,0.0,0.3035,Kemalpaşa yönü
+668,Nazarköy – Kemalpaşa,2,2748,70.0679,114.969,240.123,479.6226,0.8888,0.0113,0.119,Nazarköy yönü
+676,Tınaztepe – Şirinyer Aktarma Merkezi,1,45911,27.8776,34.1113,58.6868,107.2288,0.5695,0.0441,0.2342,Şirinyer Aktarma Merkezi yönü
+676,Tınaztepe – Şirinyer Aktarma Merkezi,2,44144,28.3576,34.3363,57.7283,107.943,0.5621,0.0434,0.2469,Tınaztepe yönü
+684,Urla – Fahrettin Altay Aktarma Merkezi Ekspres,1,21040,30.2949,35.5152,58.469,103.823,0.4843,0.0238,0.1573,Fahrettin Altay Aktarma Merkezi Ekspres yönü
+684,Urla – Fahrettin Altay Aktarma Merkezi Ekspres,2,15803,29.9469,34.577,58.3751,95.8539,0.4985,0.0227,0.181,Urla yönü
 692,Karakuyu – Pancar Aktarma,1,844,57.8756,228.4349,623.6657,687.3241,1.1106,0.2938,0.0711,Pancar Aktarma yönü
-692,Karakuyu – Pancar Aktarma,2,489,63.199,269.5137,625.4464,730.1279,0.9899,0.2106,0.3027,Karakuyu yönü
-724,Şehitler – Torbalı Aktarma Merkezi,1,2686,99.9343,170.1612,331.2463,524.7642,0.6774,0.0793,0.2971,Torbalı Aktarma Merkezi yönü
-724,Şehitler – Torbalı Aktarma Merkezi,2,5362,104.1337,175.0897,413.997,582.1586,0.7236,0.0513,0.2568,Şehitler yönü
-732,Seferihisar – Urla,1,40047,65.016,85.9976,173.6335,353.2684,0.6814,0.0443,0.1755,Urla yönü
-732,Seferihisar – Urla,2,33614,64.8721,86.302,174.1297,446.031,0.8434,0.0646,0.2085,Seferihisar yönü
-748,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi,1,65705,23.5473,28.663,51.7964,88.812,0.5625,0.0265,0.2532,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi yönü
-748,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi,2,85568,23.4828,28.7488,49.9134,85.3055,0.5477,0.0258,0.2458,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi yönü
-756,Kozbeyli – Menemen Aktarma,1,32275,71.8942,90.2044,143.5418,281.0901,0.5083,0.0083,0.2059,Menemen Aktarma yönü
-756,Kozbeyli – Menemen Aktarma,2,30078,71.0921,87.3895,142.2649,279.4981,0.482,0.0089,0.1751,Kozbeyli yönü
-772,Beşpınar – Kemalpaşa,1,231,502.2582,503.549,511.988,527.501,0.0119,0.0,0.0,Kemalpaşa yönü
-772,Beşpınar – Kemalpaşa,2,170,501.3276,501.4932,510.9327,513.4229,0.0139,0.0,0.0,Beşpınar yönü
-780,Bülbüldere – Torbalı Aktarma Merkezi,1,4392,119.2969,223.416,457.8142,575.784,0.7748,0.1348,0.2773,Torbalı Aktarma Merkezi yönü
-780,Bülbüldere – Torbalı Aktarma Merkezi,2,2538,454.5798,325.1329,575.8738,585.7005,0.5866,0.3373,0.0418,Bülbüldere yönü
-804,Dereköy – Cumaovası Aktarma Merkezi,1,13893,40.8187,51.0678,80.2862,156.6137,0.6708,0.0019,0.1748,Cumaovası Aktarma Merkezi yönü
-804,Dereköy – Cumaovası Aktarma Merkezi,2,13943,40.7237,49.7439,79.335,155.2907,0.5059,0.0066,0.1693,Dereköy yönü
-812,Bakırçay Üniversitesi – Ulukent Aktarma Merkezi 2,1,3460,38.1741,46.2111,86.3015,182.8319,0.8777,0.1358,0.2618,Ulukent Aktarma Merkezi 2 yönü
-812,Bakırçay Üniversitesi – Ulukent Aktarma Merkezi 2,2,6765,21.8955,29.6489,57.3751,101.5272,0.6707,0.0452,0.3379,Bakırçay Üniversitesi yönü
-820,Harmandalı – Bostanlı İskele,1,45508,29.2738,34.1875,60.4694,101.5939,0.5718,0.023,0.2351,Bostanlı İskele yönü
-820,Harmandalı – Bostanlı İskele,2,44952,29.5328,34.4966,60.0609,99.7046,0.5534,0.0372,0.2276,Harmandalı yönü
-828,Sarnıç – Yeni Çamlık,1,102144,23.6888,29.3214,56.4281,125.2712,0.8113,0.1034,0.233,Yeni Çamlık yönü
-828,Sarnıç – Yeni Çamlık,2,90792,24.1844,31.142,58.1788,133.1109,0.8028,0.0681,0.2391,Sarnıç yönü
-836,Kınık – Bergama,1,29164,48.5433,59.5228,94.3247,185.6262,0.5602,0.0252,0.1658,Bergama yönü
-836,Kınık – Bergama,2,31408,49.1536,57.0026,93.6605,172.2741,0.516,0.0374,0.1428,Kınık yönü
-868,Menemen Plastik İhtisas Organize Sanayi – Atatürk Mahallesi – Menemen Aktarma Merkezi,1,20575,46.0017,57.8266,89.6078,174.3483,0.4715,0.0027,0.1513,Atatürk Mahallesi - Menemen Aktarma Merkezi yönü
-868,Menemen Plastik İhtisas Organize Sanayi – Atatürk Mahallesi – Menemen Aktarma Merkezi,2,13614,46.5554,60.2476,90.8625,181.2352,0.5144,0.0,0.2317,Menemen Plastik İhtisas Organize Sanayi yönü
-876,Şirinkapı – Şirinyer Aktarma Merkezi,1,22604,40.3761,50.2897,80.0843,165.9162,0.6294,0.0215,0.2003,Şirinyer Aktarma Merkezi yönü
-876,Şirinkapı – Şirinyer Aktarma Merkezi,2,16273,41.3596,53.0184,82.1889,202.3093,0.7513,0.0541,0.2288,Şirinkapı yönü
-940,Buca – Konak,1,1127,1225.7958,717.618,1320.2942,1323.8118,0.8091,0.4623,0.0,Konak yönü
-940,Buca – Konak,2,1421,122.9643,607.3798,1207.2877,1318.834,0.9106,0.1464,0.361,Buca yönü
-988,Kemalpaşa – Evka 3 Metro,1,63245,19.9794,25.544,50.6199,113.1168,0.8509,0.0749,0.2452,Evka 3 Metro yönü
-988,Kemalpaşa – Evka 3 Metro,2,70189,20.6625,25.6532,49.8915,101.2862,0.7733,0.0523,0.2284,Kemalpaşa yönü
-5,Narlıdere – Üçkuyular İskele,1,27157,33.7655,41.5481,68.9833,119.9309,0.5532,0.0046,0.2272,Üçkuyular İskele yönü
-5,Narlıdere – Üçkuyular İskele,2,26440,32.2925,38.7433,63.2566,106.366,0.5074,0.0193,0.222,Narlıdere yönü
-21,Halil Rıfat Paşa – Konak,1,18193,16.9121,21.5673,40.1305,75.8881,0.6332,0.0225,0.1763,Konak yönü
-29,Kadriye Mahallesi – Konak,1,14191,18.2515,23.2913,42.1563,81.0549,0.7191,0.0538,0.2842,Konak yönü
-29,Kadriye Mahallesi – Konak,2,11712,17.4637,23.511,43.1486,91.362,0.7948,0.022,0.2836,Kadriye Mahallesi yönü
-45,Gültepe – Gümrük,1,26247,15.701,21.0568,34.6312,73.6559,0.6783,0.0325,0.2078,Gümrük yönü
-45,Gültepe – Gümrük,2,17188,17.2632,23.6181,44.3076,99.5356,0.7855,0.0681,0.2596,Gültepe yönü
-53,Mtk Altındağ – Halkapınar Metro,1,57070,17.9461,21.3238,37.3216,70.3771,0.6918,0.0194,0.1908,Halkapınar Metro yönü
-53,Mtk Altındağ – Halkapınar Metro,2,39902,18.6055,21.67,38.0313,62.6833,0.5454,0.0223,0.1935,Mtk Altındağ yönü
-77,Nafiz Gürman – Halkapınar Metro 2,1,35225,33.1125,39.4477,66.8662,114.1126,0.5203,0.0111,0.1903,Halkapınar Metro 2 yönü
-77,Nafiz Gürman – Halkapınar Metro 2,2,33899,32.8945,38.7748,65.8569,105.2745,0.491,0.0124,0.1706,Nafiz Gürman yönü
-117,Kavaklıdere – Kemer Aktarma Merkezi,1,41137,32.4657,39.9861,60.8949,113.3494,0.5871,0.0057,0.1945,Kemer Aktarma Merkezi yönü
-117,Kavaklıdere – Kemer Aktarma Merkezi,2,40107,32.7472,39.1131,62.9244,104.4055,0.5513,0.0186,0.2058,Kavaklıdere yönü
-125,Mustafa Kemal Mahallesi – Halkapınar Metro 2,1,63701,24.5995,28.8979,49.7429,96.2454,0.587,0.0181,0.2054,Halkapınar Metro 2 yönü
-125,Mustafa Kemal Mahallesi – Halkapınar Metro 2,2,67442,23.7753,26.9109,47.4425,91.0442,0.5945,0.0366,0.1975,Mustafa Kemal Mahallesi yönü
-149,Kaklıç – Çiğli Aktarma Merkezi,1,17489,47.8429,55.9409,95.4313,189.5091,0.5957,0.0022,0.2272,Çiğli Aktarma Merkezi yönü
-149,Kaklıç – Çiğli Aktarma Merkezi,2,14833,47.2712,54.5953,93.3889,158.7443,0.6263,0.0047,0.2205,Kaklıç yönü
-157,Aktepe Mahallesi – Konak,1,26224,37.2172,44.9494,81.5006,149.0834,0.7391,0.0309,0.2434,Konak yönü
-157,Aktepe Mahallesi – Konak,2,18019,37.4405,45.4094,82.8894,157.3873,0.6816,0.0169,0.2527,Aktepe Mahallesi yönü
-197,Nafiz Gürman – Karşıyaka,1,32727,32.5196,41.4453,71.2156,127.0773,0.5882,0.0189,0.2429,Karşıyaka yönü
-197,Nafiz Gürman – Karşıyaka,2,27919,33.4287,41.1697,66.952,111.7199,0.5008,0.0186,0.2306,Nafiz Gürman yönü
-221,Şemikler – Bostanlı İskele,1,7279,42.8835,54.5541,74.5042,213.3745,0.7384,0.0356,0.2087,Bostanlı İskele yönü
-221,Şemikler – Bostanlı İskele,2,7840,47.467,58.8422,77.0899,237.5546,0.6845,0.0001,0.2852,Şemikler yönü
-229,Yakakent Mahallesi – Bostanlı İskele,1,33196,36.8018,44.8138,75.4672,120.6639,0.5686,0.0396,0.2371,Bostanlı İskele yönü
-229,Yakakent Mahallesi – Bostanlı İskele,2,31332,37.6958,44.5078,78.5587,123.6835,0.5789,0.0442,0.2599,Yakakent Mahallesi yönü
-253,Halkapınar Metro 2 – Konak,1,18855,16.7442,19.9067,33.8963,59.9777,0.5388,0.0166,0.176,Konak yönü
-253,Halkapınar Metro 2 – Konak,2,19238,16.7564,20.8922,35.9812,65.4553,0.6066,0.021,0.1979,Halkapınar Metro 2 yönü
-277,Otogar – Tınaztepe,1,35448,37.917,50.6833,83.8391,176.4971,0.669,0.0163,0.2338,Tınaztepe yönü
-277,Otogar – Tınaztepe,2,39305,37.1045,47.8119,78.0416,179.8337,0.7155,0.0178,0.1923,Otogar yönü
-285,Evka 1 – Konak,1,62527,28.272,34.9596,57.8608,110.3256,0.55,0.0154,0.2158,Konak yönü
-285,Evka 1 – Konak,2,47144,30.7021,38.2622,67.4478,132.5885,0.6415,0.0608,0.2454,Evka 1 yönü
-317,Kavaklıdere – Evka 3 Metro,1,69261,17.706,21.5269,38.5569,75.9416,0.611,0.0309,0.1484,Evka 3 Metro yönü
-317,Kavaklıdere – Evka 3 Metro,2,58968,17.7412,21.7039,39.141,76.7969,0.6002,0.0204,0.1866,Kavaklıdere yönü
-365,Kayadibi – Evka 3 Metro,1,5812,117.5127,139.381,229.7704,456.5385,0.4886,0.0007,0.139,Evka 3 Metro yönü
-365,Kayadibi – Evka 3 Metro,2,4602,118.9568,139.7082,227.6005,385.042,0.4347,0.0004,0.1241,Kayadibi yönü
-429,Güzeltepe – Bostanlı İskele,1,29434,30.7493,36.1105,61.6239,110.81,0.6145,0.0213,0.2141,Bostanlı İskele yönü
-429,Güzeltepe – Bostanlı İskele,2,25840,31.2734,36.563,63.4083,122.4885,0.649,0.0429,0.2296,Güzeltepe yönü
-445,Evka 2 – Bostanlı İskele,1,30732,29.7905,34.52,59.124,117.7347,0.607,0.0836,0.1788,Bostanlı İskele yönü
-445,Evka 2 – Bostanlı İskele,2,26754,31.575,38.4693,63.3167,122.3565,0.5833,0.0401,0.2035,Evka 2 yönü
-477,Nafiz Gürman – Halkapınar Metro2,1,42437,20.5475,25.5808,41.532,85.4752,0.6274,0.0158,0.2301,Halkapınar Metro2 yönü
-477,Nafiz Gürman – Halkapınar Metro2,2,40669,20.9638,25.646,42.3917,81.7456,0.6083,0.0313,0.2453,Nafiz Gürman yönü
-485,Gaziemir İlçe Terminali – Konak,1,10592,60.2772,82.782,124.6457,240.6189,0.5284,0.0259,0.2454,Konak yönü
-485,Gaziemir İlçe Terminali – Konak,2,11845,63.8159,79.7732,124.114,231.7434,0.4907,0.0264,0.2283,Gaziemir İlçe Terminali yönü
-501,Çiçek Mahallesi – Halkapınar Metro,1,5049,69.629,83.1665,130.496,300.7046,0.5559,0.0,0.1444,Halkapınar Metro yönü
-501,Çiçek Mahallesi – Halkapınar Metro,2,3010,77.818,94.205,163.6917,319.6131,0.5476,0.0,0.2219,Çiçek Mahallesi yönü
-517,Uzundere Toplu Konutları – Fahrettin Altay,1,25763,49.1531,62.3806,116.7866,213.3998,0.5694,0.0282,0.1956,Fahrettin Altay yönü
-517,Uzundere Toplu Konutları – Fahrettin Altay,2,23210,53.6584,63.897,117.5689,225.2207,0.6139,0.062,0.2422,Uzundere Toplu Konutları yönü
-533,Bayraklı Şehir Hastanesi – Bornova Metro,1,5066,16.456,24.8828,48.5783,131.1982,1.1277,0.1542,0.2866,Bornova Metro yönü
-533,Bayraklı Şehir Hastanesi – Bornova Metro,2,1004,28.2652,44.8815,105.0239,257.0496,1.1844,0.249,0.3416,Bayraklı Şehir Hastanesi yönü
-557,Bayraklı Toplu Konutlar – Bayraklı İzban,1,23077,21.5017,32.0473,65.8455,226.056,1.3235,0.1704,0.2654,Bayraklı İzban yönü
-565,Evka 4 – Bornova Metro,1,71343,9.5246,12.378,23.6235,48.6614,0.779,0.0855,0.2372,Bornova Metro yönü
-565,Evka 4 – Bornova Metro,2,60524,9.7982,12.3988,23.3789,45.2809,0.7564,0.1092,0.247,Evka 4 yönü
+692,Karakuyu – Pancar Aktarma,2,491,63.4721,271.0126,626.9602,730.1277,0.9862,0.2098,0.3055,Karakuyu yönü
+724,Şehitler – Torbalı Aktarma Merkezi,1,2643,100.5579,176.9877,384.2083,524.8152,0.686,0.1105,0.2917,Torbalı Aktarma Merkezi yönü
+724,Şehitler – Torbalı Aktarma Merkezi,2,5513,104.3466,179.3227,415.5632,583.0661,0.7454,0.0698,0.2538,Şehitler yönü
+732,Seferihisar – Urla,1,41349,64.9527,85.752,172.7301,352.6588,0.6765,0.043,0.176,Urla yönü
+732,Seferihisar – Urla,2,34661,64.9654,86.1227,172.5898,445.9565,0.8358,0.064,0.2076,Seferihisar yönü
+748,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi,1,67025,23.6045,28.8127,52.3289,89.1541,0.5649,0.0268,0.2546,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi yönü
+748,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi,2,87335,23.5282,28.8924,50.2648,86.3122,0.5512,0.0257,0.2451,Ulukent Aktarma Merkezi 1- Menemen Aktarma Merkezi yönü
+756,Kozbeyli – Menemen Aktarma,1,33260,71.898,89.7584,143.1947,280.9222,0.5049,0.0081,0.2013,Menemen Aktarma yönü
+756,Kozbeyli – Menemen Aktarma,2,30981,71.1012,87.0654,141.9657,279.3833,0.4786,0.0087,0.1722,Kozbeyli yönü
+772,Beşpınar – Kemalpaşa,1,239,502.2816,503.5218,511.9773,527.5002,0.0117,0.0,0.0,Kemalpaşa yönü
+772,Beşpınar – Kemalpaşa,2,184,502.7948,501.66,510.85,513.4086,0.0134,0.0,0.0,Beşpınar yönü
+780,Bülbüldere – Torbalı Aktarma Merkezi,1,4609,119.2843,225.0686,457.4714,575.6856,0.7699,0.1306,0.2847,Torbalı Aktarma Merkezi yönü
+780,Bülbüldere – Torbalı Aktarma Merkezi,2,2701,454.0562,324.2818,575.5878,585.4189,0.5865,0.3443,0.0392,Bülbüldere yönü
+804,Dereköy – Cumaovası Aktarma Merkezi,1,14192,40.8586,51.0822,80.3379,155.3229,0.666,0.0019,0.1738,Cumaovası Aktarma Merkezi yönü
+804,Dereköy – Cumaovası Aktarma Merkezi,2,14312,40.8033,49.8072,79.3307,154.5203,0.5019,0.0066,0.1675,Dereköy yönü
+812,Bakırçay Üniversitesi – Ulukent Aktarma Merkezi 2,1,3535,38.2387,46.4572,88.3546,182.6567,0.8725,0.1347,0.2648,Ulukent Aktarma Merkezi 2 yönü
+812,Bakırçay Üniversitesi – Ulukent Aktarma Merkezi 2,2,6879,21.9773,30.1004,58.143,109.8886,0.6938,0.0445,0.3432,Bakırçay Üniversitesi yönü
+820,Harmandalı – Bostanlı İskele,1,46537,29.3046,34.2363,60.4891,101.3578,0.569,0.0236,0.2353,Bostanlı İskele yönü
+820,Harmandalı – Bostanlı İskele,2,46167,29.5346,34.5008,60.0196,99.4108,0.5534,0.0372,0.2294,Harmandalı yönü
+828,Sarnıç – Yeni Çamlık,1,105181,23.661,29.2264,56.1049,124.7608,0.807,0.1038,0.2321,Yeni Çamlık yönü
+828,Sarnıç – Yeni Çamlık,2,93473,24.214,31.046,57.857,133.0559,0.7992,0.0693,0.2382,Sarnıç yönü
+836,Kınık – Bergama,1,30037,48.5282,59.1994,93.8618,185.0335,0.5569,0.0255,0.1617,Bergama yönü
+836,Kınık – Bergama,2,32377,49.1414,56.7919,93.5199,171.0867,0.5147,0.04,0.1405,Kınık yönü
+868,Menemen Plastik İhtisas Organize Sanayi – Atatürk Mahallesi – Menemen Aktarma Merkezi,1,21119,45.9989,57.6951,89.5957,172.8961,0.469,0.0031,0.151,Atatürk Mahallesi - Menemen Aktarma Merkezi yönü
+868,Menemen Plastik İhtisas Organize Sanayi – Atatürk Mahallesi – Menemen Aktarma Merkezi,2,14040,46.6017,60.1878,90.7554,180.5347,0.5109,0.0,0.2313,Menemen Plastik İhtisas Organize Sanayi yönü
+876,Şirinkapı – Şirinyer Aktarma Merkezi,1,23173,40.4437,50.3308,80.0466,165.639,0.6261,0.0214,0.1978,Şirinyer Aktarma Merkezi yönü
+876,Şirinkapı – Şirinyer Aktarma Merkezi,2,16658,41.497,53.2681,82.4444,202.0556,0.7473,0.0532,0.2272,Şirinkapı yönü
+940,Buca – Konak,1,1138,1225.751,711.615,1320.2805,1323.8098,0.8164,0.4675,0.0,Konak yönü
+940,Buca – Konak,2,1449,122.0179,596.9715,1207.2804,1318.8331,0.926,0.1518,0.354,Buca yönü
+988,Kemalpaşa – Evka 3 Metro,1,64774,20.0643,25.5717,50.6066,112.5053,0.8456,0.0747,0.244,Evka 3 Metro yönü
+988,Kemalpaşa – Evka 3 Metro,2,72004,20.6907,25.6529,50.1351,100.9057,0.7707,0.0529,0.2276,Kemalpaşa yönü
+5,Narlıdere – Üçkuyular İskele,1,28003,33.6551,41.2933,68.1483,119.6399,0.5513,0.0052,0.2234,Üçkuyular İskele yönü
+5,Narlıdere – Üçkuyular İskele,2,27255,32.1742,38.5867,63.0968,105.01,0.5086,0.0192,0.2186,Narlıdere yönü
+21,Halil Rıfat Paşa – Konak,1,18696,16.8604,21.5322,40.139,75.656,0.6333,0.0229,0.1743,Konak yönü
+29,Kadriye Mahallesi – Konak,1,14567,18.2257,23.2714,42.1985,81.7588,0.7203,0.0512,0.2857,Konak yönü
+29,Kadriye Mahallesi – Konak,2,12027,17.4134,23.4638,43.0866,93.2407,0.7984,0.0215,0.2815,Kadriye Mahallesi yönü
+45,Gültepe – Gümrük,1,26919,15.6955,21.0245,34.6034,73.1431,0.6785,0.0336,0.2075,Gümrük yönü
+45,Gültepe – Gümrük,2,17614,17.266,23.5866,44.1936,100.282,0.7876,0.0684,0.2579,Gültepe yönü
+53,Mtk Altındağ – Halkapınar Metro,1,58558,17.9424,21.3152,37.3165,70.0805,0.6881,0.02,0.1897,Halkapınar Metro yönü
+53,Mtk Altındağ – Halkapınar Metro,2,41049,18.6151,21.6388,37.9898,62.5148,0.5437,0.0224,0.1915,Mtk Altındağ yönü
+77,Nafiz Gürman – Halkapınar Metro 2,1,36098,33.178,39.4327,66.7512,113.914,0.5161,0.0108,0.1899,Halkapınar Metro 2 yönü
+77,Nafiz Gürman – Halkapınar Metro 2,2,34823,32.9276,38.7397,65.8151,105.0185,0.4877,0.012,0.1695,Nafiz Gürman yönü
+117,Kavaklıdere – Kemer Aktarma Merkezi,1,41969,32.432,39.9996,61.0547,112.8191,0.5872,0.0056,0.1957,Kemer Aktarma Merkezi yönü
+117,Kavaklıdere – Kemer Aktarma Merkezi,2,41137,32.5646,39.0171,62.9704,104.2389,0.5538,0.0197,0.2067,Kavaklıdere yönü
+125,Mustafa Kemal Mahallesi – Halkapınar Metro 2,1,65525,24.5709,28.8357,49.6559,95.8269,0.5843,0.0177,0.2059,Halkapınar Metro 2 yönü
+125,Mustafa Kemal Mahallesi – Halkapınar Metro 2,2,69496,23.7033,26.8393,47.4171,86.5862,0.5924,0.0363,0.1973,Mustafa Kemal Mahallesi yönü
+149,Kaklıç – Çiğli Aktarma Merkezi,1,17955,47.8557,56.061,95.5263,190.4762,0.597,0.0021,0.2275,Çiğli Aktarma Merkezi yönü
+149,Kaklıç – Çiğli Aktarma Merkezi,2,15286,47.3044,54.5346,93.6271,157.9129,0.6221,0.0049,0.2198,Kaklıç yönü
+157,Aktepe Mahallesi – Konak,1,26888,37.2349,44.8685,81.3611,148.9319,0.7349,0.0319,0.2447,Konak yönü
+157,Aktepe Mahallesi – Konak,2,18528,37.4326,45.3607,83.1665,156.5678,0.6789,0.0168,0.2524,Aktepe Mahallesi yönü
+197,Nafiz Gürman – Karşıyaka,1,33533,32.4958,41.4481,71.2101,126.6864,0.5874,0.0183,0.2435,Karşıyaka yönü
+197,Nafiz Gürman – Karşıyaka,2,28763,33.3577,41.0715,66.6402,111.5195,0.4981,0.0181,0.2291,Nafiz Gürman yönü
+221,Şemikler – Bostanlı İskele,1,7518,42.8807,54.2957,74.2509,213.0631,0.7327,0.0376,0.203,Bostanlı İskele yönü
+221,Şemikler – Bostanlı İskele,2,8128,46.9438,58.5244,76.8909,236.271,0.6806,0.0001,0.2822,Şemikler yönü
+229,Yakakent Mahallesi – Bostanlı İskele,1,34177,36.7945,44.7205,75.0937,120.3175,0.5676,0.0423,0.237,Bostanlı İskele yönü
+229,Yakakent Mahallesi – Bostanlı İskele,2,32373,37.4573,44.3165,78.24,123.5488,0.5811,0.0472,0.2588,Yakakent Mahallesi yönü
+253,Halkapınar Metro 2 – Konak,1,19355,16.709,19.8778,33.8761,59.9752,0.5378,0.0164,0.1747,Konak yönü
+253,Halkapınar Metro 2 – Konak,2,19770,16.7146,20.8505,35.9615,65.3977,0.6052,0.0203,0.1968,Halkapınar Metro 2 yönü
+277,Otogar – Tınaztepe,1,36511,37.862,50.517,83.0647,175.7534,0.6653,0.0158,0.2339,Tınaztepe yönü
+277,Otogar – Tınaztepe,2,40380,37.0602,47.776,77.9437,179.5142,0.7099,0.0174,0.1927,Otogar yönü
+285,Evka 1 – Konak,1,63953,28.3178,35.0259,57.9179,110.274,0.5509,0.0151,0.2163,Konak yönü
+285,Evka 1 – Konak,2,48257,30.8199,38.3672,67.49,132.0218,0.6394,0.0617,0.248,Evka 1 yönü
+317,Kavaklıdere – Evka 3 Metro,1,71075,17.6812,21.5137,38.5358,76.0085,0.6119,0.0315,0.1474,Evka 3 Metro yönü
+317,Kavaklıdere – Evka 3 Metro,2,60725,17.6901,21.6428,39.1334,76.8135,0.6023,0.0204,0.1864,Kavaklıdere yönü
+365,Kayadibi – Evka 3 Metro,1,6059,117.5175,139.2931,232.8891,456.2889,0.484,0.0007,0.1408,Evka 3 Metro yönü
+365,Kayadibi – Evka 3 Metro,2,4948,118.9668,139.6564,227.4282,385.6883,0.4383,0.0008,0.1219,Kayadibi yönü
+429,Güzeltepe – Bostanlı İskele,1,30099,30.84,36.2533,61.8615,110.5217,0.6133,0.0208,0.2186,Bostanlı İskele yönü
+429,Güzeltepe – Bostanlı İskele,2,26537,31.2983,36.6768,63.7005,120.7368,0.6488,0.0425,0.2331,Güzeltepe yönü
+445,Evka 2 – Bostanlı İskele,1,31514,29.7925,34.5107,59.001,117.5375,0.6047,0.0831,0.1782,Bostanlı İskele yönü
+445,Evka 2 – Bostanlı İskele,2,27476,31.5538,38.4849,63.3167,122.351,0.5812,0.0407,0.2045,Evka 2 yönü
+477,Nafiz Gürman – Halkapınar Metro2,1,42625,20.5355,25.4415,41.2699,84.5032,0.6147,0.0162,0.2275,Halkapınar Metro2 yönü
+477,Nafiz Gürman – Halkapınar Metro2,2,41862,20.9347,25.5817,42.3716,81.7081,0.6073,0.0317,0.2441,Nafiz Gürman yönü
+485,Gaziemir İlçe Terminali – Konak,1,10909,60.2707,82.302,124.3677,240.211,0.5276,0.0233,0.2404,Konak yönü
+485,Gaziemir İlçe Terminali – Konak,2,12135,64.0867,80.0933,124.5902,231.2777,0.492,0.0265,0.2291,Gaziemir İlçe Terminali yönü
+501,Çiçek Mahallesi – Halkapınar Metro,1,5199,69.8957,83.1306,125.7007,300.6266,0.5487,0.0,0.141,Halkapınar Metro yönü
+501,Çiçek Mahallesi – Halkapınar Metro,2,3124,78.276,94.4145,163.7071,318.6147,0.5408,0.0,0.2234,Çiçek Mahallesi yönü
+517,Uzundere Toplu Konutları – Fahrettin Altay,1,26548,48.9872,62.1861,116.1663,212.4827,0.566,0.0244,0.1965,Fahrettin Altay yönü
+517,Uzundere Toplu Konutları – Fahrettin Altay,2,24086,52.953,63.3883,117.4849,205.5709,0.6169,0.0639,0.24,Uzundere Toplu Konutları yönü
+533,Bayraklı Şehir Hastanesi – Bornova Metro,1,5232,16.3293,24.6814,48.3441,130.8779,1.1276,0.1544,0.2877,Bornova Metro yönü
+533,Bayraklı Şehir Hastanesi – Bornova Metro,2,1040,27.7094,44.6472,105.1495,259.4277,1.1996,0.2567,0.3423,Bayraklı Şehir Hastanesi yönü
+557,Bayraklı Toplu Konutlar – Bayraklı İzban,1,23452,21.5553,32.1481,66.0284,220.5647,1.3151,0.1721,0.2642,Bayraklı İzban yönü
+565,Evka 4 – Bornova Metro,1,73159,9.5176,12.3789,23.6185,49.2641,0.7794,0.0854,0.2369,Bornova Metro yönü
+565,Evka 4 – Bornova Metro,2,62399,9.7375,12.3442,23.2326,44.9917,0.7553,0.1085,0.247,Evka 4 yönü
 597,Muhittin Erener – Bayraklı Sevgi Yolu,1,2,104.334,104.334,149.7324,159.947,0.7692,0.5,0.5,Bayraklı Sevgi Yolu yönü
 597,Muhittin Erener – Bayraklı Sevgi Yolu,2,1026,45.9892,50.2722,55.8394,107.3826,0.3062,0.0,0.0838,Muhittin Erener yönü
-621,Kurucuova – Ödemiş,1,1545,131.4574,242.9685,583.8174,591.8661,0.7695,0.0,0.1676,Ödemiş yönü
-621,Kurucuova – Ödemiş,2,1376,109.0106,215.561,586.0233,677.2726,0.8688,0.0901,0.1076,Kurucuova yönü
-645,Yenikent – Bergama,1,6592,109.6281,124.4368,203.4578,328.2265,0.3761,0.0,0.133,Bergama yönü
-645,Yenikent – Bergama,2,5763,111.1699,141.9217,215.9445,332.0958,0.4546,0.0,0.2658,Yenikent yönü
-661,Yeni Foça – Aliağa,1,2602,120.6111,277.9892,560.12,589.3541,0.719,0.0,0.1968,Aliağa yönü
-661,Yeni Foça – Aliağa,2,2343,109.3796,249.4384,471.9182,565.4098,0.7319,0.3116,0.0,Yeni Foça yönü
-685,Çeşme – Urla Ekspres,1,421,480.8038,480.7013,483.9892,486.45,0.0056,0.0,0.0,Urla Ekspres yönü
-685,Çeşme – Urla Ekspres,2,223,474.646,474.8204,481.2771,482.76,0.0094,0.0,0.0,Çeşme yönü
-693,Zeytinköy – Selçuk,1,793,99.7509,256.1158,559.0867,654.0825,0.9193,0.348,0.0366,Selçuk yönü
-693,Zeytinköy – Selçuk,2,213,655.2859,598.0429,659.7585,661.6549,0.257,0.0845,0.0,Zeytinköy yönü
-701,Torbalı – Tekeli,1,170901,27.2036,30.8108,50.9921,96.0198,0.5628,0.0667,0.1768,Tekeli yönü
-701,Torbalı – Tekeli,2,169965,27.2698,32.4871,58.1583,112.6468,0.6249,0.052,0.2187,Torbalı yönü
-709,Demirci – Pancar Aktarma Merkezi,1,2192,71.3701,227.3372,578.4834,658.1359,0.9968,0.2418,0.0087,Pancar Aktarma Merkezi yönü
-709,Demirci – Pancar Aktarma Merkezi,2,2919,72.4099,222.2228,580.2716,654.6703,1.0262,0.025,0.3001,Demirci yönü
-733,Yağcılar – Urla,1,5837,133.4951,164.0211,277.1356,499.7012,0.564,0.0212,0.1691,Urla yönü
-733,Yağcılar – Urla,2,6043,138.2282,167.9154,284.815,569.4554,0.6021,0.0204,0.1446,Yağcılar yönü
-741,Yamanlar Köyü – Karşıyaka,1,698,508.5416,340.5026,522.8603,596.675,0.6385,0.0115,0.0,Karşıyaka yönü
-741,Yamanlar Köyü – Karşıyaka,2,1260,502.3874,381.774,608.7549,617.8868,0.5677,0.373,0.0,Yamanlar Köyü yönü
-749,Ulukent Aktarma Merkezi 1 – Menemen Aktarma Merkezi,1,69077,28.6194,34.6339,60.7331,96.6229,0.5457,0.0295,0.2585,Menemen Aktarma Merkezi yönü
-749,Ulukent Aktarma Merkezi 1 – Menemen Aktarma Merkezi,2,69807,29.4808,36.4292,61.7102,110.1545,0.5626,0.0438,0.248,Ulukent Aktarma Merkezi 1 yönü
-757,Maltepe – Ulukent Aktarma Merkezi 2,1,70120,21.4874,24.0092,39.4744,60.7794,0.4259,0.0114,0.1446,Ulukent Aktarma Merkezi 2 yönü
-757,Maltepe – Ulukent Aktarma Merkezi 2,2,65635,21.5167,24.4753,40.3408,61.8556,0.4427,0.0121,0.163,Maltepe yönü
-781,Tulumköy – Torbalı Aktarma Merkezi,1,4388,90.0049,236.3101,582.3641,667.9446,0.9,0.2714,0.0036,Torbalı Aktarma Merkezi yönü
-781,Tulumköy – Torbalı Aktarma Merkezi,2,3804,94.6588,235.0966,581.9951,669.8994,0.8751,0.174,0.3325,Tulumköy yönü
-789,Efemçukuru – Cumaovası Aktarma Merkezi,1,2786,150.0938,335.9468,699.6371,803.1947,0.7205,0.0014,0.0488,Cumaovası Aktarma Merkezi yönü
-789,Efemçukuru – Cumaovası Aktarma Merkezi,2,2227,547.1492,386.789,704.6619,714.3049,0.5942,0.225,0.0054,Efemçukuru yönü
-805,Çamlıkule – Şirinyer Aktarma Merkezi,1,37123,23.0049,31.0401,56.1429,121.8781,0.7675,0.0246,0.2761,Şirinyer Aktarma Merkezi yönü
-805,Çamlıkule – Şirinyer Aktarma Merkezi,2,26598,25.4782,33.8682,59.6667,119.5914,0.6837,0.0552,0.2603,Çamlıkule yönü
-821,Mavişehir Aktarma Merkezi – Bostanlı İskele,1,9545,59.0597,62.454,90.6075,302.2696,0.8443,0.023,0.1653,Bostanlı İskele yönü
-821,Mavişehir Aktarma Merkezi – Bostanlı İskele,2,9156,58.4889,61.221,89.1394,359.8825,0.8772,0.0037,0.2372,Mavişehir Aktarma Merkezi yönü
-829,Ürkmez-cumaovası Aktarma,1,14950,90.9033,155.8701,351.2297,491.0688,0.7708,0.0855,0.204,Ürkmez-cumaovası Aktarma yönü
-829,Ürkmez-cumaovası Aktarma,2,21798,85.0212,131.1138,281.0345,409.874,0.6651,0.0781,0.2678,Ürkmez-cumaovası Aktarma yönü
-837,Dikili – Aliağa Aktarma Merkezi,1,50514,50.5736,60.653,102.5137,198.9227,0.5729,0.0295,0.2135,Aliağa Aktarma Merkezi yönü
-837,Dikili – Aliağa Aktarma Merkezi,2,54438,51.0352,58.9926,100.6055,162.8746,0.5144,0.0233,0.2191,Dikili yönü
-853,Egekent Aktarma Merkezi – Karşıyaka İskele,1,7801,115.6054,111.9234,140.1415,375.5394,0.5841,0.0,0.1045,Karşıyaka İskele yönü
-853,Egekent Aktarma Merkezi – Karşıyaka İskele,2,8399,112.5498,106.9811,133.1087,364.1746,0.6485,0.0002,0.1049,Egekent Aktarma Merkezi yönü
-869,Buca Toplu Konutları – Üçkuyular Meydan,1,963,7.4516,95.4203,464.7553,500.9103,1.865,0.1911,0.2565,Üçkuyular Meydan yönü
-869,Buca Toplu Konutları – Üçkuyular Meydan,2,563,28.1713,34.0435,60.3545,76.9254,0.5279,0.0586,0.3215,Buca Toplu Konutları yönü
-877,Uzundere Toplu Konutları – Gaziemir Semt Garajı,1,12556,75.3581,114.2129,234.6342,420.5434,0.7252,0.0086,0.2198,Gaziemir Semt Garajı yönü
-877,Uzundere Toplu Konutları – Gaziemir Semt Garajı,2,8946,116.66,117.5624,234.1366,419.2384,0.6395,0.0092,0.2464,Uzundere Toplu Konutları yönü
-909,Zeytinalanı – Fahrettin Altay Aktarma Merkezi,1,13774,122.6984,139.0577,245.2694,378.0259,0.4764,0.0,0.1817,Fahrettin Altay Aktarma Merkezi yönü
-909,Zeytinalanı – Fahrettin Altay Aktarma Merkezi,2,12848,122.6605,133.8897,239.0366,375.2097,0.4593,0.0,0.1365,Zeytinalanı yönü
-949,Çambel – Evka 3 Metro,1,11943,69.891,92.3939,135.0429,267.8967,0.6378,0.0353,0.1786,Evka 3 Metro yönü
-949,Çambel – Evka 3 Metro,2,10890,85.6236,96.1096,134.1283,262.5613,0.5433,0.1135,0.1304,Çambel yönü
-981,Balıklıova – Fahrettin Altay Aktarma Merkezi,1,13357,122.9113,322.3175,725.9971,804.9024,0.8426,0.1524,0.0466,Fahrettin Altay Aktarma Merkezi yönü
-981,Balıklıova – Fahrettin Altay Aktarma Merkezi,2,19674,142.4056,235.2153,578.7596,778.8544,0.7906,0.0249,0.1511,Balıklıova yönü
-989,Orhanlı – Seferihisar,1,2526,642.6744,465.8505,660.6616,673.7493,0.606,0.1548,0.0158,Seferihisar yönü
-989,Orhanlı – Seferihisar,2,2152,647.2536,526.542,655.9248,672.3124,0.472,0.1273,0.0028,Orhanlı yönü
-6,Arıkent – Fahrettin Altay Aktarma Merkezi,1,24513,39.5343,43.6625,74.7327,113.5142,0.4563,0.0008,0.1558,Fahrettin Altay Aktarma Merkezi yönü
-6,Arıkent – Fahrettin Altay Aktarma Merkezi,2,21268,37.996,42.1226,63.5397,121.5877,0.4571,0.0045,0.1268,Arıkent yönü
-30,Kaynak – Konak,1,15564,16.5149,20.6261,40.2651,79.9766,0.7802,0.0927,0.2731,Konak yönü
-30,Kaynak – Konak,2,15491,16.2315,19.8694,38.3436,70.6126,0.7409,0.0398,0.2622,Kaynak yönü
-46,Çobançeşme – Gümrük,1,46324,18.4702,21.3466,40.1877,71.8592,0.6537,0.0512,0.2494,Gümrük yönü
-46,Çobançeşme – Gümrük,2,30306,19.5076,23.6373,42.7579,78.0314,0.6688,0.0644,0.2843,Çobançeşme yönü
-54,Otogar – Kemer Aktarma Merkezi,1,5346,100.5364,111.6841,170.198,348.3297,0.4197,0.0,0.1066,Kemer Aktarma Merkezi yönü
-54,Otogar – Kemer Aktarma Merkezi,2,3799,99.0568,119.2467,199.9938,392.2962,0.4982,0.0,0.165,Otogar yönü
-78,Yamanlar – Halkapınar Metro 2,1,39262,24.1963,31.5153,57.756,116.3011,0.7287,0.0178,0.2732,Halkapınar Metro 2 yönü
-78,Yamanlar – Halkapınar Metro 2,2,36030,24.0022,29.4432,48.8309,95.9949,0.719,0.0295,0.2226,Yamanlar yönü
-102,Alpaslan Mahallesi – Halkapınar Metro,1,10011,70.0147,70.9368,103.4995,221.4092,0.6155,0.0018,0.1164,Halkapınar Metro yönü
-102,Alpaslan Mahallesi – Halkapınar Metro,2,7174,70.5689,72.5623,108.2103,242.2721,0.5999,0.0067,0.2084,Alpaslan Mahallesi yönü
-126,Cumhuriyet Mahallesi – Karşıyaka,1,18919,39.5429,49.8868,79.5323,161.1909,0.7228,0.006,0.2098,Karşıyaka yönü
-126,Cumhuriyet Mahallesi – Karşıyaka,2,17711,39.5095,46.9257,77.5667,129.7299,0.4916,0.0,0.2097,Cumhuriyet Mahallesi yönü
-174,Kırklar – Adatepe,1,13642,117.2307,128.0054,276.1155,459.0158,0.752,0.0735,0.3565,Adatepe yönü
-174,Kırklar – Adatepe,2,13179,85.7819,117.8845,241.5513,418.3985,0.7267,0.0946,0.1515,Kırklar yönü
-206,Şirinyer Aktarma Merkezi – Havalimanı,1,1662,120.1646,605.1204,1205.1047,1321.6149,0.9061,0.0728,0.3544,Havalimanı yönü
-206,Şirinyer Aktarma Merkezi – Havalimanı,2,779,1197.2821,678.8196,1206.9366,1323.1053,0.813,0.3222,0.077,Şirinyer Aktarma Merkezi yönü
-214,Evka 3 Metro – Kemer,1,4767,127.1024,160.0176,254.4087,513.9598,0.5412,0.0,0.198,Kemer yönü
-214,Evka 3 Metro – Kemer,2,4045,128.1855,152.2754,248.5116,379.1895,0.4013,0.0,0.1627,Evka 3 Metro yönü
-222,Şemikler – Karşıyaka İskele,1,12163,36.0761,48.2747,71.9093,181.4784,0.7045,0.003,0.2232,Karşıyaka İskele yönü
-222,Şemikler – Karşıyaka İskele,2,15477,35.9523,44.1173,69.2832,120.4305,0.5777,0.0029,0.1673,Şemikler yönü
-302,Otogar – Konak,1,44090,20.723,24.7703,40.2687,79.7025,0.5374,0.0279,0.1921,Konak yönü
-302,Otogar – Konak,2,36805,21.0919,25.7238,45.1416,84.0485,0.5805,0.0436,0.2175,Otogar yönü
-326,Mustafa Kemal Mahallesi – Karşıyaka,1,28505,49.3407,57.725,107.1495,207.893,0.5778,0.0077,0.1819,Karşıyaka yönü
-326,Mustafa Kemal Mahallesi – Karşıyaka,2,27146,52.161,59.2337,107.0301,156.2073,0.4815,0.0109,0.1925,Mustafa Kemal Mahallesi yönü
-342,Egekent – Çiğli Aktarma Merkezi,1,31627,24.956,31.271,53.0774,94.394,0.5525,0.0042,0.2292,Çiğli Aktarma Merkezi yönü
-342,Egekent – Çiğli Aktarma Merkezi,2,24635,25.3238,31.9834,54.6897,111.2696,0.6177,0.0055,0.2362,Egekent yönü
-358,Pınarbaşı – Bornova Metro,1,8136,105.0919,131.4493,206.4729,450.0837,0.5823,0.0171,0.1182,Bornova Metro yönü
-358,Pınarbaşı – Bornova Metro,2,7040,107.2175,136.6173,211.6504,544.0474,0.6497,0.0322,0.1332,Pınarbaşı yönü
-374,İzkent – Konak,1,39672,29.1988,35.3065,61.3838,113.6119,0.5975,0.0236,0.2331,Konak yönü
-374,İzkent – Konak,2,28521,31.609,38.5443,72.0584,116.0796,0.6307,0.079,0.2476,İzkent yönü
-390,Tınaztepe – Bornova Metro,1,8663,17.0576,25.1565,44.8086,110.2013,0.9527,0.0521,0.3318,Bornova Metro yönü
-390,Tınaztepe – Bornova Metro,2,7280,18.8758,27.9606,56.2609,121.6677,0.8635,0.0621,0.331,Tınaztepe yönü
-398,Işıklar – Tire,1,868,575.5202,574.995,579.0177,581.0212,0.0065,0.0,0.0,Tire yönü
-398,Işıklar – Tire,2,1123,577.6592,578.0458,582.6315,586.3745,0.0058,0.0,0.0,Işıklar yönü
-430,Yakakent Mahallesi – Bostanlı İskele,1,35687,49.6955,54.9764,102.2481,221.9862,0.7618,0.0651,0.2311,Bostanlı İskele yönü
-430,Yakakent Mahallesi – Bostanlı İskele,2,24871,55.5471,63.9236,109.0938,222.4405,0.6088,0.0468,0.2554,Yakakent Mahallesi yönü
-446,Evka 5 – Bostanlı İskele,1,40278,23.2881,32.646,57.4685,168.1253,1.0226,0.0199,0.2644,Bostanlı İskele yönü
-446,Evka 5 – Bostanlı İskele,2,41908,24.4921,31.4806,55.7455,107.0151,0.648,0.0421,0.2711,Evka 5 yönü
-470,Tınaztepe – Lozan Meydanı,1,52678,18.7497,23.0976,40.6777,77.024,0.6277,0.0542,0.2189,Lozan Meydanı yönü
-470,Tınaztepe – Lozan Meydanı,2,42133,19.6072,24.7352,44.8661,82.0683,0.6423,0.0586,0.2473,Tınaztepe yönü
-486,Oyak Sitesi – İnciraltı,1,4568,66.5026,76.3048,133.4516,345.1191,0.7144,0.0379,0.2218,İnciraltı yönü
-486,Oyak Sitesi – İnciraltı,2,4533,68.6066,76.3339,138.6315,281.856,0.6417,0.0024,0.2755,Oyak Sitesi yönü
-502,Cengizhan – Halkapınar Metro,1,71407,13.848,18.7499,37.4896,75.3864,0.8144,0.0931,0.2612,Halkapınar Metro yönü
-502,Cengizhan – Halkapınar Metro,2,57045,14.6224,18.8417,36.4458,67.0084,0.7231,0.1023,0.2691,Cengizhan yönü
-510,Gaziemir – Balçova,1,46752,17.1531,22.3309,41.1388,87.5238,0.7529,0.0672,0.263,Balçova yönü
-510,Gaziemir – Balçova,2,74575,15.9226,20.232,37.8357,76.7628,0.7217,0.0623,0.2461,Gaziemir yönü
-534,Bayraklı Şehir Hastanesi – Halkapınar Metro,1,8164,41.2644,49.121,73.7476,141.1313,0.5138,0.0168,0.1608,Halkapınar Metro yönü
-534,Bayraklı Şehir Hastanesi – Halkapınar Metro,2,8252,38.2488,49.3424,72.896,195.3719,0.7158,0.0081,0.166,Bayraklı Şehir Hastanesi yönü
-550,Günaltay – Konak,1,43542,19.3784,23.1119,39.8798,82.3752,0.6779,0.0225,0.1958,Konak yönü
-550,Günaltay – Konak,2,33559,19.2401,23.6542,40.8614,80.6306,0.611,0.0247,0.1974,Günaltay yönü
-558,Bayraklı Toplu Konutları – Bornova Metro Ekspres,1,18581,17.1898,22.2103,40.6557,66.2281,0.6182,0.0346,0.2883,Bornova Metro Ekspres yönü
-558,Bayraklı Toplu Konutları – Bornova Metro Ekspres,2,6856,21.7474,33.014,60.6855,155.9616,0.9251,0.1129,0.3272,Bayraklı Toplu Konutları yönü
-566,Evka 4 – Bornova Metro,1,3596,25.045,81.0653,471.0223,530.8816,1.7804,0.0857,0.2227,Bornova Metro yönü
-566,Evka 4 – Bornova Metro,2,2116,31.8079,92.5424,477.428,622.6362,1.7876,0.0506,0.2944,Evka 4 yönü
-598,Bayraklı Toplu Konutları – Bayraklı İzban,1,42193,31.3698,36.7746,74.1503,149.6039,0.8608,0.2477,0.2314,Bayraklı İzban yönü
-646,Bergama Organize Sanayi Bölgesi – Bergama,1,5978,103.281,163.749,473.5118,503.6891,0.9575,0.2295,0.0475,Bergama yönü
-646,Bergama Organize Sanayi Bölgesi – Bergama,2,6913,106.7278,156.111,465.6232,613.2254,1.059,0.3282,0.1769,Bergama Organize Sanayi Bölgesi yönü
-662,Cengizhan – Kemer,1,26668,42.5804,49.8352,84.1994,162.8452,0.5874,0.0082,0.1959,Kemer yönü
-662,Cengizhan – Kemer,2,23829,42.1682,50.2494,83.8939,153.2171,0.5828,0.0149,0.2074,Cengizhan yönü
-694,Havutçulu – Selçuk,1,1169,123.1284,269.55,560.9058,680.5081,0.8832,0.367,0.071,Selçuk yönü
-694,Havutçulu – Selçuk,2,348,555.9238,437.7138,674.4994,687.5903,0.5731,0.342,0.0,Havutçulu yönü
-710,Yazıbaşı – Kuşçuburun Aktarma Merkezi,1,5567,48.8364,72.4214,132.3885,365.1138,0.8179,0.011,0.2642,Kuşçuburun Aktarma Merkezi yönü
-710,Yazıbaşı – Kuşçuburun Aktarma Merkezi,2,2213,46.8801,71.3126,133.5058,406.1211,0.8407,0.0113,0.2784,Yazıbaşı yönü
-734,Özbek – Urla,1,1914,91.98,220.3407,479.189,579.8958,0.7709,0.0423,0.1562,Urla yönü
-734,Özbek – Urla,2,2145,97.7391,246.7048,503.2999,601.2558,0.7771,0.0242,0.1865,Özbek yönü
-742,Sancaklı Köyü – Karşıyaka,1,906,508.9962,357.5958,517.4334,590.6706,0.6003,0.0,0.0,Karşıyaka yönü
-742,Sancaklı Köyü – Karşıyaka,2,2069,498.0923,348.0822,609.2031,619.5712,0.6147,0.4335,0.0,Sancaklı Köyü yönü
-750,Yeni Foça – Ulukent Aktarma Merkezi 2,1,93211,44.6577,49.0777,79.7102,111.978,0.3601,0.0029,0.0966,Ulukent Aktarma Merkezi 2 yönü
-750,Yeni Foça – Ulukent Aktarma Merkezi 2,2,90943,45.1967,48.8435,69.6653,130.9684,0.414,0.0038,0.1292,Yeni Foça yönü
-758,Çukurköy – Menemen Aktarma Merkezi,1,2073,135.6818,246.1679,462.4527,595.2305,0.665,0.3232,0.0,Menemen Aktarma Merkezi yönü
-758,Çukurköy – Menemen Aktarma Merkezi,2,1474,458.3664,334.9683,600.5032,606.6535,0.5498,0.0014,0.1398,Çukurköy yönü
-766,Ansızca – Kemalpaşa,1,5811,116.9391,202.6742,496.1822,571.5211,0.8981,0.1344,0.3024,Kemalpaşa yönü
-766,Ansızca – Kemalpaşa,2,3352,74.7116,174.2766,444.8751,560.7569,1.0094,0.0072,0.2029,Ansızca yönü
-774,Tire Toplu Konutlar – Kahrat,1,9642,94.0235,139.9289,419.9958,615.0479,1.1953,0.3037,0.1051,Kahrat yönü
-774,Tire Toplu Konutlar – Kahrat,2,9022,100.784,154.0568,432.6686,547.085,1.0545,0.2678,0.2219,Tire Toplu Konutlar yönü
-782,Taşkesik – Torbalı Aktarma Merkezi,1,4315,119.8848,303.886,660.3084,778.395,0.8088,0.13,0.0299,Torbalı Aktarma Merkezi yönü
-782,Taşkesik – Torbalı Aktarma Merkezi,2,4051,123.6826,320.4972,672.389,683.0566,0.7631,0.2668,0.0,Taşkesik yönü
-798,Tire-torbalı Aktarma Merkezi,1,52920,54.0667,64.6684,111.5473,189.9007,0.5655,0.0483,0.2124,Tire-torbalı Aktarma Merkezi yönü
-798,Tire-torbalı Aktarma Merkezi,2,58906,54.3816,63.9191,109.3683,189.7678,0.581,0.0241,0.1833,Tire-torbalı Aktarma Merkezi yönü
-806,Kiraz – Otogar,1,17293,127.5046,134.611,144.4983,263.5164,0.2169,0.0,0.0456,Otogar yönü
-806,Kiraz – Otogar,2,1516,181.5495,193.9114,339.5349,346.3004,0.2994,0.0,0.1069,Kiraz yönü
-814,Menderes – Cumaovası Aktarma Merkezi,1,11270,80.8109,87.8093,147.7293,367.6696,0.6856,0.0304,0.2777,Cumaovası Aktarma Merkezi yönü
-814,Menderes – Cumaovası Aktarma Merkezi,2,6467,91.5052,100.79,168.8989,413.2899,0.7005,0.007,0.3184,Menderes yönü
-838,Şirinyer Aktarma Merkezi – Konak,1,70591,12.1076,14.3099,25.7899,49.0867,0.6528,0.0907,0.1824,Konak yönü
-838,Şirinyer Aktarma Merkezi – Konak,2,62574,12.4989,14.6144,25.9743,50.8452,0.6837,0.1054,0.1932,Şirinyer Aktarma Merkezi yönü
-878,Tınaztepe – Şirinyer Aktarma Merkezi,1,29035,24.288,32.3735,59.6685,116.3828,0.6813,0.0338,0.2555,Şirinyer Aktarma Merkezi yönü
-878,Tınaztepe – Şirinyer Aktarma Merkezi,2,20436,24.0553,32.1131,59.3312,98.4517,0.6152,0.0451,0.2456,Tınaztepe yönü
-910,Gaziemir – Konak,1,1297,106.6688,568.7318,1218.3759,1321.0665,0.975,0.0,0.4133,Konak yönü
-910,Gaziemir – Konak,2,1400,119.4805,625.0745,1320.3792,1337.7299,0.9015,0.1343,0.2829,Gaziemir yönü
-950,Narlıdere – Konak,1,2460,1206.2646,724.9968,1320.439,1323.8537,0.786,0.3346,0.0915,Konak yönü
-950,Narlıdere – Konak,2,2000,1198.541,672.5047,1209.5719,1320.9501,0.8188,0.3805,0.0645,Narlıdere yönü
-966,Ulucak – Evka 3 Metro,1,37081,24.4715,31.1582,55.266,103.7873,0.6234,0.0379,0.2146,Evka 3 Metro yönü
-966,Ulucak – Evka 3 Metro,2,35913,23.901,30.5319,55.1425,85.434,0.6259,0.0444,0.2089,Ulucak yönü
-982,İyte – Fahrettin Altay Aktarma Merkezi,1,14436,119.0014,154.2147,267.4575,412.8055,0.493,0.0067,0.29,Fahrettin Altay Aktarma Merkezi yönü
-982,İyte – Fahrettin Altay Aktarma Merkezi,2,11882,102.5363,146.2271,358.4827,475.2919,0.7269,0.0923,0.2172,İyte yönü
-990,Beyler – Seferihisar,1,2640,101.1982,244.8294,478.9552,656.1544,0.7847,0.3083,0.0,Seferihisar yönü
-990,Beyler – Seferihisar,2,2357,103.6594,265.2669,515.3684,571.6937,0.7453,0.3458,0.0,Beyler yönü
-7,Sahilevleri – Fahrettin Altay Aktarma Merkezi,1,24577,45.1584,54.0186,90.5484,182.8148,0.6179,0.0032,0.2413,Fahrettin Altay Aktarma Merkezi yönü
-7,Sahilevleri – Fahrettin Altay Aktarma Merkezi,2,18788,44.5499,52.0382,89.0852,181.7574,0.624,0.0084,0.233,Sahilevleri yönü
-15,İnönü – Konak,1,7229,35.8645,44.1579,69.0134,149.8069,0.5672,0.0021,0.1946,Konak yönü
-15,İnönü – Konak,2,6352,35.4276,45.1947,69.9745,150.1233,0.6131,0.0131,0.2056,İnönü yönü
-23,Uzundere – Konak,1,55585,17.4433,22.1743,40.4699,70.3463,0.6054,0.0306,0.2148,Konak yönü
-23,Uzundere – Konak,2,41858,19.7815,23.8688,44.9088,89.528,0.7212,0.145,0.2504,Uzundere yönü
-39,İsmetpaşa Mahallesi – Gümrük,1,15646,36.277,46.6589,71.8754,138.8941,0.5067,0.0023,0.2016,Gümrük yönü
-39,İsmetpaşa Mahallesi – Gümrük,2,10477,37.7126,46.9058,72.9177,143.0446,0.5224,0.0112,0.194,İsmetpaşa Mahallesi yönü
-111,Naldöken – Evka 3 Metro,1,20372,21.2427,27.6474,50.267,107.6996,0.7393,0.0151,0.2823,Evka 3 Metro yönü
-111,Naldöken – Evka 3 Metro,2,21648,20.1739,24.7387,43.5124,75.6783,0.562,0.0112,0.2121,Naldöken yönü
-119,Altındağ – Bornova Metro,1,14511,47.8945,63.5131,108.9201,212.7011,0.616,0.0121,0.3153,Bornova Metro yönü
-119,Altındağ – Bornova Metro,2,17944,47.0514,58.2977,97.9294,180.8526,0.5257,0.0108,0.2601,Altındağ yönü
-135,Doğançay – Karşıyaka,1,31558,29.7817,38.2063,69.4604,118.6877,0.5754,0.0016,0.2348,Karşıyaka yönü
-135,Doğançay – Karşıyaka,2,27981,30.3598,37.6403,63.5845,103.2305,0.5533,0.0257,0.2157,Doğançay yönü
+621,Kurucuova – Ödemiş,1,1716,132.1503,240.5741,582.958,591.7756,0.7512,0.0,0.1801,Ödemiş yönü
+621,Kurucuova – Ödemiş,2,1521,110.2164,213.4168,583.874,677.2124,0.8571,0.0947,0.14,Kurucuova yönü
+645,Yenikent – Bergama,1,6819,109.6365,124.7018,203.905,329.2526,0.3812,0.0,0.1337,Bergama yönü
+645,Yenikent – Bergama,2,5968,110.9233,141.2815,215.8865,331.8201,0.4521,0.0,0.2616,Yenikent yönü
+661,Yeni Foça – Aliağa,1,2700,121.6231,281.8038,560.4902,583.84,0.711,0.0,0.2022,Aliağa yönü
+661,Yeni Foça – Aliağa,2,2427,110.1751,252.9296,472.697,565.4218,0.7265,0.314,0.0,Yeni Foça yönü
+685,Çeşme – Urla Ekspres,1,443,480.7186,480.55,483.9489,486.4153,0.0057,0.0,0.0,Urla Ekspres yönü
+685,Çeşme – Urla Ekspres,2,247,474.1556,474.4876,480.9737,482.7374,0.0094,0.0,0.0,Çeşme yönü
+693,Zeytinköy – Selçuk,1,813,99.8955,261.8074,559.6184,654.0785,0.9047,0.3432,0.0357,Selçuk yönü
+693,Zeytinköy – Selçuk,2,234,653.4276,553.6076,659.7362,661.5501,0.3685,0.1667,0.0,Zeytinköy yönü
+701,Torbalı – Tekeli,1,175180,27.1585,30.7887,51.0675,96.0862,0.5639,0.0658,0.1771,Tekeli yönü
+701,Torbalı – Tekeli,2,172815,27.2441,32.4699,58.1514,114.1363,0.6248,0.0529,0.2173,Torbalı yönü
+709,Demirci – Pancar Aktarma Merkezi,1,2256,71.46,230.3797,577.9746,658.031,0.9863,0.2465,0.0084,Pancar Aktarma Merkezi yönü
+709,Demirci – Pancar Aktarma Merkezi,2,3021,72.4738,225.4185,580.271,654.6693,1.0187,0.0242,0.3078,Demirci yönü
+733,Yağcılar – Urla,1,5981,133.712,163.4003,276.6576,499.6182,0.5598,0.0207,0.165,Urla yönü
+733,Yağcılar – Urla,2,6129,138.5492,167.5164,284.6945,569.4252,0.5996,0.0201,0.1426,Yağcılar yönü
+741,Yamanlar Köyü – Karşıyaka,1,728,508.983,347.7169,522.6677,596.6558,0.6204,0.011,0.0,Karşıyaka yönü
+741,Yamanlar Köyü – Karşıyaka,2,1299,502.6915,388.5148,608.4876,617.8784,0.5582,0.3618,0.0,Yamanlar Köyü yönü
+749,Ulukent Aktarma Merkezi 1 – Menemen Aktarma Merkezi,1,71048,28.533,34.499,60.5374,96.2399,0.5439,0.0284,0.2567,Menemen Aktarma Merkezi yönü
+749,Ulukent Aktarma Merkezi 1 – Menemen Aktarma Merkezi,2,71371,29.3402,36.1884,61.4701,109.6585,0.5595,0.0427,0.2465,Ulukent Aktarma Merkezi 1 yönü
+757,Maltepe – Ulukent Aktarma Merkezi 2,1,71903,21.4658,24.0084,39.4691,60.8648,0.4272,0.0111,0.1447,Ulukent Aktarma Merkezi 2 yönü
+757,Maltepe – Ulukent Aktarma Merkezi 2,2,67419,21.4908,24.4606,40.3099,61.8675,0.445,0.0117,0.1622,Maltepe yönü
+781,Tulumköy – Torbalı Aktarma Merkezi,1,4524,90.0202,238.3563,581.9531,667.8473,0.8927,0.2774,0.0035,Torbalı Aktarma Merkezi yönü
+781,Tulumköy – Torbalı Aktarma Merkezi,2,3939,94.2838,232.8224,581.1673,669.7776,0.8794,0.1569,0.328,Tulumköy yönü
+789,Efemçukuru – Cumaovası Aktarma Merkezi,1,2864,150.3529,343.4257,699.7778,803.1474,0.7138,0.0014,0.0475,Cumaovası Aktarma Merkezi yönü
+789,Efemçukuru – Cumaovası Aktarma Merkezi,2,2342,549.1042,389.3358,703.8997,714.23,0.5916,0.2259,0.0051,Efemçukuru yönü
+805,Çamlıkule – Şirinyer Aktarma Merkezi,1,38044,23.0123,31.0952,56.089,121.9609,0.7642,0.0241,0.2745,Şirinyer Aktarma Merkezi yönü
+805,Çamlıkule – Şirinyer Aktarma Merkezi,2,27363,25.3935,33.7797,59.3107,119.8626,0.6838,0.0546,0.2593,Çamlıkule yönü
+821,Mavişehir Aktarma Merkezi – Bostanlı İskele,1,9472,59.0362,62.0316,90.5049,301.2335,0.8346,0.0206,0.1627,Bostanlı İskele yönü
+821,Mavişehir Aktarma Merkezi – Bostanlı İskele,2,9432,58.4588,61.2569,90.2739,301.4245,0.8728,0.0036,0.2366,Mavişehir Aktarma Merkezi yönü
+829,Ürkmez-cumaovası Aktarma,1,15345,92.6908,156.8265,350.4275,489.2869,0.7606,0.0933,0.2036,Ürkmez-cumaovası Aktarma yönü
+829,Ürkmez-cumaovası Aktarma,2,22437,84.9298,132.0932,282.005,409.0234,0.6658,0.0869,0.2589,Ürkmez-cumaovası Aktarma yönü
+837,Dikili – Aliağa Aktarma Merkezi,1,51732,50.5862,60.6612,102.5238,198.2175,0.5717,0.0289,0.2127,Aliağa Aktarma Merkezi yönü
+837,Dikili – Aliağa Aktarma Merkezi,2,55713,51.0762,59.1725,100.9395,163.64,0.5157,0.0233,0.2196,Dikili yönü
+853,Egekent Aktarma Merkezi – Karşıyaka İskele,1,8016,115.9438,112.1122,138.5022,375.4044,0.5756,0.0,0.1017,Karşıyaka İskele yönü
+853,Egekent Aktarma Merkezi – Karşıyaka İskele,2,8579,113.3035,107.2939,132.3298,364.1103,0.6401,0.0002,0.1027,Egekent Aktarma Merkezi yönü
+869,Buca Toplu Konutları – Üçkuyular Meydan,1,969,7.459,94.9025,464.6334,500.9103,1.8706,0.1899,0.259,Üçkuyular Meydan yönü
+869,Buca Toplu Konutları – Üçkuyular Meydan,2,551,28.7443,34.4469,61.3215,78.7257,0.5232,0.078,0.3212,Buca Toplu Konutları yönü
+877,Uzundere Toplu Konutları – Gaziemir Semt Garajı,1,12945,74.7274,114.2683,235.5872,419.1296,0.7228,0.0083,0.2202,Gaziemir Semt Garajı yönü
+877,Uzundere Toplu Konutları – Gaziemir Semt Garajı,2,9242,116.6221,117.5663,233.3247,418.7998,0.6322,0.0089,0.2497,Uzundere Toplu Konutları yönü
+909,Zeytinalanı – Fahrettin Altay Aktarma Merkezi,1,14137,122.9302,141.144,246.4126,376.8921,0.4865,0.0,0.1896,Fahrettin Altay Aktarma Merkezi yönü
+909,Zeytinalanı – Fahrettin Altay Aktarma Merkezi,2,13061,122.8924,137.1479,240.4285,396.8498,0.5016,0.0,0.147,Zeytinalanı yönü
+949,Çambel – Evka 3 Metro,1,12291,69.854,92.2016,135.0291,265.7539,0.6385,0.0361,0.1757,Evka 3 Metro yönü
+949,Çambel – Evka 3 Metro,2,11206,82.6348,95.6074,134.0983,261.2986,0.5444,0.1134,0.1295,Çambel yönü
+981,Balıklıova – Fahrettin Altay Aktarma Merkezi,1,13474,123.1139,324.9372,725.0635,804.846,0.8367,0.1511,0.0462,Fahrettin Altay Aktarma Merkezi yönü
+981,Balıklıova – Fahrettin Altay Aktarma Merkezi,2,20293,143.6916,235.6396,578.0865,759.0036,0.7824,0.0242,0.1531,Balıklıova yönü
+989,Orhanlı – Seferihisar,1,2624,641.5931,466.3385,660.4882,673.5605,0.6036,0.1582,0.0152,Seferihisar yönü
+989,Orhanlı – Seferihisar,2,2257,647.289,524.48,656.1943,672.3114,0.4776,0.1342,0.0027,Orhanlı yönü
+6,Arıkent – Fahrettin Altay Aktarma Merkezi,1,24916,39.5616,43.9344,76.5032,117.5812,0.4636,0.0008,0.1591,Fahrettin Altay Aktarma Merkezi yönü
+6,Arıkent – Fahrettin Altay Aktarma Merkezi,2,21661,38.1739,42.474,66.574,122.2956,0.4596,0.0044,0.1343,Arıkent yönü
+30,Kaynak – Konak,1,15997,16.4666,20.5904,40.279,80.1352,0.7841,0.0943,0.271,Konak yönü
+30,Kaynak – Konak,2,14929,16.0827,19.256,35.7878,62.4968,0.7134,0.0406,0.2528,Kaynak yönü
+46,Çobançeşme – Gümrük,1,47197,18.5402,21.4647,40.2527,76.324,0.6589,0.0509,0.248,Gümrük yönü
+46,Çobançeşme – Gümrük,2,31156,19.5109,23.6125,42.7648,77.7916,0.6687,0.0632,0.2845,Çobançeşme yönü
+54,Otogar – Kemer Aktarma Merkezi,1,5507,100.5584,111.6707,168.0832,347.6188,0.4162,0.0,0.1057,Kemer Aktarma Merkezi yönü
+54,Otogar – Kemer Aktarma Merkezi,2,3940,99.2668,118.7771,198.3995,390.2475,0.4924,0.0,0.1602,Otogar yönü
+78,Yamanlar – Halkapınar Metro 2,1,40379,24.1813,31.3846,57.4684,115.9786,0.7247,0.0175,0.2694,Halkapınar Metro 2 yönü
+78,Yamanlar – Halkapınar Metro 2,2,37220,23.9443,29.2702,48.6492,95.6244,0.7151,0.0287,0.2197,Yamanlar yönü
+102,Alpaslan Mahallesi – Halkapınar Metro,1,10185,70.3887,71.287,105.2395,221.7608,0.6115,0.002,0.1174,Halkapınar Metro yönü
+102,Alpaslan Mahallesi – Halkapınar Metro,2,7378,70.5577,72.3861,109.3654,240.9336,0.5978,0.0096,0.2087,Alpaslan Mahallesi yönü
+126,Cumhuriyet Mahallesi – Karşıyaka,1,19467,39.5385,49.7308,79.4735,160.9004,0.7173,0.0059,0.2076,Karşıyaka yönü
+126,Cumhuriyet Mahallesi – Karşıyaka,2,18262,39.5128,46.8183,77.3492,128.5737,0.4883,0.0,0.2079,Cumhuriyet Mahallesi yönü
+174,Kırklar – Adatepe,1,13939,117.4164,129.3896,276.26,458.9645,0.7488,0.0752,0.3614,Adatepe yönü
+174,Kırklar – Adatepe,2,13552,87.6026,118.4317,242.8399,418.1247,0.7244,0.0971,0.153,Kırklar yönü
+206,Şirinyer Aktarma Merkezi – Havalimanı,1,1683,120.0649,599.0453,1205.0691,1321.6108,0.914,0.0719,0.35,Havalimanı yönü
+206,Şirinyer Aktarma Merkezi – Havalimanı,2,839,1198.6069,697.2278,1320.8071,1324.8443,0.7982,0.3206,0.0727,Şirinyer Aktarma Merkezi yönü
+214,Evka 3 Metro – Kemer,1,4920,127.6308,160.3599,254.2294,513.8268,0.5347,0.0,0.203,Kemer yönü
+214,Evka 3 Metro – Kemer,2,4200,128.5437,153.0036,248.0882,377.1505,0.3966,0.0,0.169,Evka 3 Metro yönü
+222,Şemikler – Karşıyaka İskele,1,12553,36.0372,48.0331,71.8015,181.3235,0.7011,0.0029,0.22,Karşıyaka İskele yönü
+222,Şemikler – Karşıyaka İskele,2,15959,35.8996,43.9212,69.2446,120.3376,0.5746,0.0028,0.1647,Şemikler yönü
+302,Otogar – Konak,1,45232,20.6901,24.7444,40.3492,79.7627,0.5425,0.0295,0.1938,Konak yönü
+302,Otogar – Konak,2,37824,21.0221,25.6987,45.7235,84.2926,0.5839,0.045,0.2192,Otogar yönü
+326,Mustafa Kemal Mahallesi – Karşıyaka,1,29313,49.3303,57.5228,106.459,204.9249,0.5744,0.0075,0.1785,Karşıyaka yönü
+326,Mustafa Kemal Mahallesi – Karşıyaka,2,28004,52.0057,59.0029,106.4898,154.9609,0.479,0.0106,0.1905,Mustafa Kemal Mahallesi yönü
+342,Egekent – Çiğli Aktarma Merkezi,1,32243,24.9861,31.4616,53.8577,97.2648,0.5588,0.0041,0.2323,Çiğli Aktarma Merkezi yönü
+342,Egekent – Çiğli Aktarma Merkezi,2,25191,25.3555,32.1017,55.2362,111.2727,0.6153,0.0054,0.2399,Egekent yönü
+358,Pınarbaşı – Bornova Metro,1,8362,104.9694,130.8793,206.1411,449.7478,0.5782,0.0166,0.116,Bornova Metro yönü
+358,Pınarbaşı – Bornova Metro,2,7315,107.3236,136.1087,211.7377,543.8535,0.6426,0.031,0.1327,Pınarbaşı yönü
+374,İzkent – Konak,1,40540,29.3244,35.447,61.4581,113.5686,0.5969,0.0235,0.2369,Konak yönü
+374,İzkent – Konak,2,30348,31.9071,39.0208,73.4503,117.859,0.6354,0.0808,0.2534,İzkent yönü
+390,Tınaztepe – Bornova Metro,1,8979,17.0594,25.1261,44.9909,109.2688,0.9438,0.0501,0.3295,Bornova Metro yönü
+390,Tınaztepe – Bornova Metro,2,7508,19.0555,28.0417,56.145,120.7655,0.8562,0.0633,0.332,Tınaztepe yönü
+398,Işıklar – Tire,1,927,575.0774,574.7185,578.9891,581.0164,0.0067,0.0,0.0,Tire yönü
+398,Işıklar – Tire,2,1155,577.7427,578.0984,582.6339,586.1197,0.0058,0.0,0.0,Işıklar yönü
+430,Yakakent Mahallesi – Bostanlı İskele,1,36439,49.758,55.331,102.7321,218.1288,0.7558,0.0642,0.235,Bostanlı İskele yönü
+430,Yakakent Mahallesi – Bostanlı İskele,2,25505,55.5201,64.0698,109.7852,220.9254,0.6079,0.0456,0.2599,Yakakent Mahallesi yönü
+446,Evka 5 – Bostanlı İskele,1,41607,23.318,32.402,55.4272,166.9449,1.0157,0.0197,0.2586,Bostanlı İskele yönü
+446,Evka 5 – Bostanlı İskele,2,43336,24.4528,31.2629,55.2092,106.7854,0.6457,0.0412,0.2672,Evka 5 yönü
+470,Tınaztepe – Lozan Meydanı,1,54026,18.7729,23.0971,40.6747,76.3043,0.6256,0.054,0.2193,Lozan Meydanı yönü
+470,Tınaztepe – Lozan Meydanı,2,43268,19.5821,24.7251,44.8676,81.5056,0.6409,0.0583,0.2477,Tınaztepe yönü
+486,Oyak Sitesi – İnciraltı,1,4682,66.3866,76.0051,132.7982,345.0802,0.7154,0.0393,0.2232,İnciraltı yönü
+486,Oyak Sitesi – İnciraltı,2,4661,68.4897,75.4264,137.1738,281.8152,0.6455,0.0017,0.2738,Oyak Sitesi yönü
+502,Cengizhan – Halkapınar Metro,1,72736,13.877,18.8937,37.714,76.5201,0.8285,0.0941,0.2623,Halkapınar Metro yönü
+502,Cengizhan – Halkapınar Metro,2,58560,14.5627,18.8462,36.411,68.3157,0.7321,0.1014,0.2715,Cengizhan yönü
+510,Gaziemir – Balçova,1,48307,17.025,22.1775,41.0139,86.4625,0.7522,0.0668,0.2616,Balçova yönü
+510,Gaziemir – Balçova,2,76842,15.8752,20.1407,37.5905,76.0192,0.72,0.0616,0.2454,Gaziemir yönü
+534,Bayraklı Şehir Hastanesi – Halkapınar Metro,1,8473,40.9355,48.7524,73.4451,140.9287,0.5117,0.0161,0.1581,Halkapınar Metro yönü
+534,Bayraklı Şehir Hastanesi – Halkapınar Metro,2,8572,37.9969,48.8808,72.2254,192.3863,0.7113,0.0078,0.1602,Bayraklı Şehir Hastanesi yönü
+550,Günaltay – Konak,1,44651,19.3901,23.0889,39.7714,82.0653,0.6721,0.0222,0.1937,Konak yönü
+550,Günaltay – Konak,2,34600,19.1959,23.5598,40.6585,80.531,0.6082,0.0242,0.1948,Günaltay yönü
+558,Bayraklı Toplu Konutları – Bornova Metro Ekspres,1,19143,17.162,22.0972,40.3657,66.1054,0.6162,0.0352,0.2814,Bornova Metro Ekspres yönü
+558,Bayraklı Toplu Konutları – Bornova Metro Ekspres,2,7080,21.5469,32.8378,60.7984,155.9443,0.9258,0.1058,0.328,Bayraklı Toplu Konutları yönü
+566,Evka 4 – Bornova Metro,1,3642,25.1267,84.0565,474.0322,535.3645,1.759,0.087,0.2326,Bornova Metro yönü
+566,Evka 4 – Bornova Metro,2,2241,31.8125,94.146,497.2777,622.71,1.7837,0.0477,0.2936,Evka 4 yönü
+598,Bayraklı Toplu Konutları – Bayraklı İzban,1,42859,31.5103,37.2578,75.7571,150.2384,0.8648,0.2482,0.2343,Bayraklı İzban yönü
+646,Bergama Organize Sanayi Bölgesi – Bergama,1,6210,103.5968,164.8579,473.2177,503.6215,0.9523,0.2308,0.0498,Bergama yönü
+646,Bergama Organize Sanayi Bölgesi – Bergama,2,7220,106.8424,156.0866,465.1132,612.7867,1.0501,0.3339,0.1704,Bergama Organize Sanayi Bölgesi yönü
+662,Cengizhan – Kemer,1,27330,42.5136,49.8411,84.4483,162.5004,0.5869,0.0099,0.1955,Kemer yönü
+662,Cengizhan – Kemer,2,24558,42.0325,50.091,83.6069,157.0956,0.5832,0.0143,0.2062,Cengizhan yönü
+694,Havutçulu – Selçuk,1,1229,123.0117,271.9021,567.3863,680.2952,0.8868,0.3784,0.0675,Selçuk yönü
+694,Havutçulu – Selçuk,2,370,557.936,450.091,674.4083,687.588,0.5514,0.3216,0.0,Havutçulu yönü
+710,Yazıbaşı – Kuşçuburun Aktarma Merkezi,1,5806,48.7689,71.8422,130.5279,365.088,0.8108,0.0129,0.2632,Kuşçuburun Aktarma Merkezi yönü
+710,Yazıbaşı – Kuşçuburun Aktarma Merkezi,2,2157,47.12,71.9597,133.8278,406.2959,0.8416,0.0116,0.2847,Yazıbaşı yönü
+734,Özbek – Urla,1,1990,92.2839,222.2444,479.4332,573.187,0.769,0.0407,0.1563,Urla yönü
+734,Özbek – Urla,2,2248,97.6352,246.7373,503.2514,601.0906,0.7762,0.0231,0.1913,Özbek yönü
+742,Sancaklı Köyü – Karşıyaka,1,935,508.6348,363.6766,516.1286,590.3509,0.5828,0.0,0.0,Karşıyaka yönü
+742,Sancaklı Köyü – Karşıyaka,2,2084,498.3407,354.3997,609.8409,619.5707,0.608,0.4237,0.0,Sancaklı Köyü yönü
+750,Yeni Foça – Ulukent Aktarma Merkezi 2,1,95203,44.7105,49.3484,80.3081,119.8067,0.3674,0.003,0.0997,Ulukent Aktarma Merkezi 2 yönü
+750,Yeni Foça – Ulukent Aktarma Merkezi 2,2,92964,45.3567,49.1006,72.564,131.9549,0.4164,0.0037,0.1329,Yeni Foça yönü
+758,Çukurköy – Menemen Aktarma Merkezi,1,2213,135.7917,250.523,462.857,594.9221,0.6674,0.3244,0.0,Menemen Aktarma Merkezi yönü
+758,Çukurköy – Menemen Aktarma Merkezi,2,1546,458.3664,333.449,600.3391,606.6476,0.5502,0.0013,0.1332,Çukurköy yönü
+766,Ansızca – Kemalpaşa,1,6151,116.45,201.5365,495.2056,571.4964,0.9036,0.1377,0.3021,Kemalpaşa yönü
+766,Ansızca – Kemalpaşa,2,3633,74.979,174.0067,443.8044,560.7161,1.0055,0.0066,0.1954,Ansızca yönü
+774,Tire Toplu Konutlar – Kahrat,1,10222,93.7506,140.3846,423.1709,614.8247,1.1919,0.3068,0.1013,Kahrat yönü
+774,Tire Toplu Konutlar – Kahrat,2,9396,100.3662,153.8588,432.6693,546.8955,1.058,0.2713,0.2248,Tire Toplu Konutlar yönü
+782,Taşkesik – Torbalı Aktarma Merkezi,1,4398,119.9162,305.1132,659.7048,778.1969,0.8016,0.1351,0.0286,Torbalı Aktarma Merkezi yönü
+782,Taşkesik – Torbalı Aktarma Merkezi,2,4245,124.283,324.4626,672.4659,682.9072,0.7552,0.2721,0.0,Taşkesik yönü
+798,Tire-torbalı Aktarma Merkezi,1,54428,53.8654,64.4605,109.7034,191.01,0.5644,0.0473,0.2104,Tire-torbalı Aktarma Merkezi yönü
+798,Tire-torbalı Aktarma Merkezi,2,60828,54.2683,63.6252,107.6239,188.8205,0.5818,0.025,0.1839,Tire-torbalı Aktarma Merkezi yönü
+806,Kiraz – Otogar,1,17374,127.6584,134.7288,144.5474,263.4666,0.2182,0.0,0.0466,Otogar yönü
+806,Kiraz – Otogar,2,1522,181.5264,193.7977,339.3944,346.2943,0.2991,0.0,0.1064,Kiraz yönü
+814,Menderes – Cumaovası Aktarma Merkezi,1,11708,80.1833,87.2978,149.3242,360.3008,0.6843,0.029,0.2783,Cumaovası Aktarma Merkezi yönü
+814,Menderes – Cumaovası Aktarma Merkezi,2,6718,91.1714,100.0673,168.7037,408.5337,0.7017,0.0009,0.3294,Menderes yönü
+838,Şirinyer Aktarma Merkezi – Konak,1,72254,12.1264,14.3232,25.7937,49.3629,0.6536,0.0915,0.1836,Konak yönü
+838,Şirinyer Aktarma Merkezi – Konak,2,64145,12.4892,14.6335,26.0007,51.0505,0.6848,0.1043,0.1938,Şirinyer Aktarma Merkezi yönü
+878,Tınaztepe – Şirinyer Aktarma Merkezi,1,29887,24.1025,32.2336,59.482,118.0222,0.6831,0.0326,0.2527,Şirinyer Aktarma Merkezi yönü
+878,Tınaztepe – Şirinyer Aktarma Merkezi,2,21081,23.8128,31.8532,59.0338,98.1308,0.617,0.0445,0.2424,Tınaztepe yönü
+910,Gaziemir – Konak,1,1386,106.8749,597.4068,1225.8422,1324.8092,0.9428,0.0,0.4351,Konak yönü
+910,Gaziemir – Konak,2,1463,120.563,650.3532,1319.623,1337.6958,0.8663,0.1278,0.3158,Gaziemir yönü
+950,Narlıdere – Konak,1,2513,1204.7277,708.4399,1320.3775,1323.8457,0.8057,0.3518,0.0887,Konak yönü
+950,Narlıdere – Konak,2,2019,1196.1772,666.9825,1209.4418,1320.9498,0.8261,0.3863,0.0639,Narlıdere yönü
+966,Ulucak – Evka 3 Metro,1,38193,24.2768,31.0271,55.2467,103.3018,0.6218,0.0377,0.2135,Evka 3 Metro yönü
+966,Ulucak – Evka 3 Metro,2,36933,23.8428,30.4627,54.7856,85.3124,0.624,0.0446,0.2073,Ulucak yönü
+982,İyte – Fahrettin Altay Aktarma Merkezi,1,14654,120.3653,156.4021,268.4705,434.3647,0.5054,0.0066,0.3006,Fahrettin Altay Aktarma Merkezi yönü
+982,İyte – Fahrettin Altay Aktarma Merkezi,2,12164,102.5503,148.3802,369.6764,475.0818,0.7286,0.0994,0.1491,İyte yönü
+990,Beyler – Seferihisar,1,2812,101.3797,248.2194,479.1232,656.5619,0.7788,0.3129,0.0,Seferihisar yönü
+990,Beyler – Seferihisar,2,2422,104.1766,272.1534,563.7497,574.8581,0.7359,0.3382,0.0,Beyler yönü
+7,Sahilevleri – Fahrettin Altay Aktarma Merkezi,1,24927,45.2115,54.5593,90.7783,183.808,0.6253,0.0031,0.2486,Fahrettin Altay Aktarma Merkezi yönü
+7,Sahilevleri – Fahrettin Altay Aktarma Merkezi,2,19096,44.6293,52.4068,89.4181,181.3426,0.6207,0.0083,0.2417,Sahilevleri yönü
+15,İnönü – Konak,1,7454,35.7661,43.8965,68.862,149.6137,0.5679,0.002,0.1945,Konak yönü
+15,İnönü – Konak,2,6577,35.229,44.8,69.8563,149.4299,0.6123,0.0123,0.2121,İnönü yönü
+23,Uzundere – Konak,1,57230,17.3752,22.0695,40.1535,70.1463,0.6064,0.031,0.2139,Konak yönü
+23,Uzundere – Konak,2,43227,19.6057,23.7006,44.8225,89.2338,0.7231,0.1448,0.2498,Uzundere yönü
+39,İsmetpaşa Mahallesi – Gümrük,1,16042,36.2672,46.6793,71.8844,138.3287,0.5046,0.0022,0.201,Gümrük yönü
+39,İsmetpaşa Mahallesi – Gümrük,2,10740,37.6279,46.8757,72.885,142.7227,0.5229,0.0108,0.1943,İsmetpaşa Mahallesi yönü
+111,Naldöken – Evka 3 Metro,1,20868,21.3209,27.6946,50.3157,106.2611,0.7343,0.015,0.283,Evka 3 Metro yönü
+111,Naldöken – Evka 3 Metro,2,22227,20.175,24.7496,43.494,76.1028,0.5614,0.0114,0.2119,Naldöken yönü
+119,Altındağ – Bornova Metro,1,14939,47.6558,63.238,108.0163,211.9596,0.6138,0.0133,0.3155,Bornova Metro yönü
+119,Altındağ – Bornova Metro,2,18527,46.789,57.9932,97.1875,180.3486,0.5238,0.011,0.2585,Altındağ yönü
+135,Doğançay – Karşıyaka,1,32372,29.7665,38.1951,69.4657,118.2887,0.574,0.0016,0.2361,Karşıyaka yönü
+135,Doğançay – Karşıyaka,2,28875,30.2579,37.4356,62.8112,102.6417,0.5525,0.0265,0.2144,Doğançay yönü
 167,Balçova Kabristan – Fahrettin Altay Aktarma Merkezi,1,421,51.9021,163.7904,571.8317,682.9305,1.3247,0.0071,0.2494,Fahrettin Altay Aktarma Merkezi yönü
-167,Balçova Kabristan – Fahrettin Altay Aktarma Merkezi,2,284,51.8385,160.5116,531.0052,701.7994,1.3172,0.0,0.243,Balçova Kabristan yönü
-175,Dağkızılca – Adatepe,1,6523,146.161,250.0886,646.7899,846.4796,0.913,0.2523,0.0768,Adatepe yönü
-175,Dağkızılca – Adatepe,2,7727,161.1076,241.228,501.1308,689.1826,0.6932,0.1144,0.1913,Dağkızılca yönü
+167,Balçova Kabristan – Fahrettin Altay Aktarma Merkezi,2,308,52.2255,163.2144,531.9109,696.1859,1.3031,0.0,0.263,Balçova Kabristan yönü
+175,Dağkızılca – Adatepe,1,6707,146.3928,256.594,657.9244,846.4762,0.9099,0.2395,0.0845,Adatepe yönü
+175,Dağkızılca – Adatepe,2,8150,161.5884,239.6044,499.0703,689.0711,0.6896,0.1129,0.1883,Dağkızılca yönü
 207,Bayraklı Kyk Kız Yurdu – Bakırçay Üniversitesi,1,147,7.9627,9.2714,19.3509,41.3537,0.8598,0.2041,0.2313,Bakırçay Üniversitesi yönü
-207,Bayraklı Kyk Kız Yurdu – Bakırçay Üniversitesi,2,59,41.3593,247.3708,541.0544,575.3828,0.9839,0.4746,0.0,Bayraklı Kyk Kız Yurdu yönü
-247,Evka 6 – Çiğli Aktarma Merkezi,1,23197,41.104,51.656,82.9641,201.7136,0.6483,0.0116,0.2642,Çiğli Aktarma Merkezi yönü
-247,Evka 6 – Çiğli Aktarma Merkezi,2,19679,40.8513,47.7529,80.4958,155.5935,0.529,0.0051,0.2347,Evka 6 yönü
-295,Harmandalı – Egekent Aktarma Merkezi,1,27411,29.5348,33.503,59.7766,118.8439,0.5858,0.0219,0.2187,Egekent Aktarma Merkezi yönü
-295,Harmandalı – Egekent Aktarma Merkezi,2,26052,28.9342,31.9126,59.268,113.9247,0.5703,0.0117,0.2046,Harmandalı yönü
-303,Buca Heykel – Konak,1,2953,22.1048,71.5525,81.6482,555.1871,2.1064,0.0535,0.297,Konak yönü
-303,Buca Heykel – Konak,2,2005,16.1153,66.9494,60.1592,606.2886,2.3206,0.0484,0.2798,Buca Heykel yönü
-311,İnciraltı – Fahrettin Altay,1,15482,32.7261,46.1511,87.7053,167.7371,0.618,0.0161,0.2251,Fahrettin Altay yönü
-311,İnciraltı – Fahrettin Altay,2,20915,37.1916,45.4783,82.2806,152.3284,0.565,0.0112,0.2732,İnciraltı yönü
-327,İnönü Mahallesi – Bostanlı İskele,1,4079,70.7435,94.5179,142.8998,583.318,0.9706,0.0115,0.1331,Bostanlı İskele yönü
-335,Doğançay – Halkapınar Metro 2,1,17303,42.6324,58.537,84.202,166.212,0.6182,0.0035,0.1841,Halkapınar Metro 2 yönü
-335,Doğançay – Halkapınar Metro 2,2,15713,42.6729,56.5448,84.8611,164.5001,0.5287,0.0267,0.1614,Doğançay yönü
-359,Refik Şevket İnce Mahallesi – Salhane Aktarma Merkezi,1,1884,62.8056,205.4979,520.105,576.3903,1.0487,0.1311,0.0053,Salhane Aktarma Merkezi yönü
-359,Refik Şevket İnce Mahallesi – Salhane Aktarma Merkezi,2,610,72.618,217.2787,558.9438,639.8002,1.0068,0.0,0.3426,Refik Şevket İnce Mahallesi yönü
-367,Ümit Mahallesi – Kemer Aktarma Merkezi,1,3686,123.6983,187.5535,393.186,631.8316,0.612,0.2396,0.0659,Kemer Aktarma Merkezi yönü
-367,Ümit Mahallesi – Kemer Aktarma Merkezi,2,3976,131.1814,186.3597,281.4692,540.1485,0.567,0.1947,0.0719,Ümit Mahallesi yönü
-399,Cengizhan – Bayraklı Şehir Hastanesi,1,2988,26.2918,37.9348,59.9994,223.5628,1.0004,0.0007,0.2537,Bayraklı Şehir Hastanesi yönü
-423,Şirinevler – Bostanlı İskele,1,1169,93.8086,260.0605,538.7779,634.348,0.7715,0.0,0.1035,Bostanlı İskele yönü
-423,Şirinevler – Bostanlı İskele,2,1246,92.8922,213.8222,467.1156,629.3906,0.8064,0.0329,0.1236,Şirinevler yönü
-447,Evka 6 – Bostanlı İskele,1,10147,42.3719,68.6186,122.1327,361.6901,0.937,0.0223,0.3316,Bostanlı İskele yönü
-447,Evka 6 – Bostanlı İskele,2,17400,40.4054,51.9441,82.6031,181.7509,0.7686,0.0105,0.2397,Evka 6 yönü
-471,Tınaztepe – Konak,1,14046,74.0314,88.0433,151.204,308.6741,0.6727,0.0293,0.2022,Konak yönü
-471,Tınaztepe – Konak,2,11800,75.9643,96.9,162.2847,357.3894,0.6936,0.0314,0.2615,Tınaztepe yönü
-487,Demirköprü – Karşıyaka,1,11542,37.4988,50.931,73.6227,205.9353,0.6991,0.0243,0.2234,Karşıyaka yönü
-487,Demirköprü – Karşıyaka,2,11474,37.5673,49.546,73.6022,149.8095,0.5757,0.0052,0.2717,Demirköprü yönü
-503,Barış Kahvesi – Halkapınar Metro,1,4987,61.3513,70.8926,148.9032,324.8002,1.0574,0.1009,0.313,Halkapınar Metro yönü
-503,Barış Kahvesi – Halkapınar Metro,2,3961,77.631,81.5082,158.4236,389.1504,0.8247,0.1207,0.2542,Barış Kahvesi yönü
-535,Bayraklı Şehir Hastanesi – Egekent Aktarma Merkezi,1,9127,53.7238,67.9255,115.1791,257.2802,0.6949,0.0751,0.2318,Egekent Aktarma Merkezi yönü
-535,Bayraklı Şehir Hastanesi – Egekent Aktarma Merkezi,2,12587,47.4205,61.6837,109.5633,188.5354,0.5631,0.0237,0.1749,Bayraklı Şehir Hastanesi yönü
-543,Bostanlı İskele – Halkapınar Metro,1,33129,26.341,32.7299,51.058,102.2128,0.5844,0.0208,0.1951,Halkapınar Metro yönü
-543,Bostanlı İskele – Halkapınar Metro,2,32407,26.3016,32.0208,51.3101,92.4106,0.5525,0.0433,0.1911,Bostanlı İskele yönü
-551,Narlıdere – Fahrettin Altay,1,9033,62.9002,102.0485,190.7794,440.7624,0.7463,0.053,0.2256,Fahrettin Altay yönü
-551,Narlıdere – Fahrettin Altay,2,9204,66.4159,95.8706,145.8516,351.0727,0.6224,0.0438,0.2709,Narlıdere yönü
-559,Bayraklı Toplu Konutları – Evka 3 Metro,1,36018,45.2912,50.7226,79.0234,136.7844,0.4385,0.0322,0.1304,Evka 3 Metro yönü
-559,Bayraklı Toplu Konutları – Evka 3 Metro,2,23806,45.6034,51.6513,82.8902,137.29,0.4371,0.0084,0.1625,Bayraklı Toplu Konutları yönü
-575,Maliyeciler Mahallesi – Üçyol Metro,1,5936,90.6936,103.2322,173.027,353.9965,0.3865,0.0,0.1205,Üçyol Metro yönü
-575,Maliyeciler Mahallesi – Üçyol Metro,2,3427,91.3889,107.7488,179.8787,359.2655,0.4574,0.0,0.1392,Maliyeciler Mahallesi yönü
-599,Muhittin Erener – Halkapınar Metro,1,100696,13.7198,16.2866,30.0748,58.5229,0.6745,0.0744,0.2107,Halkapınar Metro yönü
-599,Muhittin Erener – Halkapınar Metro,2,80885,14.0315,16.3402,29.4026,56.5505,0.6528,0.0852,0.1939,Muhittin Erener yönü
-671,Şirinyer Aktarma Merkezi – Fahrettin Altay Aktarma Merkezi,1,73923,18.4377,22.4333,41.0933,76.1993,0.6482,0.085,0.2297,Fahrettin Altay Aktarma Merkezi yönü
-671,Şirinyer Aktarma Merkezi – Fahrettin Altay Aktarma Merkezi,2,69835,17.5025,21.9545,40.9608,71.9448,0.6537,0.0564,0.2313,Şirinyer Aktarma Merkezi yönü
-695,Ulukent Koop – Egekent Aktarma Merkezi,1,15588,49.2522,58.5691,81.2773,179.0606,0.5715,0.0082,0.2487,Egekent Aktarma Merkezi yönü
-695,Ulukent Koop – Egekent Aktarma Merkezi,2,15353,45.0035,58.2341,81.883,222.4822,0.6539,0.0228,0.214,Ulukent Koop yönü
-719,Çapak – Torbalı,1,4234,101.7624,180.1281,347.8035,550.8804,0.7157,0.2074,0.0439,Torbalı yönü
-719,Çapak – Torbalı,2,4014,101.3708,189.656,452.3973,637.7574,0.7465,0.0,0.2725,Çapak yönü
-743,Tire – Selçuk,1,10041,103.3647,176.4366,360.8908,479.9349,0.7275,0.0,0.1065,Selçuk yönü
-743,Tire – Selçuk,2,10428,92.3084,165.0836,388.0593,478.161,0.8805,0.0012,0.14,Tire yönü
-751,Sasalı – Çiğli Aktarma Merkezi,1,26507,31.3928,36.0411,61.8923,111.9576,0.5953,0.0314,0.2206,Çiğli Aktarma Merkezi yönü
-751,Sasalı – Çiğli Aktarma Merkezi,2,23871,31.9097,37.0991,61.3046,99.3115,0.5783,0.0234,0.1909,Sasalı yönü
-759,Karaorman – Menemen Aktarma Merkezi,1,2565,122.5916,321.4527,541.2552,553.6168,0.6549,0.0,0.0,Menemen Aktarma Merkezi yönü
-759,Karaorman – Menemen Aktarma Merkezi,2,2487,536.9439,352.2408,549.8279,677.159,0.6129,0.4672,0.0,Karaorman yönü
-767,Halilbeyli – Kemalpaşa,1,85044,39.1896,41.9552,71.3085,135.9884,0.6171,0.0175,0.2002,Kemalpaşa yönü
-767,Halilbeyli – Kemalpaşa,2,77112,36.2407,40.6113,67.0318,130.9757,0.5625,0.017,0.1853,Halilbeyli yönü
-775,Özdere – Cumaovası Aktarma Merkezi,1,142835,34.4436,43.558,68.2281,129.0143,0.5264,0.0113,0.2381,Cumaovası Aktarma Merkezi yönü
-775,Özdere – Cumaovası Aktarma Merkezi,2,138246,33.9778,43.2757,69.6391,136.85,0.5722,0.0261,0.2547,Özdere yönü
-783,Belevi – Torbalı,1,2483,153.385,338.5337,678.8629,808.6165,0.6996,0.1454,0.0568,Torbalı yönü
-783,Belevi – Torbalı,2,1529,516.6001,405.374,669.2965,685.0912,0.5082,0.3859,0.0,Belevi yönü
-799,Çatalca – Cumaovası Aktarma,1,1907,300.9672,255.8151,405.0819,709.8863,0.641,0.1007,0.0928,Cumaovası Aktarma yönü
-799,Çatalca – Cumaovası Aktarma,2,7296,119.8112,145.871,216.0764,398.7214,0.4532,0.0459,0.2035,Çatalca yönü
-823,Üçyol – Gaziemir Semt Garajı,1,9281,92.0241,95.267,136.2734,352.4897,0.6555,0.0398,0.2118,Gaziemir Semt Garajı yönü
-823,Üçyol – Gaziemir Semt Garajı,2,8930,68.6198,90.405,149.2649,397.9743,0.663,0.0049,0.1626,Üçyol yönü
-831,Demircidere – Bergama,1,1704,365.4508,333.1026,496.4685,500.562,0.43,0.2999,0.0,Bergama yönü
-831,Demircidere – Bergama,2,1403,482.8759,403.0143,505.1951,513.9133,0.3899,0.1875,0.0,Demircidere yönü
+207,Bayraklı Kyk Kız Yurdu – Bakırçay Üniversitesi,2,62,43.0284,262.5411,557.7908,575.2743,0.9401,0.4516,0.0,Bayraklı Kyk Kız Yurdu yönü
+247,Evka 6 – Çiğli Aktarma Merkezi,1,23782,41.1205,51.6807,82.9069,200.0219,0.6477,0.0113,0.2622,Çiğli Aktarma Merkezi yönü
+247,Evka 6 – Çiğli Aktarma Merkezi,2,20285,40.857,47.6035,80.3937,148.5617,0.5261,0.005,0.2306,Evka 6 yönü
+295,Harmandalı – Egekent Aktarma Merkezi,1,28103,29.5389,33.5325,59.7914,118.8455,0.5863,0.0216,0.2187,Egekent Aktarma Merkezi yönü
+295,Harmandalı – Egekent Aktarma Merkezi,2,27551,28.9569,32.0008,59.3133,114.0902,0.5742,0.0111,0.2082,Harmandalı yönü
+303,Buca Heykel – Konak,1,2975,21.1971,70.6005,76.2993,554.9276,2.1244,0.0464,0.2995,Konak yönü
+303,Buca Heykel – Konak,2,2125,16.1153,67.1936,60.1592,606.2487,2.3171,0.0499,0.2767,Buca Heykel yönü
+311,İnciraltı – Fahrettin Altay,1,15975,32.5972,45.9858,87.5417,168.3201,0.6239,0.0171,0.2226,Fahrettin Altay yönü
+311,İnciraltı – Fahrettin Altay,2,21587,36.8779,45.2091,81.5955,143.0392,0.5631,0.0109,0.2707,İnciraltı yönü
+327,İnönü Mahallesi – Bostanlı İskele,1,4224,70.7989,94.0402,141.8985,583.0412,0.9602,0.0111,0.1335,Bostanlı İskele yönü
+335,Doğançay – Halkapınar Metro 2,1,17844,42.6214,58.3864,84.1542,165.7893,0.6138,0.0034,0.1816,Halkapınar Metro 2 yönü
+335,Doğançay – Halkapınar Metro 2,2,16237,42.6607,56.312,84.5329,163.0794,0.5259,0.0253,0.1586,Doğançay yönü
+359,Refik Şevket İnce Mahallesi – Salhane Aktarma Merkezi,1,1945,63.1863,209.9024,520.6555,576.5518,1.0344,0.1393,0.0051,Salhane Aktarma Merkezi yönü
+359,Refik Şevket İnce Mahallesi – Salhane Aktarma Merkezi,2,652,71.9859,207.7714,558.713,639.6145,1.0332,0.0,0.3206,Refik Şevket İnce Mahallesi yönü
+367,Ümit Mahallesi – Kemer Aktarma Merkezi,1,3908,123.9774,187.5616,392.9468,631.7894,0.6051,0.2436,0.066,Kemer Aktarma Merkezi yönü
+367,Ümit Mahallesi – Kemer Aktarma Merkezi,2,4254,130.9021,185.6035,280.7722,539.4429,0.5612,0.1972,0.0686,Ümit Mahallesi yönü
+399,Cengizhan – Bayraklı Şehir Hastanesi,1,3086,26.2778,37.7817,59.906,222.888,0.9912,0.0006,0.2521,Bayraklı Şehir Hastanesi yönü
+423,Şirinevler – Bostanlı İskele,1,1202,94.0134,262.4062,538.9648,634.3339,0.7651,0.0,0.1073,Bostanlı İskele yönü
+423,Şirinevler – Bostanlı İskele,2,1289,93.4221,214.7551,467.0231,629.137,0.7985,0.0318,0.1195,Şirinevler yönü
+447,Evka 6 – Bostanlı İskele,1,10631,42.489,69.3778,122.8739,361.4615,0.9397,0.0248,0.3331,Bostanlı İskele yönü
+447,Evka 6 – Bostanlı İskele,2,17946,40.3045,51.7726,82.5168,181.6456,0.7637,0.0102,0.2391,Evka 6 yönü
+471,Tınaztepe – Konak,1,14386,74.0898,87.9864,151.1842,308.0894,0.6682,0.0286,0.2014,Konak yönü
+471,Tınaztepe – Konak,2,12186,76.6081,96.5934,161.3237,354.914,0.6867,0.0305,0.2563,Tınaztepe yönü
+487,Demirköprü – Karşıyaka,1,11940,37.3904,50.5921,73.348,205.255,0.6949,0.0194,0.2192,Karşıyaka yönü
+487,Demirköprü – Karşıyaka,2,11857,37.529,49.3176,73.536,147.5381,0.5723,0.0051,0.2688,Demirköprü yönü
+503,Barış Kahvesi – Halkapınar Metro,1,5119,62.6573,71.8545,148.7569,324.7422,1.0338,0.0983,0.3102,Halkapınar Metro yönü
+503,Barış Kahvesi – Halkapınar Metro,2,4097,78.357,82.7285,158.4147,384.0126,0.8103,0.1167,0.2475,Barış Kahvesi yönü
+535,Bayraklı Şehir Hastanesi – Egekent Aktarma Merkezi,1,9301,54.0881,68.4457,118.2396,257.313,0.6917,0.0767,0.2398,Egekent Aktarma Merkezi yönü
+535,Bayraklı Şehir Hastanesi – Egekent Aktarma Merkezi,2,12860,47.4614,61.891,109.723,188.4238,0.5632,0.0255,0.1782,Bayraklı Şehir Hastanesi yönü
+543,Bostanlı İskele – Halkapınar Metro,1,33949,26.3168,32.6919,51.1907,101.7681,0.5847,0.0205,0.1947,Halkapınar Metro yönü
+543,Bostanlı İskele – Halkapınar Metro,2,33350,26.1962,31.9412,51.4008,92.7688,0.5557,0.044,0.1912,Bostanlı İskele yönü
+551,Narlıdere – Fahrettin Altay,1,8945,63.3419,102.3848,191.3149,439.4001,0.7381,0.0502,0.2246,Fahrettin Altay yönü
+551,Narlıdere – Fahrettin Altay,2,9493,66.291,95.417,141.6216,349.2706,0.6194,0.0401,0.2678,Narlıdere yönü
+559,Bayraklı Toplu Konutları – Evka 3 Metro,1,36932,45.3969,50.8483,79.7574,136.7757,0.4383,0.0322,0.1323,Evka 3 Metro yönü
+559,Bayraklı Toplu Konutları – Evka 3 Metro,2,24501,45.6749,51.6372,82.6492,137.2762,0.4381,0.0088,0.1614,Bayraklı Toplu Konutları yönü
+575,Maliyeciler Mahallesi – Üçyol Metro,1,6133,90.6997,103.2948,173.3791,353.8939,0.384,0.0,0.1218,Üçyol Metro yönü
+575,Maliyeciler Mahallesi – Üçyol Metro,2,3624,91.4782,108.5673,180.4659,359.2661,0.4608,0.0,0.1474,Maliyeciler Mahallesi yönü
+599,Muhittin Erener – Halkapınar Metro,1,102797,13.766,16.3597,30.1799,59.6576,0.6751,0.0743,0.2122,Halkapınar Metro yönü
+599,Muhittin Erener – Halkapınar Metro,2,83143,13.9919,16.3214,29.4251,56.9218,0.6553,0.086,0.1948,Muhittin Erener yönü
+671,Şirinyer Aktarma Merkezi – Fahrettin Altay Aktarma Merkezi,1,76032,18.4219,22.384,40.9775,75.8413,0.6474,0.0856,0.2288,Fahrettin Altay Aktarma Merkezi yönü
+671,Şirinyer Aktarma Merkezi – Fahrettin Altay Aktarma Merkezi,2,73785,17.5397,22.0949,41.2934,73.1765,0.6668,0.0572,0.2332,Şirinyer Aktarma Merkezi yönü
+695,Ulukent Koop – Egekent Aktarma Merkezi,1,15873,49.863,58.6682,81.3359,177.0345,0.5683,0.0081,0.2523,Egekent Aktarma Merkezi yönü
+695,Ulukent Koop – Egekent Aktarma Merkezi,2,15612,45.3214,58.4718,82.0799,222.0523,0.6501,0.0226,0.2193,Ulukent Koop yönü
+719,Çapak – Torbalı,1,4390,102.3614,181.1638,346.7686,550.8736,0.7053,0.2121,0.0431,Torbalı yönü
+719,Çapak – Torbalı,2,4178,101.5038,190.8846,452.6202,637.6757,0.7479,0.0,0.275,Çapak yönü
+743,Tire – Selçuk,1,10278,103.238,176.7466,352.7649,479.8498,0.7246,0.0,0.1048,Selçuk yönü
+743,Tire – Selçuk,2,10767,93.1891,166.7669,387.1045,478.121,0.87,0.0011,0.1456,Tire yönü
+751,Sasalı – Çiğli Aktarma Merkezi,1,27046,31.4675,36.2069,62.0455,112.5726,0.5967,0.0308,0.2233,Çiğli Aktarma Merkezi yönü
+751,Sasalı – Çiğli Aktarma Merkezi,2,24371,31.937,37.2108,61.244,99.5648,0.5808,0.0234,0.1929,Sasalı yönü
+759,Karaorman – Menemen Aktarma Merkezi,1,2618,123.7652,325.854,541.4144,553.6138,0.6463,0.0,0.0,Menemen Aktarma Merkezi yönü
+759,Karaorman – Menemen Aktarma Merkezi,2,2585,537.5569,353.7876,550.0029,677.0474,0.6116,0.4654,0.0,Karaorman yönü
+767,Halilbeyli – Kemalpaşa,1,87625,38.9311,41.778,70.8148,135.7908,0.6159,0.018,0.1988,Kemalpaşa yönü
+767,Halilbeyli – Kemalpaşa,2,79565,35.7891,40.308,66.5806,130.7491,0.5637,0.0171,0.1844,Halilbeyli yönü
+775,Özdere – Cumaovası Aktarma Merkezi,1,146468,34.3846,43.4724,68.0727,128.6487,0.5268,0.0113,0.237,Cumaovası Aktarma Merkezi yönü
+775,Özdere – Cumaovası Aktarma Merkezi,2,141986,33.9135,43.1883,69.6238,135.9114,0.5698,0.0251,0.2542,Özdere yönü
+783,Belevi – Torbalı,1,2567,153.7479,339.3034,677.9912,808.5512,0.6927,0.1531,0.0541,Torbalı yönü
+783,Belevi – Torbalı,2,1600,516.4481,404.752,670.1551,685.0287,0.5117,0.3894,0.0,Belevi yönü
+799,Çatalca – Cumaovası Aktarma,1,1941,301.2022,256.6398,404.8121,709.8825,0.6338,0.0989,0.0912,Cumaovası Aktarma yönü
+799,Çatalca – Cumaovası Aktarma,2,7517,119.9404,146.0829,214.5939,398.4316,0.4483,0.0436,0.207,Çatalca yönü
+823,Üçyol – Gaziemir Semt Garajı,1,9649,92.3929,95.1455,136.1622,352.3547,0.6492,0.0424,0.2119,Gaziemir Semt Garajı yönü
+823,Üçyol – Gaziemir Semt Garajı,2,9218,68.4024,90.046,145.7254,395.4923,0.657,0.0048,0.158,Üçyol yönü
+831,Demircidere – Bergama,1,1780,365.0662,331.344,496.4337,500.5343,0.4322,0.3045,0.0,Bergama yönü
+831,Demircidere – Bergama,2,1445,485.6662,407.0751,505.0149,513.9045,0.3802,0.1792,0.0,Demircidere yönü
 839,Dikili Devlet Hastanesi – Dikili İlçe Garajı,1,1032,54.7559,75.6394,114.929,269.7112,0.7435,0.0,0.2054,Dikili İlçe Garajı yönü
-839,Dikili Devlet Hastanesi – Dikili İlçe Garajı,2,306,61.1446,138.8313,396.7548,540.4518,1.003,0.0882,0.2484,Dikili Devlet Hastanesi yönü
-847,Postacılar Mahallesi – Karşıyaka İskele,1,34928,21.7309,29.5536,54.9693,94.1355,0.6097,0.0144,0.2332,Karşıyaka İskele yönü
-847,Postacılar Mahallesi – Karşıyaka İskele,2,28283,22.5731,29.2476,51.049,95.5051,0.5886,0.0233,0.2111,Postacılar Mahallesi yönü
-871,İşçievleri – Şirinyer Aktarma Merkezi,1,11655,32.9096,45.0925,68.3653,182.2506,0.7566,0.0307,0.2959,Şirinyer Aktarma Merkezi yönü
-871,İşçievleri – Şirinyer Aktarma Merkezi,2,9147,32.7512,46.102,68.8481,227.6868,0.8245,0.0288,0.2763,İşçievleri yönü
-879,Fahrettin Altay – Gaziemir Semt Garajı,1,142275,15.1281,18.4862,36.0106,64.1944,0.7185,0.1286,0.254,Gaziemir Semt Garajı yönü
-879,Fahrettin Altay – Gaziemir Semt Garajı,2,107228,14.7501,19.1111,37.0924,71.192,0.7395,0.0907,0.2591,Fahrettin Altay yönü
-887,Sarnıç Aktarma Merkezi – Konak,1,23726,42.4077,51.8892,88.7157,174.3717,0.5934,0.0167,0.2762,Konak yönü
-887,Sarnıç Aktarma Merkezi – Konak,2,26015,40.0188,47.5344,85.0177,148.8066,0.6073,0.0264,0.2603,Sarnıç Aktarma Merkezi yönü
-935,Aliağa Osb – Aliağa Aktarma Merkezi,1,9247,64.0995,97.2416,168.3705,357.3033,0.7179,0.0575,0.28,Aliağa Aktarma Merkezi yönü
-935,Aliağa Osb – Aliağa Aktarma Merkezi,2,9483,70.1592,102.3834,186.2517,365.7555,0.729,0.0077,0.2792,Aliağa Osb yönü
+839,Dikili Devlet Hastanesi – Dikili İlçe Garajı,2,275,99.6016,147.938,439.5333,540.5719,0.9734,0.04,0.2509,Dikili Devlet Hastanesi yönü
+847,Postacılar Mahallesi – Karşıyaka İskele,1,35867,21.697,29.4786,54.6685,93.9222,0.6076,0.0146,0.2322,Karşıyaka İskele yönü
+847,Postacılar Mahallesi – Karşıyaka İskele,2,29150,22.4702,29.1499,50.928,94.8754,0.5877,0.0241,0.2101,Postacılar Mahallesi yönü
+871,İşçievleri – Şirinyer Aktarma Merkezi,1,12007,32.7762,44.8093,67.9342,181.8918,0.7534,0.0262,0.3171,Şirinyer Aktarma Merkezi yönü
+871,İşçievleri – Şirinyer Aktarma Merkezi,2,9405,32.6864,45.8936,68.6515,219.1717,0.8211,0.028,0.2741,İşçievleri yönü
+879,Fahrettin Altay – Gaziemir Semt Garajı,1,145976,15.1341,18.4923,36.0834,64.3994,0.72,0.1292,0.2538,Gaziemir Semt Garajı yönü
+879,Fahrettin Altay – Gaziemir Semt Garajı,2,109060,14.687,19.0137,37.0492,71.0419,0.7385,0.0911,0.2584,Fahrettin Altay yönü
+887,Sarnıç Aktarma Merkezi – Konak,1,24286,42.3449,51.8483,88.7788,174.1489,0.5919,0.0163,0.2751,Konak yönü
+887,Sarnıç Aktarma Merkezi – Konak,2,26751,40.0083,47.5483,85.5581,147.1865,0.6044,0.0275,0.2542,Sarnıç Aktarma Merkezi yönü
+935,Aliağa Osb – Aliağa Aktarma Merkezi,1,9477,64.1647,97.1852,168.6509,357.2674,0.7131,0.0561,0.2842,Aliağa Aktarma Merkezi yönü
+935,Aliağa Osb – Aliağa Aktarma Merkezi,2,9779,70.009,102.2804,184.1617,365.0684,0.7237,0.0075,0.2841,Aliağa Osb yönü
 951,Halkapınar Metro 2 – Konak,1,553,65.2238,154.8878,478.377,703.7123,1.123,0.0922,0.2694,Konak yönü
-951,Halkapınar Metro 2 – Konak,2,2484,63.5597,99.2191,196.092,403.87,0.8376,0.0048,0.2609,Halkapınar Metro 2 yönü
-967,Armutlu – Kemalpaşa,1,16125,100.3568,97.102,139.7707,426.3371,0.6376,0.0,0.2341,Kemalpaşa yönü
-967,Armutlu – Kemalpaşa,2,15761,91.6709,92.9654,115.2858,340.6246,0.6425,0.0164,0.1689,Armutlu yönü
-975,Seferihisar – Fahrettin Altay Aktarma Merkezi,1,273476,17.3959,18.8252,31.7313,53.9605,0.5537,0.0977,0.1695,Fahrettin Altay Aktarma Merkezi yönü
-975,Seferihisar – Fahrettin Altay Aktarma Merkezi,2,264996,18.0372,19.6009,34.126,57.8888,0.5827,0.1319,0.1718,Seferihisar yönü
-983,Bademler – Fahrettin Altay Aktarma Merkezi,1,31852,88.0908,110.3122,173.9361,361.8847,0.5385,0.0,0.2055,Fahrettin Altay Aktarma Merkezi yönü
-983,Bademler – Fahrettin Altay Aktarma Merkezi,2,29567,87.8699,104.157,172.7196,267.7932,0.4704,0.0,0.1885,Bademler yönü
-991,Çamtepe – Seferihisar,1,4188,153.2093,238.2996,372.1858,517.0163,0.5186,0.3068,0.0038,Seferihisar yönü
-991,Çamtepe – Seferihisar,2,4539,153.6669,248.4226,497.5082,649.8344,0.5466,0.0,0.1,Çamtepe yönü
+951,Halkapınar Metro 2 – Konak,2,2535,63.8052,100.37,218.9387,403.8124,0.8402,0.0047,0.2639,Halkapınar Metro 2 yönü
+967,Armutlu – Kemalpaşa,1,16642,100.2353,97.829,142.949,426.1836,0.6529,0.0,0.2372,Kemalpaşa yönü
+967,Armutlu – Kemalpaşa,2,16258,62.6575,93.1848,116.1565,340.5428,0.6581,0.0162,0.1706,Armutlu yönü
+975,Seferihisar – Fahrettin Altay Aktarma Merkezi,1,280900,17.4295,18.8834,31.8952,54.5538,0.5553,0.0974,0.1708,Fahrettin Altay Aktarma Merkezi yönü
+975,Seferihisar – Fahrettin Altay Aktarma Merkezi,2,271678,18.0844,19.6328,34.1725,57.9695,0.5816,0.1311,0.1713,Seferihisar yönü
+983,Bademler – Fahrettin Altay Aktarma Merkezi,1,32622,88.0512,110.2562,174.2868,360.8258,0.5354,0.0,0.2059,Fahrettin Altay Aktarma Merkezi yönü
+983,Bademler – Fahrettin Altay Aktarma Merkezi,2,30341,87.8836,104.3351,172.916,269.424,0.4701,0.0,0.1892,Bademler yönü
+991,Çamtepe – Seferihisar,1,4274,153.446,241.1211,372.739,516.9606,0.5186,0.3037,0.0037,Seferihisar yönü
+991,Çamtepe – Seferihisar,2,4677,153.759,249.8797,499.0194,649.8033,0.5446,0.0,0.1022,Çamtepe yönü
