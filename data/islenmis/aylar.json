@@ -1,8 +1,14 @@
 [
   {
+    "ay": "2027-01",
+    "gun_sayisi": 1,
+    "tamamlandi": false,
+    "hat_sayisi": 6
+  },
+  {
     "ay": "2026-12",
     "gun_sayisi": 31,
-    "tamamlandi": false,
+    "tamamlandi": true,
     "hat_sayisi": 426
   },
   {
